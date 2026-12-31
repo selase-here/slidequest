@@ -2,7 +2,9 @@
 
 Study a lesson, explain it in your own words and take on three opponents and a dragon. Use a prepared course or turn your own slides and class notes into a quest. Everything runs in the browser, including the image readers.
 
-**[App file](./index.html)** · [Course guide](docs/COURSES.md) · [Notebook](#use-your-class-notes) · [AI tutor](#optional-ai-tutor) · [Build and test](#build-and-test) · [Publish on GitHub](docs/PUBLISHING.md)
+**[Play SlideQuest](https://selase-here.github.io/slidequest/)** · [Offline app file](./index.html) · [Course guide](docs/COURSES.md) · [Notebook](#use-your-class-notes) · [AI tutor](#optional-ai-tutor) · [Build and test](#build-and-test) · [Publish on GitHub](docs/PUBLISHING.md)
+
+The first load is about 34 MB. No account is required. The optional AI tutor stays off until you choose to download it.
 
 ![The SlideQuest library, eight subjects and a floating academy at dusk](docs/library.png)
 
