@@ -1,0 +1,33 @@
+# SlideQuest artwork
+
+The game uses original illustrations made with the built-in OpenAI image generation tool. Each was generated from text in a new-image session. The panorama has an opaque background. The character and subject sheets have transparent backgrounds. The source images were encoded as WebP for the offline build. CSS selects each character and subject icon from the corresponding grid.
+
+## Environment
+
+[View the academy at twilight](../art/academy.webp)
+
+Use case: illustration-story. Asset type: panoramic hero landscape background for an original educational adventure game. Create a beautiful, very wide, 3:1 cinematic pixel art panorama, high quality hand-crafted 16-bit pixel art with a limited luminous palette, deliberate clean square pixel clusters, charming silhouette design, very readable at small size. This is original environment art and contains NO text, NO UI. Scene at indigo twilight high above soft lavender cloud banks. On the right third of the image, a little back-view fantasy scholar with a short dark indigo cape, gold scarf, thick waving dark hair and a tan satchel with an open book, standing on the edge of a small grassy cliff, looking towards a warmly glowing distant academy castle atop a floating rocky island in the air, pale luminous stars and little amber fireflies, stone bridge and slender waterfalls, bright rose peach horizon low on the right. Silhouette of an elegant small winged dragon in the distant pink sky flying near the castle. A few small floating islands for depth. Spectacular, cosy, inspiring. Composition is critical: the entire LEFT 46% of the frame should be a quiet deep ink navy and indigo sky with a FEW stars and subtle distant atmospheric mountains only; we'll lay white type there later. Keep all bright focal subjects from x=54% to x=94% and vertically near the middle so it crops well as a wide banner. Right side layered periwinkle, lilac, deep purple tree silhouettes, rich emerald moss, glowing warm coral on clouds, many small inviting golden windows in the magical tower. Entire image is full bleed, no border, no logos, no words, no typography, no watermark, no game interface, no thick outline frame. No photorealism, no existing franchise references, no 3D plastic.
+
+## Characters and rewards
+
+[View the six-sprite sheet](../art/party.webp)
+
+Use case: stylized-concept. Asset type: a transparent PNG sprite atlas for an ORIGINAL educational pixel-art fantasy game. Create a precise 3-column by 2-row grid of SIX isolated, independent full-body sprites on a truly transparent background, no visible grid. Overall sheet aspect ratio 3:2 landscape with six equal square cells. Each character exactly centered within its cell with generous transparent padding all around, feet INSIDE its cell. Do NOT place a background, scene, lettering, floor or shadow. No overlaps. Render all in a single, polished classic 16-bit pixel art style, crisp intentional chunky pixel stair-steps, richly saturated luminous palette, readable at small sizes, thick deep-indigo outlines and limited highlights. Completely original, expressive and charming. Top-left, a brave friendly dark-skinned student explorer, short wavy black hair, wearing a flowing purple cloak and golden scarf, leather satchel, holding a tiny shining open book in a confident heroic stance facing RIGHT. Top-middle, a mischievous bright teal round forest slime with a leaf sprout and big curious eyes facing LEFT. Top-right, a little orange owl wizard with purple hood, raised wings holding a tiny wand facing LEFT. Bottom-left, a chunky dark blue stone golem guardian with large fists, teal rune crystals and glowing eyes facing LEFT. Bottom-middle, the final boss, a striking fierce royal violet dragon with curved golden horns, sharp teeth, spread magenta wings, bright eyes and orange fire in its mouth, facing LEFT. Bottom-right, a single trophy-like open wooden treasure chest full of glowing gold coins with golden star sparkles. Exact grid midpoints x=16.67%, 50%, 83.33%, y=25%,75%. Each sprite must occupy at most 78% of its own square. Full objects, no clipping. Transparent cutouts only, no writing, no contact shadows, no captions, no UI.
+
+## Course icons
+
+[View the eight-item sheet](../art/items.webp)
+
+Use case: stylized-concept. Create a transparent PNG game item sprite atlas in a perfect 4 column by 2 row REGULAR GRID at landscape 2:1 aspect ratio. Exactly EIGHT independent square cells, each with one colorful isolated item centered inside an empty square of transparent background. Equal dimensions and generous invisible padding of at least 12% on EACH side of each item, no touching, no shadows, no visible grid or tiles. Chunky high-quality 16-bit pixel art. Deliberately chunky square pixels, crisp edges, deep navy outlines and limited, bright jewel-coloured shading for instant readability at thumbnail sizes, classic charming fantasy RPG inventory items mixed with student themes. TOP ROW, left to right at x=12.5,37.5,62.5,87.5 percent and y=25 percent: 1. A cute lavender retro computer with bright teal glowing screen and smiling two pixel eyes; 2. an open blue spellbook with a glowing teal pair of code angle brackets floating above the pages; 3. a gold and violet geometric crystalline polyhedron like a twenty-sided gemstone, no numbers; 4. a mint teal and aquamarine 3-by-3 segmented matrix puzzle cube. BOTTOM ROW, left to right at same x positions y=75 percent: 5. A purple and gold computer circuit chip with little glowing circuit traces; 6. a bright golden lightning bolt on a red and copper coil; 7. a coral and golden megaphone with two tiny white emphasis strokes; 8. a miniature blue white red French flag on a small decorative golden stand. Thick dark outlines. Each must stay centered in its own cell, with no loose particles outside. NO typography, labels, numbers, backgrounds, UI or frames. Original design, transparent background, PNG cutouts.
+
+## Action poses and notebook sample
+
+[View the battle atlas](../art/poses.webp) · [View the sample handwriting](../art/handwriting.webp)
+
+The battle atlas has a row for each character. Each row includes a ready pose, a windup, a release and a reaction. The display uses individual crop bounds for the 20 poses. The effects and damage indicators are CSS animations and can be switched off.
+
+The notebook sample is a synthetic page of English handwriting created for testing. It shows a seven-second job receiving a three-second turn. The app reads the actual image with the same offline worker used for a learner’s photos.
+
+## Interface
+
+The interface uses DM Sans, Plus Jakarta Sans, Pixelify Sans, and Lucide. See the [third-party notices](../THIRD_PARTY_NOTICES.txt) for credits.

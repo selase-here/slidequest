@@ -1,0 +1,1588 @@
+{
+  "id": "discrete",
+  "short": "Discrete Maths",
+  "title": "Discrete Mathematics",
+  "description": "Logic, proofs, sets, graphs and counting",
+  "art": 2,
+  "tint": "#ffebd2",
+  "decks": [
+    {
+      "id": "discrete-20",
+      "course": "discrete",
+      "label": "Lecture 1A",
+      "title": "Discrete structures",
+      "format": "pptx",
+      "count": 18,
+      "lessons": [
+        {
+          "id": "dm-discrete",
+          "title": "Model a problem with separate choices",
+          "range": [
+            3,
+            16
+          ],
+          "body": [
+            "You can count a collection of students even when you cannot list every possible measurement of their heights. A discrete model focuses on the separate items and the relationships that matter.",
+            "The same problem can use several structures. A set describes participants, a relation describes conflicts and a graph displays who cannot share a slot."
+          ],
+          "questions": [
+            {
+              "q": "Which quantity is naturally discrete?",
+              "choices": [
+                "The number of students in a lab",
+                "Exact elapsed time on a continuous scale",
+                "Exact temperature on a continuous scale"
+              ],
+              "why": "A headcount changes in whole units."
+            },
+            {
+              "q": "In a timetable graph, two quizzes are connected when someone cannot sit them at the same time. Which conflict does an edge record?",
+              "choices": [
+                "The quizzes share a student",
+                "The quizzes have equal marks",
+                "The quizzes have different names"
+              ],
+              "why": "The relationship was chosen to capture a scheduling conflict."
+            },
+            {
+              "q": "Which object represents a quiz in a timetable graph?",
+              "choices": [
+                "A vertex",
+                "An entire timetable",
+                "The length of a cable"
+              ],
+              "why": "Each separate quiz has its own point in the graph. Connections represent time conflicts."
+            },
+            {
+              "q": "A class has to pick one of four sessions. Which model captures the available choices?",
+              "choices": [
+                "A set of four slots",
+                "Every real number",
+                "Only the duration of the lesson"
+              ],
+              "why": "A set lists the separate choices. The exact duration does not specify which sessions are available."
+            }
+          ],
+          "cue": "What makes a mathematical model discrete?",
+          "answer": "Its objects or choices can be distinguished individually, such as vertices, whole numbers, symbols or timetable slots.",
+          "example": "Schedule three quizzes",
+          "steps": [
+            "Two quizzes must use different rooms if they run at the same time. A student takes both maths and programming.",
+            "Make each quiz a vertex. Join two vertices whenever one student takes both.",
+            "Assign time slots so connected vertices have different slots. A third quiz with no conflict can share either slot if a room is available."
+          ],
+          "intro": "A headcount moves from four students to five in a single step. By contrast, a length can be measured more and more finely. Discrete maths describes separate objects and choices. For a timetable, draw a dot for each quiz. Join two dots when a student needs to sit both quizzes. A line warns you that those two quizzes need different times. The available time slots form a set of separate choices.",
+          "glossary": [
+            {
+              "term": "vertex",
+              "meaning": "A point representing one object in a graph."
+            },
+            {
+              "term": "edge",
+              "meaning": "A connection between two points that represents a relationship."
+            },
+            {
+              "term": "graph",
+              "meaning": "A model of objects and their connections, drawn using points and lines."
+            },
+            {
+              "term": "discrete",
+              "meaning": "Describes a collection whose items can be distinguished and counted separately."
+            }
+          ],
+          "finale": {
+            "q": "Quiz A conflicts with B. Quiz C has no conflicts. With enough rooms, which pair can share a time slot?",
+            "choices": [
+              "A and C",
+              "A and B",
+              "No pair can share a slot"
+            ],
+            "why": "There is no connection between A and C in this conflict model. Only A and B are required to run at different times."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-21",
+      "course": "discrete",
+      "label": "Lecture 1B",
+      "title": "Modelling and algorithms",
+      "format": "pptx",
+      "count": 24,
+      "lessons": [
+        {
+          "id": "dm-spanning",
+          "title": "Connect towns at minimum total cost",
+          "range": [
+            5,
+            13
+          ],
+          "body": [
+            "For a proposed fibre network, towns can be vertices and cable costs can be edge weights. Connecting all towns cheaply is a different task from finding the quickest trip between two towns.",
+            "Prim’s algorithm starts with one vertex. At each step choose a cheapest edge with one endpoint inside the tree and the other outside. Stop when all vertices are included."
+          ],
+          "questions": [
+            {
+              "q": "How many edges does a spanning tree of five vertices have?",
+              "choices": [
+                "4",
+                "5",
+                "10"
+              ],
+              "why": "A tree with n vertices has n − 1 edges."
+            },
+            {
+              "q": "Which edge is eligible for the next Prim step?",
+              "choices": [
+                "One connecting the tree to an unvisited vertex",
+                "One with both ends already in the tree",
+                "Any loop"
+              ],
+              "why": "Each step must expand the connected set by one vertex."
+            }
+          ],
+          "cue": "What does a minimum spanning tree do?",
+          "answer": "It connects every vertex of a connected, weighted, undirected graph without cycles and with the smallest possible total edge weight.",
+          "example": "Connect three sites",
+          "steps": [
+            "The links cost AB = 4, AC = 8 and BC = 3. Start at A.",
+            "Choose AB for 4. From the connected pair, BC for 3 costs less than AC for 8.",
+            "The two chosen links connect all three sites for 7. Adding AC would create a cycle."
+          ],
+          "intro": "Draw towns as dots and possible roads as lines labelled with costs. Start with one town. Prim’s method adds the cheapest road with exactly one end already in the connected group. Each road brings in one new town. After starting with one of n towns, you therefore need n − 1 roads to reach the rest without a cycle.",
+          "glossary": [
+            {
+              "term": "weight",
+              "meaning": "The number assigned to an edge, such as its construction cost."
+            },
+            {
+              "term": "cycle",
+              "meaning": "A route through edges that returns to its starting point without reusing an edge."
+            }
+          ],
+          "finale": {
+            "q": "A and B are connected. AB costs 1, BC costs 5, AC costs 7, and CD costs 2. Which road can Prim’s method add next?",
+            "choices": [
+              "BC",
+              "CD",
+              "AB"
+            ],
+            "why": "AB stays inside the group. CD has both ends outside. BC is the cheapest road crossing from a connected town to a new one."
+          }
+        },
+        {
+          "id": "dm-loop",
+          "title": "Build a sum one step at a time",
+          "range": [
+            14,
+            22
+          ],
+          "body": [
+            "An assignment updates the stored state. A conditional chooses a branch. An iteration lets one group of instructions handle any permitted input size.",
+            "For a sum of squares, keep the number being squared separate from the running total. Check the meaning of the total after every pass."
+          ],
+          "questions": [
+            {
+              "q": "Start total at 0. For k = 1, 2, 3, add k² to total. What does total contain after the third pass?",
+              "choices": [
+                "14",
+                "9",
+                "6"
+              ],
+              "why": "1² + 2² + 3² = 1 + 4 + 9."
+            },
+            {
+              "q": "What initial total works for an empty sum?",
+              "choices": [
+                "0",
+                "1",
+                "−1"
+              ],
+              "why": "Adding zero leaves every later sum unchanged."
+            }
+          ],
+          "cue": "What does an iterative statement do?",
+          "answer": "It repeats a block using a counter or condition to determine when to stop.",
+          "example": "Sum 1² through 4²",
+          "steps": [
+            "Set total to zero. For k from 1 through 4, add k².",
+            "The successive totals are 1, 5, 14 and 30.",
+            "After each pass, total equals the sum of squares through the current k."
+          ],
+          "intro": "A loop runs instructions again while a rule permits it. For a sum of squares, begin with zero because no numbers have contributed yet. Let k start at 1. The first pass adds 1 × 1. The second adds 2 × 2 to the previous total, giving 5. Keep the current square and the running total in separate columns.",
+          "glossary": [
+            {
+              "term": "iteration",
+              "meaning": "One pass through a repeated group of instructions."
+            },
+            {
+              "term": "square",
+              "meaning": "The result of multiplying a number by itself."
+            }
+          ],
+          "finale": {
+            "q": "The total after adding 1², 2² and 3² is 14. Which update adds the next square?",
+            "choices": [
+              "14 + 16",
+              "14 + 4",
+              "14 × 4"
+            ],
+            "why": "The next index is 4. Its square is 4 × 4 = 16, so the accumulated total becomes 30."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-22",
+      "course": "discrete",
+      "label": "Lecture 1C",
+      "title": "Number systems",
+      "format": "pptx",
+      "count": 70,
+      "lessons": [
+        {
+          "id": "dm-place",
+          "title": "Weights in any base",
+          "range": [
+            3,
+            34
+          ],
+          "lab": "bits",
+          "body": [
+            "A base describes the number of distinct digits. Base eight uses 0 through 7 and hexadecimal adds A through F after 9. The same written digits can mean different values in different bases.",
+            "Expand each digit times its weight. The exponent follows position, including positions where the digit happens to be zero."
+          ],
+          "questions": [
+            {
+              "q": "Which is an invalid octal number?",
+              "choices": [
+                "182",
+                "127",
+                "700"
+              ],
+              "why": "The digit 8 falls outside the base-eight digit set."
+            },
+            {
+              "q": "What is 21 in base four worth in decimal?",
+              "choices": [
+                "9",
+                "6",
+                "21"
+              ],
+              "why": "Two groups of four plus one make nine."
+            }
+          ],
+          "cue": "What is the value of the third whole-number place from the right in base b?",
+          "answer": "It is b². The units place starts at b⁰ and each step left multiplies its weight by b.",
+          "example": "Compare two readings of 103",
+          "steps": [
+            "In base eight, 103 means 1 × 64 + 0 × 8 + 3 = 67.",
+            "In decimal, the weights are 100, 10 and 1, so it means 103.",
+            "In base two it is invalid because 3 is not a digit in that system."
+          ],
+          "intro": "A base tells you how many digits are available and how the column weights grow. Base eight allows 0 through 7, so the digit 8 cannot appear. Base four uses 0 through 3. In base four the columns from right to left are 1, 4, 16 and 64. For example, 12₄ is one group of four plus two units.",
+          "glossary": [
+            {
+              "term": "base",
+              "meaning": "The factor by which place weights grow as you move one position left."
+            },
+            {
+              "term": "octal",
+              "meaning": "The number system whose eight allowed digits run from 0 through 7."
+            }
+          ],
+          "finale": {
+            "q": "What is 103₄ in decimal?",
+            "choices": [
+              "19",
+              "7",
+              "103"
+            ],
+            "why": "The left digit contributes 1 × 16, the middle contributes 0 × 4 and the last contributes 3 × 1. Add to get 19."
+          }
+        },
+        {
+          "id": "dm-fraction",
+          "title": "Fractional places and digital codes",
+          "range": [
+            35,
+            67
+          ],
+          "lab": "bits",
+          "body": [
+            "To the right of a binary point, positions weigh one half, one quarter, one eighth and so on. Some values repeat forever in a new base.",
+            "In binary-coded decimal, each decimal digit gets a separate four-bit pattern. A character code or a pixel format gives stored bits yet another meaning. State the interpretation before converting."
+          ],
+          "questions": [
+            {
+              "q": "What is 0.11₂ in decimal?",
+              "choices": [
+                "0.75",
+                "0.11",
+                "0.5"
+              ],
+              "why": "The set bits contribute one half and one quarter."
+            },
+            {
+              "q": "What is the 8421 BCD encoding of decimal 12?",
+              "choices": [
+                "0001 0010",
+                "0000 1100",
+                "0010 0001"
+              ],
+              "why": "Encode the digit 1 and then the digit 2."
+            }
+          ],
+          "cue": "How do you turn a fractional part into binary digits?",
+          "answer": "Repeatedly multiply the fractional remainder by two and record each whole-number part in order.",
+          "example": "Convert 0.625",
+          "steps": [
+            "0.625 × 2 = 1.25, so the first digit is 1. Continue with 0.25.",
+            "0.25 × 2 = 0.5 gives 0. Then 0.5 × 2 = 1 gives 1 and no remainder.",
+            "The result 0.101₂ checks as 1/2 + 1/8."
+          ],
+          "intro": "On the right of a binary point, the first bit weighs one half, the second one quarter and the third one eighth. For example, 0.101₂ means 1/2 + 1/8. Binary-coded decimal (BCD) treats each decimal digit separately. In 8421 BCD the four places weigh 8, 4, 2 and 1, so decimal 23 becomes 0010 0011.",
+          "glossary": [
+            {
+              "term": "fraction",
+              "meaning": "A part of a unit represented by places after the point in a positional numeral."
+            },
+            {
+              "term": "nibble",
+              "meaning": "A group of four bits, enough for one 8421 BCD digit."
+            }
+          ],
+          "finale": {
+            "q": "A BCD display reads 0011 0101. What decimal digits should it show?",
+            "choices": [
+              "35",
+              "53",
+              "8"
+            ],
+            "why": "Read the two groups separately. The first is 2 + 1 = 3 and the second is 4 + 1 = 5."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-23",
+      "course": "discrete",
+      "label": "Lecture 1D",
+      "title": "Cryptography vocabulary and number theory",
+      "format": "pptx",
+      "count": 26,
+      "lessons": [
+        {
+          "id": "dm-crypto",
+          "title": "Messages and keys",
+          "range": [
+            2,
+            12
+          ],
+          "body": [
+            "A cipher specifies a transformation. A key selects how that transformation operates. Historical alphabet substitutions illustrate how symbols can change under a fixed rule.",
+            "In public-key encryption, a sender uses the recipient’s public key. The recipient uses the matching private key to decrypt. RSA is one example of a public-key system."
+          ],
+          "questions": [
+            {
+              "q": "Which term describes an encrypted message?",
+              "choices": [
+                "Ciphertext",
+                "Plaintext",
+                "A file extension"
+              ],
+              "why": "Ciphertext is the output of encryption."
+            },
+            {
+              "q": "Whose public key is used when encrypting a message for one recipient?",
+              "choices": [
+                "The intended recipient’s",
+                "An unrelated student’s",
+                "The first person to open the app’s"
+              ],
+              "why": "The recipient has the corresponding private key."
+            }
+          ],
+          "cue": "What do plaintext and ciphertext mean?",
+          "answer": "Plaintext is the original message. Ciphertext is the representation produced by encryption.",
+          "example": "Trace a message from writer to reader",
+          "steps": [
+            "A writer starts with a meeting time in readable form. That is the plaintext.",
+            "The writer encrypts it for the intended reader and sends the ciphertext.",
+            "The reader uses the matching private key with the decryption procedure to recover the message."
+          ],
+          "intro": "Imagine sending a private appointment time. The readable time is the plaintext. Encryption produces ciphertext to send. In public-key encryption, a recipient can share the public part of a key pair with senders while keeping the private part to themselves. A sender should use the verified public key of the person meant to read the message.",
+          "glossary": [
+            {
+              "term": "plaintext",
+              "meaning": "The original readable message before encryption."
+            },
+            {
+              "term": "ciphertext",
+              "meaning": "The protected representation produced by encrypting a message."
+            }
+          ],
+          "finale": {
+            "q": "A classmate asks which part of their encryption key pair to share with people who want to message them. What should they share?",
+            "choices": [
+              "Their public key",
+              "Their private key",
+              "Both keys"
+            ],
+            "why": "Senders use the public part for encryption. The matching private part stays with the recipient."
+          }
+        },
+        {
+          "id": "dm-gcd",
+          "title": "Common divisors and Bézout’s identity",
+          "range": [
+            13,
+            25
+          ],
+          "body": [
+            "The Euclidean algorithm replaces a pair of positive numbers with the smaller number and the remainder. This preserves their common divisors. Continue until the remainder is zero.",
+            "Back-substitution expresses the last nonzero remainder using the starting numbers. This arithmetic also provides a way to check that a claimed identity is correct."
+          ],
+          "questions": [
+            {
+              "q": "What is the greatest common divisor of 24 and 18?",
+              "choices": [
+                "6",
+                "12",
+                "3"
+              ],
+              "why": "24 leaves remainder 6 on division by 18, and 18 is divisible by 6."
+            },
+            {
+              "q": "Which equality expresses 4 as a combination of 12 and 8?",
+              "choices": [
+                "4 = 12 − 8",
+                "4 = 12 + 8",
+                "4 = 8 − 12"
+              ],
+              "why": "The coefficients are 1 and −1."
+            }
+          ],
+          "cue": "What does Bézout’s identity say?",
+          "answer": "For two integers, not both zero, their positive greatest common divisor can be written as an integer linear combination of them.",
+          "example": "Pack 30 blue and 18 gold counters in identical groups",
+          "steps": [
+            "30 = 1 × 18 + 12. Next, 18 = 1 × 12 + 6. Finally, 12 = 2 × 6.",
+            "The greatest common divisor is 6. Each of six groups can have five blue and three gold counters.",
+            "Substitute back to check 6 = 18 − 12 = 2 × 18 − 30."
+          ],
+          "intro": "A divisor splits a whole number into equal groups with no remainder. To split 12 blue and 8 red counters into the greatest possible number of identical groups, list the shared divisors 1, 2 and 4. The greatest is 4. A linear combination lets you multiply each starting number by an integer and add, including negative multiples.",
+          "glossary": [
+            {
+              "term": "divisor",
+              "meaning": "A number that divides another exactly, leaving zero remainder."
+            },
+            {
+              "term": "remainder",
+              "meaning": "The amount left after making as many complete groups as possible."
+            }
+          ],
+          "finale": {
+            "q": "A box contains 15 green and 10 yellow counters. What is the largest number of identical bags you can fill using every counter?",
+            "choices": [
+              "5",
+              "10",
+              "15"
+            ],
+            "why": "Five bags can each contain three green and two yellow counters. No larger number divides both totals exactly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-24",
+      "course": "discrete",
+      "label": "Lecture 2",
+      "title": "Logic and valid arguments",
+      "format": "pptx",
+      "count": 36,
+      "lessons": [
+        {
+          "id": "dm-truth",
+          "title": "Propositions and truth tables",
+          "range": [
+            1,
+            12
+          ],
+          "body": [
+            "A proposition is a statement with a truth value. A false statement still counts. A command or an unanswered question has a different role.",
+            "Negation flips a truth value. A conjunction p ∧ q requires both statements. Inclusive disjunction p ∨ q needs at least one. Two expressions are equivalent when every output row agrees."
+          ],
+          "questions": [
+            {
+              "q": "Which is a proposition?",
+              "choices": [
+                "Nine is even.",
+                "Close the door.",
+                "Is it raining?"
+              ],
+              "why": "“Nine is even” is false, but has a definite truth value."
+            },
+            {
+              "q": "How many rows are required for three independent propositions?",
+              "choices": [
+                "8",
+                "6",
+                "3"
+              ],
+              "why": "Each input has two possible values, so 2 × 2 × 2 = 8."
+            }
+          ],
+          "cue": "How many rows does a complete truth table need?",
+          "answer": "With n independent propositions there are 2ⁿ input combinations.",
+          "example": "Evaluate ¬(p ∧ q)",
+          "steps": [
+            "Take p as true and q as false. The inner conjunction is false.",
+            "Negate it to obtain true.",
+            "Now evaluate ¬p ∨ ¬q. False OR true gives true. Check the other three rows to establish equivalence."
+          ],
+          "intro": "A proposition is a statement that can be true or false. A false statement such as “three is even” still qualifies. A request such as “open the door” has no truth value. In a table, each independent proposition doubles the possibilities. Two propositions give TT, TF, FT and FF, so two columns require four input rows.",
+          "glossary": [
+            {
+              "term": "proposition",
+              "meaning": "A statement with a truth value, even if the statement is false."
+            },
+            {
+              "term": "independent",
+              "meaning": "Describes inputs that can each take either value without another input fixing it."
+            }
+          ],
+          "finale": {
+            "q": "Four switches can each be on or off independently. How many input rows would a complete table contain?",
+            "choices": [
+              "16",
+              "8",
+              "4"
+            ],
+            "why": "Each new switch doubles the number of possibilities. Four switches give 2 × 2 × 2 × 2 = 16."
+          }
+        },
+        {
+          "id": "dm-valid",
+          "title": "Implication and argument validity",
+          "range": [
+            13,
+            34
+          ],
+          "body": [
+            "The contrapositive ¬q → ¬p is equivalent to p → q. The converse q → p need not follow. A tautology holds on every truth-table row.",
+            "An argument is valid when no row makes every premise true and the conclusion false. Look for such a counterexample before accepting an argument."
+          ],
+          "questions": [
+            {
+              "q": "Which is the contrapositive of P → Q?",
+              "choices": [
+                "¬Q → ¬P",
+                "Q → P",
+                "¬P → ¬Q"
+              ],
+              "why": "Reverse the direction and negate both parts."
+            },
+            {
+              "q": "Which row disproves an argument’s validity?",
+              "choices": [
+                "True premises with a false conclusion",
+                "A false premise and a true conclusion",
+                "All premises and the conclusion true"
+              ],
+              "why": "Validity rules out exactly that counterexample."
+            }
+          ],
+          "cue": "What single case makes p → q false?",
+          "answer": "The premise p is true while the conclusion q is false.",
+          "example": "Reason about a test",
+          "steps": [
+            "Assume “If the code compiles, the syntax check passes.” You also know the syntax check failed.",
+            "If the code had compiled, the check would have passed. That contradicts the second premise.",
+            "Conclude that the code did not compile. This is modus tollens."
+          ],
+          "intro": "Read P → Q as “if P, then Q”. It fails only when P holds and Q does not. To form the contrapositive, reverse the order and negate both parts. The symbol ¬ means “not”. An argument fails a validity check if even one possible row makes all its premises true and its conclusion false.",
+          "glossary": [
+            {
+              "term": "premise",
+              "meaning": "A statement used as a starting assumption in an argument."
+            },
+            {
+              "term": "contrapositive",
+              "meaning": "The equivalent conditional formed by reversing and negating both parts."
+            }
+          ],
+          "finale": {
+            "q": "If a shape is a square, it has four sides. Which conditional is the contrapositive?",
+            "choices": [
+              "If it lacks four sides, it is not a square",
+              "If it has four sides, it is a square",
+              "If it is not a square, it lacks four sides"
+            ],
+            "why": "Start with the failure of the conclusion and deduce the failure of the premise. Reversing alone would wrongly include other quadrilaterals."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-27",
+      "course": "discrete",
+      "label": "Lecture 3",
+      "title": "Methods of proof",
+      "format": "pptx",
+      "count": 28,
+      "lessons": [
+        {
+          "id": "dm-quantifiers",
+          "title": "Universal and existential claims",
+          "range": [
+            2,
+            11
+          ],
+          "body": [
+            "The universal quantifier ∀ covers every member of a specified domain. The existential quantifier ∃ asks for one or more witnesses. Changing the domain can change the result.",
+            "One counterexample disproves a universal claim. A successful example alone generally cannot prove that a statement holds everywhere."
+          ],
+          "questions": [
+            {
+              "q": "What is enough to establish ∃x P(x)?",
+              "choices": [
+                "One valid witness",
+                "An empty list",
+                "One counterexample to P"
+              ],
+              "why": "The existential claim needs at least one object satisfying P."
+            },
+            {
+              "q": "Which claim negates “every file is saved”?",
+              "choices": [
+                "At least one file is unsaved",
+                "No file is saved",
+                "Every file is saved twice"
+              ],
+              "why": "Negation only requires one exception."
+            }
+          ],
+          "cue": "How do you negate “every x has property P”?",
+          "answer": "Say that at least one x in the domain does not have property P.",
+          "example": "Test whether x² ≥ x",
+          "steps": [
+            "For a positive integer, multiplying x by at least one keeps or increases it.",
+            "For the real number 1/2, the square is 1/4, which is smaller.",
+            "The claim holds on positive integers but fails on all real numbers."
+          ],
+          "intro": "Specify the collection being discussed first. The symbol ∀ makes a claim about every member. The symbol ∃ requires at least one member that works. To show all the books are labelled, inspect every book or use a general reason. To refute that claim, a single unlabelled book is enough.",
+          "glossary": [
+            {
+              "term": "witness",
+              "meaning": "A specific example showing that an existence claim is true."
+            },
+            {
+              "term": "universal",
+              "meaning": "Describes a claim that must hold for every member of the chosen domain."
+            }
+          ],
+          "finale": {
+            "q": "What is the negation of “at least one switch is on” if switches are either on or off?",
+            "choices": [
+              "Every switch is off",
+              "At least one switch is off",
+              "Exactly one switch is on"
+            ],
+            "why": "An existence claim fails only when no example satisfies it. One off switch would still allow another switch to be on."
+          }
+        },
+        {
+          "id": "dm-prove",
+          "title": "Direct proof and contradiction",
+          "range": [
+            12,
+            16
+          ],
+          "body": [
+            "A direct proof of P → Q starts with P and derives Q. A contrapositive proof assumes ¬Q and derives ¬P. Use the definitions of the objects instead of relying only on examples.",
+            "An integer is even if it equals 2k for some integer k. An odd integer has form 2k + 1. These forms make many parity arguments short."
+          ],
+          "questions": [
+            {
+              "q": "What expression represents an arbitrary odd integer k′?",
+              "choices": [
+                "2k + 1 for integer k",
+                "2k for integer k",
+                "4k for integer k"
+              ],
+              "why": "Dividing 2k + 1 by two leaves remainder one."
+            },
+            {
+              "q": "Which method proves P → Q by deriving ¬P from ¬Q?",
+              "choices": [
+                "Contrapositive proof",
+                "Listing examples",
+                "Induction without a base case"
+              ],
+              "why": "The contrapositive has the same truth conditions as the original implication."
+            }
+          ],
+          "cue": "How does a proof by contradiction begin?",
+          "answer": "Assume the statement you want to prove is false, then derive an impossibility.",
+          "example": "Prove that two odd integers have an even sum",
+          "steps": [
+            "Represent them by 2a + 1 and 2b + 1 for integers a and b.",
+            "Their sum is 2a + 2b + 2 = 2(a + b + 1).",
+            "The bracket is an integer. The sum is twice an integer and therefore even."
+          ],
+          "intro": "An even integer can be written 2k for an integer k. The next integer, 2k + 1, is odd. A direct proof starts with the given property and derives the result. A contrapositive proof of P → Q starts with ¬Q and derives ¬P. A contradiction proof assumes the claim fails and reaches something impossible.",
+          "glossary": [
+            {
+              "term": "contradiction",
+              "meaning": "A proof method that reaches an impossibility after assuming the claim is false."
+            },
+            {
+              "term": "integer",
+              "meaning": "A whole number, its negative, or zero."
+            }
+          ],
+          "finale": {
+            "q": "Writing two odd numbers as 2a + 1 and 2b + 1 gives a sum of 2(a + b + 1). What follows?",
+            "choices": [
+              "The sum is even",
+              "The sum must be odd",
+              "The sum must be zero"
+            ],
+            "why": "The bracket is an integer, and twice any integer is even. This directly proves the claim for any two odd integers."
+          }
+        },
+        {
+          "id": "dm-induction",
+          "title": "Induction",
+          "range": [
+            17,
+            26
+          ],
+          "body": [
+            "The induction hypothesis is the statement for k. It is a temporary assumption used to establish the next case, so write out exactly what changes at k + 1.",
+            "When a sequence is defined by adding one term, isolate that term. Apply the hypothesis to the remaining part and simplify."
+          ],
+          "questions": [
+            {
+              "q": "To extend the sum 1 + 2 + … + k by one more consecutive integer, which term should you add?",
+              "choices": [
+                "k + 1",
+                "k − 1",
+                "2k"
+              ],
+              "why": "The next integer follows immediately after k."
+            },
+            {
+              "q": "What is missing if a proof only shows P(k) implies P(k + 1)?",
+              "choices": [
+                "A verified base case",
+                "A new number system",
+                "A diagram"
+              ],
+              "why": "Without a starting case the implication need never establish any individual instance."
+            }
+          ],
+          "cue": "What two obligations make an induction proof complete?",
+          "answer": "Prove the base case. Then prove that truth at an arbitrary k implies truth at k + 1.",
+          "example": "Prove 1 + … + n = n(n + 1)/2 for n ≥ 1",
+          "steps": [
+            "At n = 1, both sides equal 1.",
+            "Assume the sum through k is k(k + 1)/2. Add k + 1.",
+            "Factor to get (k + 1)(k + 2)/2. This is the required formula at k + 1."
+          ],
+          "intro": "Picture a row of dominoes. You must push the first one and show that each falling domino knocks down the next. In an induction proof, verify the starting case, assume the claim holds at an arbitrary k, then establish it at k + 1. For a sum of consecutive positive integers, the new term is k + 1.",
+          "glossary": [
+            {
+              "term": "induction",
+              "meaning": "A proof method that combines a starting case with a step from one integer to its successor."
+            },
+            {
+              "term": "hypothesis",
+              "meaning": "The temporary assumption that the statement holds at k in the inductive step."
+            }
+          ],
+          "finale": {
+            "q": "A claim begins at n = 3. You prove it at 3, then show that each case implies the case two places later. Which value is still uncovered?",
+            "choices": [
+              "4",
+              "5",
+              "7"
+            ],
+            "why": "Steps of two from 3 reach 5, 7 and other odd values. You need a starting case for 4 too, or a step of one."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-18",
+      "course": "discrete",
+      "label": "Set theory",
+      "title": "Set operations and identities",
+      "format": "pdf",
+      "count": 19,
+      "lessons": [
+        {
+          "id": "dm-venn",
+          "title": "Read a Venn diagram",
+          "range": [
+            2,
+            12
+          ],
+          "body": [
+            "A set collects distinct elements. Its cardinality counts them once each. In roster notation order does not matter. In set-builder notation a property determines membership.",
+            "A difference A ∖ B keeps members of A outside B. A complement depends on the chosen universal set. In a Venn diagram, name the universe before shading anything."
+          ],
+          "questions": [
+            {
+              "q": "If A = {r, s} and B = {s, t}, what is A ∩ B?",
+              "choices": [
+                "{s}",
+                "{r, t}",
+                "{r, s, t}"
+              ],
+              "why": "Only s belongs to both sets."
+            },
+            {
+              "q": "Which operation selects students in exactly one of two clubs?",
+              "choices": [
+                "Symmetric difference",
+                "Intersection",
+                "Ordinary union"
+              ],
+              "why": "It keeps the two non-overlapping parts."
+            }
+          ],
+          "cue": "How do union, intersection and symmetric difference differ?",
+          "answer": "A union includes either set or both. An intersection keeps the overlap. A symmetric difference keeps elements in exactly one set.",
+          "example": "Compare two study groups",
+          "steps": [
+            "Let A = {1, 2, 4} and B = {2, 3, 4}. Their intersection is {2, 4}.",
+            "The union is {1, 2, 3, 4}. Remove the overlap to obtain the symmetric difference {1, 3}.",
+            "A ∖ B keeps just 1, whereas B ∖ A keeps just 3."
+          ],
+          "intro": "A set lists distinct objects. Draw each club as a circle. Someone in both clubs goes in the overlap, written A ∩ B. The union A ∪ B takes everything inside either circle. The symmetric difference keeps the two outside pieces of the circles while leaving out the overlap.",
+          "glossary": [
+            {
+              "term": "intersection",
+              "meaning": "The set of elements that belong to both of the given sets."
+            },
+            {
+              "term": "union",
+              "meaning": "The set containing every member of either set, counted once."
+            }
+          ],
+          "finale": {
+            "q": "A = {1, 2, 3} and B = {3, 4}. Which elements are in exactly one of these sets?",
+            "choices": [
+              "{1, 2, 4}",
+              "{3}",
+              "{1, 2, 3, 4}"
+            ],
+            "why": "The element 3 occurs in both sets. Remove it from the union to obtain the symmetric difference."
+          }
+        },
+        {
+          "id": "dm-identity",
+          "title": "Prove a set identity",
+          "range": [
+            13,
+            19
+          ],
+          "body": [
+            "Translate membership into logic. Membership in a union means OR, in an intersection means AND, and in a complement means NOT.",
+            "De Morgan’s laws turn a negated intersection into a union of complements, or a negated union into an intersection of complements. Keep the universal set fixed."
+          ],
+          "questions": [
+            {
+              "q": "Which set equals (A ∪ B)ᶜ?",
+              "choices": [
+                "Aᶜ ∩ Bᶜ",
+                "Aᶜ ∪ Bᶜ",
+                "A ∩ B"
+              ],
+              "why": "Outside the union means outside both sets."
+            },
+            {
+              "q": "What is A ∩ Aᶜ?",
+              "choices": [
+                "The empty set",
+                "The entire universe",
+                "Always A"
+              ],
+              "why": "No element can be simultaneously in A and outside A."
+            }
+          ],
+          "cue": "How can you show that two sets are equal?",
+          "answer": "Show that every member of the first is in the second and every member of the second is in the first.",
+          "example": "Rewrite A ∖ B",
+          "steps": [
+            "Take an arbitrary element x. Membership in A ∖ B means x belongs to A and does not belong to B.",
+            "The second condition means x belongs to Bᶜ.",
+            "Those conditions together mean x belongs to A ∩ Bᶜ. Each step is reversible."
+          ],
+          "intro": "Fix a universe of possible elements. The complement Aᶜ contains everything in that universe outside A. To be outside A ∪ B, an element must be outside A and outside B. In symbols, (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ. This is one of De Morgan’s laws. No element can be both inside A and outside it.",
+          "glossary": [
+            {
+              "term": "complement",
+              "meaning": "All elements of the chosen universe that lie outside a given set."
+            },
+            {
+              "term": "empty",
+              "meaning": "Describes a set that contains no elements."
+            }
+          ],
+          "finale": {
+            "q": "In the universe {1, 2, 3, 4}, let A = {1, 3} and B = {3}. What is (A ∪ B)ᶜ?",
+            "choices": [
+              "{2, 4}",
+              "{1, 3}",
+              "{3}"
+            ],
+            "why": "The union is {1, 3}. Removing these elements from the universe leaves {2, 4}."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-29",
+      "course": "discrete",
+      "label": "Lecture 4",
+      "title": "Sets, relations and partitions",
+      "format": "pptx",
+      "count": 48,
+      "lessons": [
+        {
+          "id": "dm-powers",
+          "title": "Power sets and ordered pairs",
+          "range": [
+            2,
+            22
+          ],
+          "body": [
+            "A subset can equal the original set. A proper subset cannot. The power set contains all subsets, including the empty set and the full set.",
+            "A Cartesian product A × B contains ordered pairs with a first component from A and a second from B. Its size is the product of the two set sizes. In an inclusion Hasse diagram, join subsets that differ by adding one element."
+          ],
+          "questions": [
+            {
+              "q": "How many subsets has a four-element set?",
+              "choices": [
+                "16",
+                "8",
+                "4"
+              ],
+              "why": "Four choices of include or exclude give 2⁴ = 16."
+            },
+            {
+              "q": "A has three members and B has two. How many pairs are in A × B?",
+              "choices": [
+                "6",
+                "5",
+                "9"
+              ],
+              "why": "Each of the three first entries pairs with either of two second entries."
+            }
+          ],
+          "cue": "Why does an n-element set have 2ⁿ subsets?",
+          "answer": "Each element has two independent possibilities, included or excluded.",
+          "example": "Build the subsets of {a,b}",
+          "steps": [
+            "Exclude both to obtain ∅. Include exactly one to obtain {a} or {b}. Include both to obtain {a,b}.",
+            "Arrange them by size with ∅ below the singletons and {a,b} above them.",
+            "Draw edges only between neighbouring levels where inclusion holds. There are four edges."
+          ],
+          "intro": "For each element, decide yes or no to including it in a subset. With three independent decisions there are 2 × 2 × 2 = 8 subsets, including the empty set. For a Cartesian product, choose a first element from A and a second from B. Every possible pairing counts, so multiply the two set sizes.",
+          "glossary": [
+            {
+              "term": "subset",
+              "meaning": "A set whose members all belong to another specified set."
+            },
+            {
+              "term": "Cartesian",
+              "meaning": "The kind of product that pairs each member of the first set with each member of the second, in order."
+            }
+          ],
+          "finale": {
+            "q": "A contains 2 elements and B contains 5. How many subsets of A and how many pairs in A × B are there?",
+            "choices": [
+              "4 subsets and 10 pairs",
+              "10 subsets and 4 pairs",
+              "2 subsets and 7 pairs"
+            ],
+            "why": "Two include-or-exclude choices give 2² subsets. Two options for the first coordinate times five for the second give ten pairs."
+          }
+        },
+        {
+          "id": "dm-properties",
+          "title": "Test a relation",
+          "range": [
+            23,
+            38
+          ],
+          "body": [
+            "A relation is a set of ordered pairs. Its matrix puts a 1 in row a, column b when (a,b) belongs to the relation. A directed diagram draws an arrow from a to b for that same entry.",
+            "Reflexive means every object relates to itself. Symmetric means every arrow has a reverse. Antisymmetric means opposite arrows between distinct objects are forbidden."
+          ],
+          "questions": [
+            {
+              "q": "A relation on {1,2} contains only (1,1) and (2,2). Is it reflexive?",
+              "choices": [
+                "Yes, both required pairs occur",
+                "No, it needs (1,2)",
+                "No, it needs distinct pairs only"
+              ],
+              "why": "Reflexivity asks for self-pairs."
+            },
+            {
+              "q": "The only pairs are (a,b) and (b,c) for three distinct objects. Which pair is needed for transitivity?",
+              "choices": [
+                "(a,c)",
+                "(c,a)",
+                "(a,a)"
+              ],
+              "why": "The two links must have a direct connection in the same direction."
+            }
+          ],
+          "cue": "How do you test a relation for transitivity?",
+          "answer": "Whenever a relates to b and b relates to c, verify that a relates to c.",
+          "example": "Check ≤ on {1,2,3}",
+          "steps": [
+            "Each number is at most itself, so all three diagonal pairs occur.",
+            "1 ≤ 2 but 2 ≤ 1 is false. Symmetry fails. Two distinct numbers cannot each be at most the other, so antisymmetry holds.",
+            "If a ≤ b and b ≤ c, then a ≤ c. This gives transitivity."
+          ],
+          "intro": "A relation is a collection of ordered pairs. Read (a, b) as “a relates to b”. Reflexivity requires a self-pair for every element. Symmetry requires the reversed pair whenever a pair occurs. Transitivity checks chains of two pairs and demands a direct shortcut from the first element to the last.",
+          "glossary": [
+            {
+              "term": "reflexive",
+              "meaning": "Describes a relation that links every element to itself."
+            },
+            {
+              "term": "symmetric",
+              "meaning": "Describes a relation that contains the reverse of every pair it contains."
+            }
+          ],
+          "finale": {
+            "q": "The relation on {1, 2} has (1, 1), (2, 2) and (1, 2). Which missing pair would make it symmetric?",
+            "choices": [
+              "(2, 1)",
+              "(1, 2)",
+              "(2, 2)"
+            ],
+            "why": "The two self-pairs already reverse to themselves. The opposite direction of (1, 2) must be added."
+          }
+        },
+        {
+          "id": "dm-partition",
+          "title": "Equivalence classes",
+          "range": [
+            39,
+            46
+          ],
+          "body": [
+            "An equivalence class groups everything related to a chosen representative. Two such classes are either identical or disjoint. Together they cover the original set.",
+            "A partition consists of nonempty, pairwise disjoint groups whose union is the whole set. Sharing a group then defines an equivalence relation."
+          ],
+          "questions": [
+            {
+              "q": "Which collection partitions {1,2,3}?",
+              "choices": [
+                "{1} and {2,3}",
+                "{1,2} and {2,3}",
+                "{1} and {2}"
+              ],
+              "why": "Only the first collection covers everything exactly once."
+            },
+            {
+              "q": "Under “same remainder modulo 3”, which number belongs to the class of 2?",
+              "choices": [
+                "8",
+                "7",
+                "9"
+              ],
+              "why": "Eight gives remainder 2 on division by 3."
+            }
+          ],
+          "cue": "Which three properties define an equivalence relation?",
+          "answer": "It must be reflexive, symmetric and transitive.",
+          "example": "Partition by remainder",
+          "steps": [
+            "Use {0,1,2,3,4,5} and relate numbers with equal remainders on division by 3.",
+            "The groups are {0,3}, {1,4} and {2,5}.",
+            "Every number belongs to one group. The class of 4 is the same as the class of 1."
+          ],
+          "intro": "A partition sorts everything into nonempty groups with no overlap. A relation of “same group” is reflexive, symmetric and transitive. For remainders on division by three, 2, 5 and 8 are in one group because each leaves 2. An item must appear exactly once across all the groups.",
+          "glossary": [
+            {
+              "term": "partition",
+              "meaning": "A collection of nonempty groups that covers the whole set without overlap."
+            },
+            {
+              "term": "equivalence",
+              "meaning": "The kind of relation that is reflexive, symmetric and transitive."
+            }
+          ],
+          "finale": {
+            "q": "Group whole numbers by remainder on division by three. Which pair must be in the same group?",
+            "choices": [
+              "4 and 10",
+              "4 and 6",
+              "4 and 8"
+            ],
+            "why": "4 = 3 + 1 and 10 = 9 + 1. Both leave 1, while 6 leaves 0 and 8 leaves 2."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-30",
+      "course": "discrete",
+      "label": "Lectures 5–6",
+      "title": "Functions and combinatorics",
+      "format": "pptx",
+      "count": 42,
+      "lessons": [
+        {
+          "id": "dm-functions",
+          "title": "Classify and compose functions",
+          "range": [
+            2,
+            21
+          ],
+          "body": [
+            "Each domain element must have exactly one output. The range contains outputs actually reached, while the codomain specifies where outputs may lie. Injective means one-to-one. Surjective means onto.",
+            "A bijection has an inverse on its codomain. In (f ∘ g)(x), apply g first, then pass its result to f. Swapping the order can change the answer."
+          ],
+          "questions": [
+            {
+              "q": "What is (f ∘ g)(2) when f(x) = x + 1 and g(x) = 3x?",
+              "choices": [
+                "7",
+                "9",
+                "6"
+              ],
+              "why": "Apply g to get 6, then add 1."
+            },
+            {
+              "q": "Which property requires every codomain element to be reached?",
+              "choices": [
+                "Surjectivity",
+                "Injectivity only",
+                "Having a numeric input"
+              ],
+              "why": "Onto means each target has a preimage."
+            }
+          ],
+          "cue": "When is a function a bijection?",
+          "answer": "It maps distinct inputs to distinct outputs and reaches every element of its codomain.",
+          "example": "Compose f(x) = x + 4 and g(x) = 2x",
+          "steps": [
+            "At x = 3, g gives 6. Then f gives 10.",
+            "In the other order, f gives 7, then g gives 14.",
+            "The two compositions differ even though both original functions are bijections on the real numbers."
+          ],
+          "intro": "A function gives one output for each allowed input. The domain lists inputs. The codomain is the target set. A function is injective if different inputs give different outputs, surjective if it reaches every target and bijective if it does both. In (f ∘ g)(x), calculate g first, then feed that result into f.",
+          "glossary": [
+            {
+              "term": "domain",
+              "meaning": "The set of inputs allowed for a function."
+            },
+            {
+              "term": "surjective",
+              "meaning": "Describes a function that reaches every member of the target set."
+            }
+          ],
+          "finale": {
+            "q": "If g(x) = x + 3 and f(x) = 2x, what is (f ∘ g)(4)?",
+            "choices": [
+              "14",
+              "11",
+              "10"
+            ],
+            "why": "The inner calculation gives g(4) = 7. Applying f to 7 doubles it to 14."
+          }
+        },
+        {
+          "id": "dm-counting",
+          "title": "Permutations or combinations?",
+          "range": [
+            22,
+            34
+          ],
+          "body": [
+            "Add counts for disjoint alternatives. Multiply counts for a sequence of choices with a known number of options at each step. For r distinct positions filled from n objects without replacement, the ordered count is n! ÷ (n − r)!.",
+            "If the chosen group has no internal order, divide the ordered count by r! because every group has been counted in every possible order."
+          ],
+          "questions": [
+            {
+              "q": "Three shirts and two pairs of trousers give how many outfits?",
+              "choices": [
+                "6",
+                "5",
+                "9"
+              ],
+              "why": "Each shirt can be paired with either pair of trousers."
+            },
+            {
+              "q": "How many unordered pairs can be made from four people?",
+              "choices": [
+                "6",
+                "12",
+                "16"
+              ],
+              "why": "There are 4 × 3 ordered pairs. Divide by 2 to remove opposite orders."
+            }
+          ],
+          "cue": "When should you use combinations instead of permutations?",
+          "answer": "Use combinations when reordering the selected objects does not change the outcome.",
+          "example": "Choose two students from five",
+          "steps": [
+            "For chair and secretary there are 5 choices, then 4, giving 20 ordered assignments.",
+            "For two equal committee seats, each pair has been counted twice.",
+            "Divide by 2 to obtain 10 committees."
+          ],
+          "intro": "If there are three desks and four chairs, choosing one of each gives 3 × 4 arrangements. For two different people from the same group of n, there are n choices then n − 1 remaining choices. Divide by 2 when swapping the people gives the same pair. Keep the order when choosing different roles.",
+          "glossary": [
+            {
+              "term": "permutation",
+              "meaning": "An arrangement where changing the order can change the outcome."
+            },
+            {
+              "term": "combination",
+              "meaning": "A selection where the order of the chosen items does not matter."
+            }
+          ],
+          "finale": {
+            "q": "Five learners choose a captain and a different deputy. How many assignments are there?",
+            "choices": [
+              "20",
+              "10",
+              "25"
+            ],
+            "why": "There are five choices for captain and four left for deputy. Swapping the two roles changes the result, so there is no division by 2."
+          }
+        },
+        {
+          "id": "dm-pascal",
+          "title": "Binomial coefficients",
+          "range": [
+            35,
+            40
+          ],
+          "body": [
+            "Pascal’s triangle places ones on the outer edges. Each inner entry adds the two entries above it. Count the single top 1 as row zero.",
+            "The sum of row n is 2ⁿ, since evaluating (x + y)ⁿ at x = y = 1 adds all its coefficients."
+          ],
+          "questions": [
+            {
+              "q": "What is the coefficient of x²y² in (x + y)⁴?",
+              "choices": [
+                "6",
+                "4",
+                "8"
+              ],
+              "why": "Choose two of the four factors for y, giving 4 × 3 ÷ 2 = 6."
+            },
+            {
+              "q": "What is the sum of the coefficients in (x + y)⁵?",
+              "choices": [
+                "32",
+                "25",
+                "10"
+              ],
+              "why": "Substitute x = y = 1 to get 2⁵."
+            }
+          ],
+          "cue": "What does the coefficient of xⁿ⁻ᵏyᵏ in (x + y)ⁿ count?",
+          "answer": "It counts how many ways to choose the k factors that contribute y.",
+          "example": "Expand a cube",
+          "steps": [
+            "Row two contains 1, 2, 1. Adding neighbours gives row three, 1, 3, 3, 1.",
+            "Attach decreasing powers of x and increasing powers of y.",
+            "The result is x³ + 3x²y + 3xy² + y³."
+          ],
+          "intro": "Expanding (x + y)³ means choosing either x or y from each of three factors. To produce x²y, choose the one factor that contributes y. There are three choices, so the coefficient is 3. For x²y² in four factors, choose two of four, giving 4 × 3 ÷ 2. To sum every coefficient, put x = y = 1.",
+          "glossary": [
+            {
+              "term": "coefficient",
+              "meaning": "The numerical multiplier attached to a term in an expansion."
+            },
+            {
+              "term": "binomial",
+              "meaning": "An expression made from the sum or difference of two terms."
+            }
+          ],
+          "finale": {
+            "q": "What is the coefficient of x³y in (x + y)⁴?",
+            "choices": [
+              "4",
+              "6",
+              "16"
+            ],
+            "why": "Exactly one of four factors must supply y. There are four choices. The value 16 is the sum of all coefficients."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-32",
+      "course": "discrete",
+      "label": "Lecture 7",
+      "title": "Graph theory",
+      "format": "pptx",
+      "count": 31,
+      "lessons": [
+        {
+          "id": "dm-edges",
+          "title": "Choose a graph model",
+          "range": [
+            2,
+            18
+          ],
+          "body": [
+            "An undirected edge can model a two-way friendship. A directed edge can represent a link from one web page to another. It need not have a reverse.",
+            "A multigraph can keep parallel links separate. A pseudograph can also include a loop from a vertex back to itself. Choose the version that preserves the information you need."
+          ],
+          "questions": [
+            {
+              "q": "Which model preserves a one-way link?",
+              "choices": [
+                "A directed graph",
+                "An unordered set of pairs with no direction",
+                "A simple undirected graph only"
+              ],
+              "why": "An ordered pair records which end is the source."
+            },
+            {
+              "q": "Which feature does a simple undirected graph exclude?",
+              "choices": [
+                "A self-loop",
+                "Two vertices joined by one edge",
+                "An isolated vertex"
+              ],
+              "why": "Its edges join distinct vertices, with at most one per pair."
+            }
+          ],
+          "cue": "What distinguishes a simple undirected graph from a directed graph?",
+          "answer": "A simple undirected graph has unordered edges, no loops and no repeated edges. A directed edge has an origin and destination.",
+          "example": "Represent travel between buildings",
+          "steps": [
+            "Let A, B and C be buildings. A path runs both ways between A and B.",
+            "A one-way exit goes from B to C. Use arrows A → B, B → A and B → C.",
+            "A path from A to C exists. No return path from C has been specified."
+          ],
+          "intro": "A graph uses points for objects and lines for links. If a link can be followed only from A to B, add an arrow to preserve the direction. In a simple undirected graph the connection works both ways, a point cannot join itself, and each pair has at most one connection.",
+          "glossary": [
+            {
+              "term": "directed",
+              "meaning": "Describes a graph whose edges have a specified origin and destination."
+            },
+            {
+              "term": "loop",
+              "meaning": "An edge that connects a vertex back to itself."
+            }
+          ],
+          "finale": {
+            "q": "A social app lets Ama follow Kojo without Kojo following Ama. What should the graph contain for that action alone?",
+            "choices": [
+              "One arrow from Ama to Kojo",
+              "One undirected link",
+              "Two opposite arrows"
+            ],
+            "why": "The two directions represent different actions. Only Ama has started following, so only her outgoing arrow is justified."
+          }
+        },
+        {
+          "id": "dm-degree",
+          "title": "Degrees, trees and forests",
+          "range": [
+            19,
+            29
+          ],
+          "body": [
+            "A loop counts twice towards an undirected degree. In a directed graph, the in-degree counts arriving arrows and the out-degree counts departing arrows. Each total across all vertices equals the edge count.",
+            "A tree is a connected undirected graph without cycles. A forest may have separate tree components. Removing an edge from a tree disconnects it."
+          ],
+          "questions": [
+            {
+              "q": "A simple graph has six vertices of degree two. How many edges does it have?",
+              "choices": [
+                "6",
+                "12",
+                "3"
+              ],
+              "why": "Divide the degree total of 12 by 2."
+            },
+            {
+              "q": "Which undirected graph is a tree?",
+              "choices": [
+                "A connected graph with no cycle",
+                "A single triangle",
+                "Two disconnected edges"
+              ],
+              "why": "A tree needs connectivity and absence of cycles."
+            }
+          ],
+          "cue": "Why is the sum of undirected vertex degrees twice the edge count?",
+          "answer": "Each edge contributes two ends, even when both ends belong to the same vertex.",
+          "example": "Check a degree list",
+          "steps": [
+            "Four vertices have degrees 3, 2, 2 and 1. Their sum is 8.",
+            "Each edge accounts for two ends, so there are four edges.",
+            "Exactly two vertices have odd degree. An odd number of odd degrees would make the sum odd."
+          ],
+          "intro": "The degree of a vertex counts the ends of edges touching it. Adding all degrees counts every edge twice. Divide that sum by 2 to find the number of edges. A tree connects every vertex without a cycle. A forest has no cycles and can consist of several separate trees.",
+          "glossary": [
+            {
+              "term": "degree",
+              "meaning": "The number of edge ends incident to a vertex in an undirected graph."
+            },
+            {
+              "term": "forest",
+              "meaning": "An undirected graph with no cycles, possibly in several disconnected pieces."
+            }
+          ],
+          "finale": {
+            "q": "An undirected graph has vertex degrees 3, 2, 2, 1. How many edges does it have?",
+            "choices": [
+              "4",
+              "8",
+              "3"
+            ],
+            "why": "The degrees sum to 8. Each edge accounts for two ends, so 8 ÷ 2 = 4."
+          }
+        }
+      ]
+    },
+    {
+      "id": "discrete-33",
+      "course": "discrete",
+      "label": "Lecture 8",
+      "title": "Boolean functions and circuits",
+      "format": "pptx",
+      "count": 47,
+      "lessons": [
+        {
+          "id": "dm-bool",
+          "title": "Construct a Boolean function",
+          "range": [
+            2,
+            21
+          ],
+          "body": [
+            "A Boolean function maps each binary input combination to 0 or 1. Write a minterm for every row with output 1. A zero input contributes a complemented variable, and a one input contributes an ordinary variable.",
+            "Join the minterms with OR to form the canonical sum of products. Verify the new expression row by row."
+          ],
+          "questions": [
+            {
+              "q": "Which minterm selects A = 1 and B = 0?",
+              "choices": [
+                "AB′",
+                "A′B",
+                "AB"
+              ],
+              "why": "B must be complemented so that the product is 1 at 10."
+            },
+            {
+              "q": "How can you confirm that two Boolean expressions represent the same function?",
+              "choices": [
+                "Check every output row for equality",
+                "Compare their character counts",
+                "Check only the all-zero row"
+              ],
+              "why": "Equal functions agree on every possible input."
+            }
+          ],
+          "cue": "What is a minterm?",
+          "answer": "An AND expression containing each variable once, complemented or uncomplemented, that selects one input row.",
+          "example": "Output 1 only when x and y differ",
+          "steps": [
+            "Row 01 selects x′y. Row 10 selects xy′.",
+            "Their OR is x′y + xy′. It is zero at 00 and 11.",
+            "The result is XOR."
+          ],
+          "intro": "A Boolean variable takes 0 or 1. A prime reverses that bit, so B′ is 1 when B is 0. Writing variables together means AND. A product is 1 only if every factor is 1. To target one row, keep a variable plain for a required 1 and put a prime on it for a required 0. A truth table checks all rows.",
+          "glossary": [
+            {
+              "term": "minterm",
+              "meaning": "An AND term using each variable once that is true for a single input combination."
+            },
+            {
+              "term": "Boolean",
+              "meaning": "Describes a variable or function with truth values represented by 0 and 1."
+            }
+          ],
+          "finale": {
+            "q": "Which product selects only the row A = 0, B = 1?",
+            "choices": [
+              "A′B",
+              "AB′",
+              "A′B′"
+            ],
+            "why": "For A = 0, the factor A′ is 1. The required B is already 1, so the two factors together select that row."
+          }
+        },
+        {
+          "id": "dm-maps",
+          "title": "Group neighbouring minterms",
+          "range": [
+            22,
+            45
+          ],
+          "body": [
+            "A Karnaugh map groups adjacent ones in rectangular powers of two. Opposite edges touch. A variable that changes inside the group can be removed because both its possible values occur.",
+            "Boolean expressions correspond to circuits. Fewer terms can reduce the number of gates a circuit needs."
+          ],
+          "questions": [
+            {
+              "q": "What is x′z + xz?",
+              "choices": [
+                "z",
+                "x",
+                "0"
+              ],
+              "why": "Factor z and use x′ + x = 1."
+            },
+            {
+              "q": "Which group size is valid on a K-map?",
+              "choices": [
+                "4",
+                "3",
+                "6"
+              ],
+              "why": "Legal rectangular groups contain powers of two."
+            }
+          ],
+          "cue": "Why do adjacent K-map cells use Gray code order?",
+          "answer": "Neighbouring cells differ in just one variable, so that variable can disappear from a combined term.",
+          "example": "Simplify x′y + xy′ + xy",
+          "steps": [
+            "Group x′y and xy. They cover both x values when y = 1, so the term becomes y.",
+            "Group xy′ and xy. Both have x = 1, so the term becomes x.",
+            "The groups can overlap. Their combined function is x + y."
+          ],
+          "intro": "In Boolean algebra, + means OR, writing symbols together means AND, and a prime means NOT. For two cells x′z and xz, one of x′ and x is always 1. Factor out z to obtain z(x′ + x) = z. A Karnaugh map uses this idea to combine adjacent cells in rectangles of 1, 2, 4, 8 or another power of two.",
+          "glossary": [
+            {
+              "term": "adjacent",
+              "meaning": "Describes neighbouring map cells whose labels differ in exactly one bit."
+            },
+            {
+              "term": "factor",
+              "meaning": "Pull a shared part out of several terms, as in ab + ac = a(b + c)."
+            }
+          ],
+          "finale": {
+            "q": "Two neighbouring cells represent ab′ and ab. Which variable remains after combining them?",
+            "choices": [
+              "a",
+              "b",
+              "b′"
+            ],
+            "why": "The value of b switches while a is unchanged. Factoring gives a(b′ + b), which equals a."
+          }
+        }
+      ]
+    }
+  ]
+}

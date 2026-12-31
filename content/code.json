@@ -1,0 +1,970 @@
+{
+  "id": "code",
+  "short": "Programming",
+  "title": "Programming & Problem Solving",
+  "description": "From problem analysis to loops and flowcharts",
+  "art": 1,
+  "tint": "#deedff",
+  "decks": [
+    {
+      "id": "code-16",
+      "course": "code",
+      "label": "Foundations",
+      "title": "Introduction to problem solving",
+      "format": "pdf",
+      "count": 41,
+      "lessons": [
+        {
+          "id": "pp-define",
+          "title": "Find the real problem",
+          "range": [
+            4,
+            18
+          ],
+          "body": [
+            "A problem is a gap between the current situation and the desired one. Describe that gap before proposing a tool. Different users may be affected in different ways.",
+            "List several possible approaches and compare them against the same constraints. Once you choose, write instructions that someone else could follow and decide how to measure success."
+          ],
+          "questions": [
+            {
+              "q": "Which step should come before selecting a solution?",
+              "choices": [
+                "Identify alternatives",
+                "Evaluate the finished rollout",
+                "Delete the original requirements"
+              ],
+              "why": "You need alternatives to make a meaningful choice."
+            },
+            {
+              "q": "A campus wants to shorten registration queues. What should it measure before and after the change?",
+              "choices": [
+                "Measure minutes waited per student",
+                "Count colours on the form",
+                "Count installed printers"
+              ],
+              "why": "The goal is expressed in minutes of waiting."
+            }
+          ],
+          "cue": "What are the six stages of problem solving?",
+          "answer": "Identify the problem, understand it, list alternatives, choose one, describe its steps and evaluate the result.",
+          "example": "A long queue at registration",
+          "steps": [
+            "Students spend 30 minutes waiting to submit one form. The aim is to reduce waiting below 10 minutes.",
+            "Try staggered appointments or a second desk. Compare cost and capacity.",
+            "Pilot one option and measure the new waiting time. A shorter line by itself does not prove a shorter wait."
+          ],
+          "intro": "A complaint such as “registration is slow” gives you a symptom. Find out which step takes time and decide what improvement you want to measure. You might compare an extra desk with staggered arrival times. Choose one, write the steps and compare waiting time per student before and after the change.",
+          "glossary": [
+            {
+              "term": "alternative",
+              "meaning": "Another possible way to address a problem."
+            },
+            {
+              "term": "evaluation",
+              "meaning": "Comparing the outcome of a chosen approach with the goal set at the start."
+            }
+          ],
+          "finale": {
+            "q": "A new booking system promises fewer double bookings. What evidence would test its success most directly?",
+            "choices": [
+              "The number of conflicting reservations per 100 bookings before and after",
+              "The total number of bookings after release",
+              "The average time taken to enter each reservation"
+            ],
+            "why": "The goal concerns overlapping bookings. Counting conflicts against the same number of reservations makes the comparison meaningful."
+          }
+        },
+        {
+          "id": "pp-analyse",
+          "title": "Algorithms, heuristics and requirements",
+          "range": [
+            19,
+            40
+          ],
+          "body": [
+            "Specify the objective, the required output, the available inputs and the processing rules. Check that the result is feasible with the time and resources available. Record the assumptions.",
+            "Sometimes a direct calculation is appropriate. For a complex scheduling problem, a quick approach may be to allocate the largest classes first and then check for conflicts."
+          ],
+          "questions": [
+            {
+              "q": "Which is an input to a room allocation program?",
+              "choices": [
+                "Room capacities",
+                "The final timetable",
+                "A published allocation report"
+              ],
+              "why": "Capacity is needed before the program can decide where a class fits."
+            },
+            {
+              "q": "Why should a heuristic result be checked?",
+              "choices": [
+                "It can miss a better or valid arrangement",
+                "It is always the optimum",
+                "It cannot produce a result"
+              ],
+              "why": "A useful shortcut does not guarantee every constraint has been satisfied."
+            }
+          ],
+          "cue": "How does a heuristic differ from an exact algorithm?",
+          "answer": "A heuristic is a rule of thumb that can produce a useful answer without guaranteeing the best one.",
+          "example": "Choose rooms for a timetable",
+          "steps": [
+            "The output is a room assignment for each class. Inputs include enrolment counts, available rooms and times.",
+            "An exact capacity check compares attendance with seats. A largest-class-first rule is a heuristic for the allocation order.",
+            "Check whether every class fits and whether any room is used twice at the same time."
+          ],
+          "intro": "Consider assigning classes to rooms. Class sizes and room capacities go into the program. A rule such as “every student must have a seat” is a constraint. The output lists the allocations. Always assigning the biggest room first is quick, but it can leave a later large class with no suitable room even when a better plan exists.",
+          "glossary": [
+            {
+              "term": "constraint",
+              "meaning": "A condition a valid solution must satisfy."
+            },
+            {
+              "term": "heuristic",
+              "meaning": "A practical shortcut that can produce a useful answer without guaranteeing the best solution."
+            }
+          ],
+          "finale": {
+            "q": "Two rooms hold 30 and 60 people. A class of 20 has booked the larger room, and a class of 50 needs a room at the same time. Which plan fits both classes in one session?",
+            "choices": [
+              "Move the 20 to the small room and the 50 to the large one",
+              "Keep the first booking and split the larger class across two sessions",
+              "Leave the large room as booked and wait for a cancellation"
+            ],
+            "why": "The first choice used a scarce resource too early. Swapping the allocation meets both capacity constraints."
+          }
+        }
+      ]
+    },
+    {
+      "id": "code-17",
+      "course": "code",
+      "label": "Lecture 1",
+      "title": "Programming fundamentals",
+      "format": "pdf",
+      "count": 30,
+      "lessons": [
+        {
+          "id": "pp-instructions",
+          "title": "Turn a formula into a program",
+          "range": [
+            3,
+            20
+          ],
+          "body": [
+            "Start from the intended result, name the values needed and arrange the operations in the right order. Code has to follow the rules of a particular language.",
+            "Test one input whose result you can calculate independently. If a result looks wrong, inspect how inputs are read, which formula is evaluated and what is printed."
+          ],
+          "questions": [
+            {
+              "q": "Which input is enough to compute the area of a circle using πr²?",
+              "choices": [
+                "Its radius",
+                "Its colour",
+                "Its location"
+              ],
+              "why": "The expression only requires a radius and the constant π."
+            },
+            {
+              "q": "What is a useful first check of the area calculation?",
+              "choices": [
+                "Compare with a known radius and answer",
+                "Change the font",
+                "Remove the output"
+              ],
+              "why": "An independently calculated result provides evidence about correctness."
+            }
+          ],
+          "cue": "How is a program related to an algorithm?",
+          "answer": "An algorithm describes the method. A program expresses the method in a language that a computer can execute through its tools.",
+          "example": "Find the area of a circular sign",
+          "steps": [
+            "Read its radius r, measured in metres. Reject a negative radius.",
+            "Compute area ← π × r × r.",
+            "For r = 2, the area is 4π or about 12.57 square metres."
+          ],
+          "intro": "To calculate a circle’s area, read its radius r, square it by multiplying r by itself, then multiply by π, about 3.14. A radius of 2 should give approximately 12.56 square units. Work out that check by hand before running a program. A computer follows the operations you wrote, including any mistake in the formula.",
+          "glossary": [
+            {
+              "term": "radius",
+              "meaning": "Distance from the centre of a circle to its edge."
+            },
+            {
+              "term": "program",
+              "meaning": "A method expressed in instructions that a computer can run."
+            }
+          ],
+          "finale": {
+            "q": "A program returns 9.42 for radius 3 using π ≈ 3.14. It multiplied π by r. Which result should the area test expect?",
+            "choices": [
+              "28.26",
+              "9.42",
+              "18.84"
+            ],
+            "why": "The square of 3 is 9. Area is approximately 3.14 multiplied by 9, which gives 28.26 square units."
+          }
+        },
+        {
+          "id": "pp-controls",
+          "title": "Sequence, selection and repetition",
+          "range": [
+            21,
+            29
+          ],
+          "body": [
+            "A comparison produces a condition for an IF. A loop also needs a reason to stop. Check the initial value, the test and the update together.",
+            "Pay attention to statements such as “up to and including”. A strict less-than comparison and a less-than-or-equal comparison give different answers at the boundary."
+          ],
+          "questions": [
+            {
+              "q": "Start at n = 2. While n ≤ 8, print n and add 2. Which new test would leave out the final 8?",
+              "choices": [
+                "Use n < 8",
+                "Use n ≤ 8",
+                "Start at 2 and add 2"
+              ],
+              "why": "At n = 8 the strict comparison is false."
+            },
+            {
+              "q": "A program chooses one of two prices based on age. Which structure does that illustrate?",
+              "choices": [
+                "Selection",
+                "Repetition only",
+                "A fixed list of arithmetic operations"
+              ],
+              "why": "The age condition decides which branch to execute."
+            }
+          ],
+          "cue": "What are the three basic control structures?",
+          "answer": "Sequence runs steps in order. Selection chooses a path. Repetition runs a block more than once.",
+          "example": "Display even numbers through 8",
+          "steps": [
+            "Set n to 2. While n ≤ 8, print n and add 2 to n.",
+            "The outputs are 2, 4, 6 and 8.",
+            "The next value is 10. The test now fails and the loop ends."
+          ],
+          "intro": "Suppose n starts at 2. Print it and add 2 after each turn. The test n ≤ 8 includes equality and produces 2, 4, 6, 8. With n < 8, the loop stops before displaying 8. A test can also make a one-time choice, such as selecting a child or adult price based on age.",
+          "glossary": [
+            {
+              "term": "selection",
+              "meaning": "A control structure that chooses a path by checking a condition."
+            },
+            {
+              "term": "repetition",
+              "meaning": "Running a block of instructions again while the loop rule allows it."
+            }
+          ],
+          "finale": {
+            "q": "A loop starts at 1, prints n while n ≤ 5 and adds 2 after each print. What appears?",
+            "choices": [
+              "1, 3, 5",
+              "1, 3",
+              "1, 2, 3, 4, 5"
+            ],
+            "why": "The step is 2 and the boundary includes 5. The next value, 7, fails the test."
+          }
+        }
+      ]
+    },
+    {
+      "id": "code-39",
+      "course": "code",
+      "label": "Core concepts",
+      "title": "Problem solving with computers",
+      "format": "pdf",
+      "count": 79,
+      "lessons": [
+        {
+          "id": "pp-data",
+          "title": "Variables, types and storage",
+          "range": [
+            6,
+            36
+          ],
+          "body": [
+            "Choose a type for what you intend to do. Integers count whole units, real values represent quantities with a fractional part, strings preserve sequences of characters and Booleans express true or false.",
+            "Names should make a value’s purpose clear. A saved file can outlive the program that created it. An ordinary in-memory variable disappears when the process ends."
+          ],
+          "questions": [
+            {
+              "q": "Which representation best preserves the exact code 0073?",
+              "choices": [
+                "A string",
+                "A whole number",
+                "A Boolean"
+              ],
+              "why": "Leading zeros are part of the identifier."
+            },
+            {
+              "q": "Which is a Boolean variable?",
+              "choices": [
+                "hasSubmitted",
+                "studentName",
+                "courseCount"
+              ],
+              "why": "A yes-or-no state requires just two values."
+            }
+          ],
+          "cue": "How does a constant differ from a variable?",
+          "answer": "A constant keeps the same value during the computation. A variable can receive a new value.",
+          "example": "Design a student record",
+          "steps": [
+            "Store the code “0042” as a string so its leading zeros survive.",
+            "Use an integer for coursesTaken and a Boolean for enrolled.",
+            "Increase coursesTaken when registration succeeds. Keep a fixed maximum in a named constant."
+          ],
+          "intro": "Ask what a value represents before choosing a type. You can add two counts, so an integer makes sense for a count. A code such as 0041 needs every digit preserved, so store it as text. A true-or-false question such as “has the file arrived?” needs a Boolean. A variable can change as the program runs.",
+          "glossary": [
+            {
+              "term": "string",
+              "meaning": "A sequence of text characters that can include leading zeros."
+            },
+            {
+              "term": "Boolean",
+              "meaning": "A data type with two possible values, true and false."
+            }
+          ],
+          "finale": {
+            "q": "A library card number contains a leading zero and sometimes a letter. How should you store it?",
+            "choices": [
+              "As text",
+              "As a whole number",
+              "As true or false"
+            ],
+            "why": "An identifier is a label. Text keeps every character in position and allows both letters and digits."
+          }
+        },
+        {
+          "id": "pp-functions",
+          "title": "Functions and operators",
+          "range": [
+            37,
+            56
+          ],
+          "body": [
+            "A function gathers instructions under a name. Mathematical, string and conversion functions do different work. In an expression such as length(name) > 3, the returned number becomes an operand in the comparison.",
+            "A relational operator produces a Boolean. AND needs both sides to be true. OR needs at least one. NOT reverses the truth value."
+          ],
+          "questions": [
+            {
+              "q": "The variable text holds “Lab9”. Which function call counts its four characters?",
+              "choices": [
+                "length(text)",
+                "squareRoot(text)",
+                "round(text)"
+              ],
+              "why": "The length function counts characters."
+            },
+            {
+              "q": "When is A AND B true?",
+              "choices": [
+                "When both are true",
+                "When either alone is true",
+                "When both are false"
+              ],
+              "why": "Each condition must hold."
+            }
+          ],
+          "cue": "What are the arguments and return value of a function?",
+          "answer": "Arguments are the supplied input values. A return value is the result sent back to the caller.",
+          "example": "Validate a short label",
+          "steps": [
+            "Let label be “Lab9”. The function length(label) returns 4.",
+            "The conditions length(label) ≥ 3 and length(label) ≤ 6 are both true.",
+            "Combine them with AND, so the label passes the length rule."
+          ],
+          "intro": "A function accepts values and produces a result. In length(\"book\"), the text \"book\" is the argument and 4 is the return value. An operator works on values too. AND requires both conditions to be true. OR needs at least one true condition. NOT reverses a true or false result.",
+          "glossary": [
+            {
+              "term": "argument",
+              "meaning": "A value supplied to a function when it is called."
+            },
+            {
+              "term": "operator",
+              "meaning": "A symbol or keyword that specifies an action on one or more values."
+            }
+          ],
+          "finale": {
+            "q": "If length(\"sun\") = 3 is true but paid is false, what is the result of (length(\"sun\") = 3) AND paid?",
+            "choices": [
+              "False",
+              "True",
+              "3"
+            ],
+            "why": "The first condition is true and the second is false. AND requires both to be true, and produces a Boolean result."
+          }
+        },
+        {
+          "id": "pp-precedence",
+          "title": "Read expressions in the correct order",
+          "range": [
+            57,
+            78
+          ],
+          "body": [
+            "Use parentheses to make order explicit. In standard arithmetic, multiplication and division take precedence over addition and subtraction. Compare numerical results before joining Boolean conditions.",
+            "In pseudocode, x ← x + 1 updates a stored value. In an equation, an equals sign may instead state that two expressions are equal."
+          ],
+          "questions": [
+            {
+              "q": "What is 12 − 2 × 4?",
+              "choices": [
+                "4",
+                "40",
+                "10"
+              ],
+              "why": "Multiply first, then subtract 8 from 12."
+            },
+            {
+              "q": "x begins at 6. What is stored after x ← x + 3?",
+              "choices": [
+                "9",
+                "3",
+                "6"
+              ],
+              "why": "The old value is used before the new value replaces it."
+            }
+          ],
+          "cue": "What does assignment do?",
+          "answer": "It evaluates the expression on the right and stores the result in the variable on the left.",
+          "example": "Trace a small bill",
+          "steps": [
+            "Let cost = 5, quantity = 3 and delivery = 2.",
+            "total ← cost × quantity + delivery gives 5 × 3 + 2 = 17.",
+            "The test total ≥ 15 AND quantity > 1 is true. Writing 5 × (3 + 2) would calculate 25."
+          ],
+          "intro": "Read the assignment arrow as “store the result in”. In x ← x + 2, fetch the current x before replacing it. For arithmetic, do parentheses first, then multiplication and division, then addition and subtraction. For example, 10 − 3 × 2 is 4, while (10 − 3) × 2 is 14.",
+          "glossary": [
+            {
+              "term": "assignment",
+              "meaning": "An instruction that stores the result of an expression in a variable."
+            },
+            {
+              "term": "precedence",
+              "meaning": "The rules that decide which operations to perform first in an expression."
+            }
+          ],
+          "finale": {
+            "q": "Start with x = 5. What value is stored by x ← (x + 1) × 3?",
+            "choices": [
+              "18",
+              "8",
+              "16"
+            ],
+            "why": "Read the existing 5, add 1 inside the parentheses to get 6, then multiply by 3 before storing the new value."
+          }
+        }
+      ]
+    },
+    {
+      "id": "code-50",
+      "course": "code",
+      "label": "Planning",
+      "title": "Planning your solution",
+      "format": "pdf",
+      "count": 66,
+      "lessons": [
+        {
+          "id": "pp-pac",
+          "title": "Problem analysis charts",
+          "range": [
+            4,
+            19
+          ],
+          "body": [
+            "A syntax error violates the language’s grammar. A logic error can produce the wrong result while the program still runs. A written plan can expose mistakes before coding begins.",
+            "Work backward from the desired result. Identify the information provided and the transformations needed. Compare possible methods before choosing one."
+          ],
+          "questions": [
+            {
+              "q": "Which PAC entry names what the user expects to receive?",
+              "choices": [
+                "Required result",
+                "Given data",
+                "Alternative language"
+              ],
+              "why": "The result is the desired output."
+            },
+            {
+              "q": "A program runs but uses addition instead of multiplication. What type of fault is this?",
+              "choices": [
+                "Logic error",
+                "Syntax error only",
+                "Missing keyboard"
+              ],
+              "why": "The instruction is legal but implements the wrong rule."
+            }
+          ],
+          "cue": "What belongs in a problem analysis chart (PAC)?",
+          "answer": "List the given data, required results, processing steps and possible solution approaches.",
+          "example": "Plan a fare calculator",
+          "steps": [
+            "Given data are the base fare, distance and rate per kilometre. The required result is the total fare.",
+            "Processing multiplies distance by rate and adds the base.",
+            "Test zero distance. The result should still include the base fare."
+          ],
+          "intro": "A problem analysis chart, or PAC, separates what you already know from what you must produce. For a bill, quantity and unit price are given. The amount owed is the required result. Multiplication is the processing step. If the program adds instead, it can still run and produce a number. That makes it a logic error.",
+          "glossary": [
+            {
+              "term": "processing",
+              "meaning": "The operations that transform given data into the answer."
+            },
+            {
+              "term": "logic",
+              "meaning": "The kind of error in which a program runs but uses the wrong method."
+            }
+          ],
+          "finale": {
+            "q": "A chart lists length and width as given data and multiplication as the operation. Which entry is the required result for a rectangle?",
+            "choices": [
+              "Area",
+              "Width",
+              "A multiplication sign"
+            ],
+            "why": "Area is what the user wants to receive. Width is supplied, and the multiplication sign describes how to calculate it."
+          }
+        },
+        {
+          "id": "pp-ipo",
+          "title": "Modules and IPO charts",
+          "range": [
+            20,
+            42
+          ],
+          "body": [
+            "A structure or interactivity chart separates a large task into modules and shows how they call one another. Give each module a single clear responsibility so it can be tested separately.",
+            "The IPO chart can include module references linking operations to the part of the design responsible for them."
+          ],
+          "questions": [
+            {
+              "q": "An hourly payroll program reads hours worked and the rate per hour, then displays gross pay. What is its processing step?",
+              "choices": [
+                "Multiply hours by rate",
+                "Enter hours",
+                "Show the result"
+              ],
+              "why": "The multiplication transforms inputs into the output."
+            },
+            {
+              "q": "Which chart is most useful for showing which module calls another?",
+              "choices": [
+                "An interactivity chart",
+                "A list of data types",
+                "A calendar"
+              ],
+              "why": "The chart records the relationships among modules."
+            }
+          ],
+          "cue": "What does IPO stand for?",
+          "answer": "Input, processing and output. An IPO chart records how supplied values become required results.",
+          "example": "Break down a payroll example",
+          "steps": [
+            "Read hours and hourly rate in an input module.",
+            "A calculation module multiplies them. With 6 hours at 15 units per hour the result is 90.",
+            "An output module displays the amount. The control module calls the others in order."
+          ],
+          "intro": "An input–process–output chart follows data through a task. For pay, hours and hourly rate enter. Multiplication turns them into the amount to display. A module handles one part of that work. A separate interactivity chart shows which modules call others, so it answers a question about control rather than arithmetic.",
+          "glossary": [
+            {
+              "term": "module",
+              "meaning": "A named part of a program with a particular job."
+            },
+            {
+              "term": "interactivity",
+              "meaning": "The type of chart that shows the calling relationships among program modules."
+            }
+          ],
+          "finale": {
+            "q": "In a program that converts kilometres to metres, which IPO entry belongs under processing?",
+            "choices": [
+              "Multiply the distance by 1,000",
+              "The distance entered in kilometres",
+              "The displayed distance in metres"
+            ],
+            "why": "Input is the starting distance. The calculation changes units, and the number shown is the output."
+          }
+        },
+        {
+          "id": "pp-test",
+          "title": "Test before and after coding",
+          "range": [
+            43,
+            65
+          ],
+          "body": [
+            "Pseudocode states the steps, while a flowchart makes branches visible. Desk-check the plan with normal, boundary and invalid inputs. Keep the requirements and the tests together as documentation.",
+            "Implementation turns a plan into code. When requirements or code change, rerun earlier cases to check they still work."
+          ],
+          "questions": [
+            {
+              "q": "Which single test distinguishes > 75 from ≥ 75?",
+              "choices": [
+                "75",
+                "74",
+                "76"
+              ],
+              "why": "The operators differ at equality."
+            },
+            {
+              "q": "What is a desk check?",
+              "choices": [
+                "Following the algorithm manually with sample inputs",
+                "Purchasing new equipment",
+                "Drawing the application icon"
+              ],
+              "why": "Tracing state by hand can reveal missing or incorrect steps."
+            }
+          ],
+          "cue": "Why calculate expected results before running a program?",
+          "answer": "An independent expected answer gives you a standard for detecting incorrect behaviour.",
+          "example": "Check an attendance threshold",
+          "steps": [
+            "The rule is “at least 75”. Expected outcomes are fail for 74 and pass for 75 and 76.",
+            "A test using score > 75 rejects 75. The boundary test catches the error.",
+            "Change the comparison to ≥ and rerun all three cases."
+          ],
+          "intro": "If a scholarship requires a score of at least 75, the boundary cases are 74, 75 and 76. Predict fail, pass and pass before running any code. Only 75 distinguishes > 75 from ≥ 75. In a desk check, play the part of the computer and write down changes to the variables by hand.",
+          "glossary": [
+            {
+              "term": "boundary",
+              "meaning": "An input value at which the required behaviour changes."
+            },
+            {
+              "term": "trace",
+              "meaning": "A record of values and decisions as instructions are followed step by step."
+            }
+          ],
+          "finale": {
+            "q": "Free delivery starts at exactly 100. The code accidentally uses amount > 100. Which order exposes that mistake?",
+            "choices": [
+              "100",
+              "99",
+              "101"
+            ],
+            "why": "The correct rule includes 100. Both versions agree at 99 and 101, so testing only those would miss the fault."
+          }
+        }
+      ]
+    },
+    {
+      "id": "code-02",
+      "course": "code",
+      "label": "Algorithm design",
+      "title": "Writing and testing algorithms",
+      "format": "pdf",
+      "count": 54,
+      "lessons": [
+        {
+          "id": "pp-quality",
+          "title": "Correctness and efficiency",
+          "range": [
+            4,
+            17
+          ],
+          "body": [
+            "Define valid inputs, outputs and stopping conditions before comparing performance. A faster answer is useful only when the method is correct for the intended inputs.",
+            "A linear search inspects items in turn. A binary search discards part of an ordered search range after each comparison. It depends on the chosen ordering."
+          ],
+          "questions": [
+            {
+              "q": "Which property lets ordinary binary search discard one half?",
+              "choices": [
+                "The items are sorted by the search key",
+                "All items are strings",
+                "The list has exactly ten items"
+              ],
+              "why": "Order tells you where the target could still be."
+            },
+            {
+              "q": "Which measure concerns extra memory use?",
+              "choices": [
+                "Space complexity",
+                "Clock time",
+                "Output colour"
+              ],
+              "why": "Auxiliary space describes storage the algorithm needs beyond its inputs."
+            }
+          ],
+          "cue": "Which resources usually determine algorithmic efficiency?",
+          "answer": "Time measures how much work runs. Space measures how much storage is needed as input size grows.",
+          "example": "Find 11 in 2, 5, 9, 11, 15",
+          "steps": [
+            "A linear scan compares 2, 5, 9 and 11 in order.",
+            "A binary search starts at 9. Since 11 is greater, only 11 and 15 remain.",
+            "Choose 11 as the next middle value. The match takes two comparisons in this run."
+          ],
+          "intro": "Correctness asks whether the method gives the right answer. Efficiency asks how the work and memory grow as more data is added. Binary search compares the target with the middle item of a sorted list. If the target is smaller, all items on the higher side can be ignored. That conclusion fails for an unsorted list.",
+          "glossary": [
+            {
+              "term": "sorted",
+              "meaning": "Arranged in order by the key being searched."
+            },
+            {
+              "term": "space",
+              "meaning": "The kind of complexity that measures memory requirements as the input grows."
+            }
+          ],
+          "finale": {
+            "q": "In the ordered list 2, 4, 6, 8, 10, a binary search for 8 first checks 6. Which values remain possible?",
+            "choices": [
+              "8 and 10",
+              "2 and 4",
+              "Only 6"
+            ],
+            "why": "Every value on the left is smaller than 6. Since 8 is larger, the search continues on the right."
+          }
+        },
+        {
+          "id": "pp-branch",
+          "title": "Swap values and choose branches",
+          "range": [
+            18,
+            43
+          ],
+          "body": [
+            "An assignment takes effect immediately. Follow each step with the current values. For a sequence of decisions, the order of tests can also change the outcome.",
+            "A grade rule that tests high scores first can stop at the first matching threshold. A chain of independent IF statements might assign several different grades to the same score."
+          ],
+          "questions": [
+            {
+              "q": "What happens if a ← b is immediately followed by b ← a, starting with 8 and 3?",
+              "choices": [
+                "Both are 3",
+                "They swap correctly",
+                "Both are 8"
+              ],
+              "why": "The first assignment overwrites 8. The next copies 3 back."
+            },
+            {
+              "q": "In a first-match grade chain, why put ≥ 80 before ≥ 50?",
+              "choices": [
+                "A score of 90 meets both thresholds",
+                "90 is below 50",
+                "Every test is always executed"
+              ],
+              "why": "The narrower high band needs to be considered before the broad lower band."
+            }
+          ],
+          "cue": "Why can a swap need temporary storage?",
+          "answer": "Writing over the first variable too early destroys a value that is needed later.",
+          "example": "Swap 8 and 3",
+          "steps": [
+            "Start with a = 8 and b = 3. Save temp ← a.",
+            "Set a ← b. Now both variables hold 3, but temp still holds 8.",
+            "Set b ← temp. The result is a = 3 and b = 8."
+          ],
+          "intro": "A variable holds its latest assigned value. To exchange a and b, first save the old a in a temporary variable, copy b to a, then copy the saved value to b. Conditions also depend on order. A first-match chain stops at the earliest true test, so a broad threshold can hide a more specific one.",
+          "glossary": [
+            {
+              "term": "temporary",
+              "meaning": "A short-lived storage location used to preserve a value during a swap."
+            },
+            {
+              "term": "branch",
+              "meaning": "One possible path selected by a decision."
+            }
+          ],
+          "finale": {
+            "q": "A program checks score ≥ 50 for “Pass” before an ELSE IF score ≥ 80 for “Excellent”. What does a score of 92 produce?",
+            "choices": [
+              "Pass",
+              "Excellent",
+              "Both messages"
+            ],
+            "why": "The first test succeeds and the rest of the chain is skipped. Testing the higher threshold first would allow the distinction."
+          }
+        },
+        {
+          "id": "pp-loops",
+          "title": "Counted and conditional loops",
+          "range": [
+            44,
+            53
+          ],
+          "body": [
+            "Use a counted loop when you know how many items to process. A pre-test WHILE loop checks before each iteration and may run zero times.",
+            "Identify the update that moves the state towards the exit. Without it, a true WHILE condition can stay true indefinitely."
+          ],
+          "questions": [
+            {
+              "q": "How many times does WHILE x > 10 run if x starts at 4?",
+              "choices": [
+                "Zero",
+                "Once",
+                "Four times"
+              ],
+              "why": "The first test fails before entering the body."
+            },
+            {
+              "q": "Which loop is a natural choice for processing exactly 12 monthly totals?",
+              "choices": [
+                "A counted FOR loop",
+                "An unconditional jump forever",
+                "A single IF with no repetition"
+              ],
+              "why": "The number of iterations is known in advance."
+            }
+          ],
+          "cue": "Which loop always runs its body at least once?",
+          "answer": "A post-test loop such as REPEAT … UNTIL checks the stopping condition after executing the body.",
+          "example": "Halve until the value is small",
+          "steps": [
+            "Start at 40. Repeat x ← x ÷ 2 until x ≤ 6.",
+            "The successive values are 20, 10 and 5.",
+            "At 5 the stopping test is true, so the body ran three times."
+          ],
+          "intro": "WHILE tests before running its body, so the body might never run. A REPEAT … UNTIL loop performs the work first, then decides whether to stop. A counted FOR loop is useful when the number of turns is already known, such as one pass for each month. Each loop needs a way to finish.",
+          "glossary": [
+            {
+              "term": "iteration",
+              "meaning": "One execution of a loop body."
+            },
+            {
+              "term": "condition",
+              "meaning": "A true-or-false test that controls a branch or loop."
+            }
+          ],
+          "finale": {
+            "q": "A menu must appear at least once before the user can choose to quit. Which loop naturally fits?",
+            "choices": [
+              "REPEAT … UNTIL the user quits",
+              "A WHILE loop whose initial test is false",
+              "A FOR loop with zero turns"
+            ],
+            "why": "Showing the menu comes before the first exit test. A post-test loop guarantees that first display."
+          }
+        }
+      ]
+    },
+    {
+      "id": "code-14",
+      "course": "code",
+      "label": "Flowcharts",
+      "title": "Draw the path of a program",
+      "format": "pdf",
+      "count": 43,
+      "lessons": [
+        {
+          "id": "pp-symbols",
+          "title": "Choose the right symbols",
+          "range": [
+            4,
+            27
+          ],
+          "body": [
+            "An oval or rounded terminal marks start and end. Arrows indicate control flow. A predefined process symbol can stand for a named module. A labelled connector can continue a path on another part of the diagram.",
+            "Keep the flow easy to follow. Label exits from a decision and use matching connector names wherever a line resumes."
+          ],
+          "questions": [
+            {
+              "q": "What does a parallelogram normally show?",
+              "choices": [
+                "An input or output operation",
+                "A condition with two exits",
+                "A calculation step"
+              ],
+              "why": "The symbol covers reading and displaying data."
+            },
+            {
+              "q": "What is the purpose of a labelled connector?",
+              "choices": [
+                "Continue a flow path elsewhere",
+                "Change a variable automatically",
+                "Calculate a product"
+              ],
+              "why": "Matching labels let the reader trace a path without long crossing arrows."
+            }
+          ],
+          "cue": "Which shapes represent a process, input or output, and a decision?",
+          "answer": "Use a rectangle for processing, a parallelogram for input or output and a diamond for a decision.",
+          "example": "Draw a triangle area calculation",
+          "steps": [
+            "Begin at Start, then use a parallelogram to read the base and height.",
+            "Write area ← base × height ÷ 2 in a rectangle.",
+            "Show the result in a parallelogram and follow an arrow to End."
+          ],
+          "intro": "Follow the arrows to read the order of a flowchart. An oval marks the start or end. A parallelogram reads or displays data. A rectangle calculates or updates something. A diamond sends control down one of several labelled paths. Matching connector labels let you continue a path elsewhere without a long crossing arrow.",
+          "glossary": [
+            {
+              "term": "connector",
+              "meaning": "A labelled marker that lets a flow path resume at a matching point."
+            },
+            {
+              "term": "parallelogram",
+              "meaning": "The standard shape for reading input or displaying output in a flowchart."
+            }
+          ],
+          "finale": {
+            "q": "A diagram reads age, tests whether age ≥ 18, then displays a message. Which three shapes appear in order?",
+            "choices": [
+              "Parallelogram, diamond, parallelogram",
+              "Rectangle, rectangle, oval",
+              "Diamond, oval, rectangle"
+            ],
+            "why": "Reading and displaying are data operations. The middle step is a decision, so it needs a diamond."
+          }
+        },
+        {
+          "id": "pp-flow",
+          "title": "Trace a flowchart with a loop",
+          "range": [
+            28,
+            42
+          ],
+          "body": [
+            "Follow the arrows, keeping a written record of variable values. A decision should make clear which path follows a true result and which follows a false result.",
+            "Check that the update belongs inside the repeating path and that the exit can actually be reached."
+          ],
+          "questions": [
+            {
+              "q": "Start at 3. While count > 0, display count and subtract 1. What happens if you remove the subtraction?",
+              "choices": [
+                "The loop would keep displaying 3",
+                "It would display only 0",
+                "It would count up automatically"
+              ],
+              "why": "No instruction changes the positive value or makes the condition false."
+            },
+            {
+              "q": "A countdown ends when its count > 0 test is false. Which path does a count of 0 follow?",
+              "choices": [
+                "The No path from count > 0",
+                "The Yes path from count > 0",
+                "The arrow back to the input"
+              ],
+              "why": "Zero is not greater than zero."
+            }
+          ],
+          "cue": "How can you recognise a loop in a flowchart?",
+          "answer": "One path returns to an earlier point. A condition provides a way to leave that cycle.",
+          "example": "Count down from three",
+          "steps": [
+            "Set count to 3, then test count > 0.",
+            "On Yes, display count, subtract 1 and return to the test. The displays are 3, 2 and 1.",
+            "At zero, take the No path to End."
+          ],
+          "intro": "To trace a countdown, write the value beside each visit to the test. Starting at 3, the Yes path of count > 0 displays the value and subtracts 1. The values reaching the test are 3, 2, 1, 0. At zero, the test is false and the No path ends the loop. Without the update, the test never changes.",
+          "glossary": [
+            {
+              "term": "countdown",
+              "meaning": "A sequence that moves down towards a stopping value."
+            },
+            {
+              "term": "loop",
+              "meaning": "A flow path that can return to a step it has already visited."
+            }
+          ],
+          "finale": {
+            "q": "A chart starts at 5, prints while count > 0 and subtracts 2 each turn. Which sequence is printed?",
+            "choices": [
+              "5, 3, 1",
+              "5, 3, 1, −1",
+              "5, 4, 3, 2, 1"
+            ],
+            "why": "After printing 1 the update gives −1. The next test fails before that value reaches the display step."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "id": "english",
+  "short": "Communication",
+  "title": "Communication Skills",
+  "description": "Grammar, communication and speech sounds",
+  "art": 6,
+  "tint": "#ffe1e7",
+  "decks": [
+    {
+      "id": "english-01",
+      "course": "english",
+      "label": "Overview",
+      "title": "How communication works",
+      "format": "pptx",
+      "count": 7,
+      "lessons": [
+        {
+          "id": "en-channel",
+          "title": "Audience, channel and purpose",
+          "range": [
+            1,
+            4
+          ],
+          "body": [
+            "A message may use speech, writing or nonverbal cues such as posture. The channel carries the message. The code is the shared system of signs or language that helps the receiver understand it.",
+            "Choose the level of formality to fit the relationship and purpose. A notice to a whole department may require a different tone from a quick note to a classmate."
+          ],
+          "questions": [
+            {
+              "q": "Which action is intrapersonal?",
+              "choices": [
+                "Silently rehearsing a presentation",
+                "Calling a classmate",
+                "Sending a department email"
+              ],
+              "why": "The rehearsal occurs in the speaker’s own thoughts."
+            },
+            {
+              "q": "Which is a nonverbal cue?",
+              "choices": [
+                "A nod",
+                "A spoken question",
+                "A printed paragraph"
+              ],
+              "why": "A nod can communicate agreement without words."
+            }
+          ],
+          "cue": "How does interpersonal communication differ from intrapersonal communication?",
+          "answer": "Interpersonal communication takes place between people. Intrapersonal communication takes place within one person.",
+          "example": "Announce a timetable change",
+          "steps": [
+            "Think through what the class needs to know. That planning is intrapersonal.",
+            "Send an announcement with the new day, time and room. The written message is interpersonal.",
+            "Use a brief class reminder if the change is urgent and ask representatives to confirm receipt."
+          ],
+          "intro": "Ask who sends the message, who receives it and what the sender wants to achieve. Silently practising a talk is communication with yourself. Giving the talk to a friend is communication between people. Spoken or written words are verbal. A smile, a pause or a nod can carry meaning without adding words.",
+          "glossary": [
+            {
+              "term": "channel",
+              "meaning": "The route through which a message travels, such as a phone call or a letter."
+            },
+            {
+              "term": "intrapersonal",
+              "meaning": "Communication taking place within one person, such as silent self-talk."
+            }
+          ],
+          "finale": {
+            "q": "A student silently plans a question, then asks a lecturer aloud. How does the communication change?",
+            "choices": [
+              "From intrapersonal to interpersonal",
+              "From interpersonal to intrapersonal",
+              "From interpersonal to group communication"
+            ],
+            "why": "Planning silently happens within the student. Speaking to the lecturer brings a second person into the exchange."
+          }
+        },
+        {
+          "id": "en-feedback",
+          "title": "Feedback and barriers",
+          "range": [
+            5,
+            7
+          ],
+          "body": [
+            "Barriers include distracting noise, unfamiliar terms, ambiguous directions and a poorly chosen channel. A sent message alone cannot establish that the intended meaning arrived.",
+            "Use specific details, invite a response and compare that response with the original purpose. A receiver’s restatement is often more informative than a simple yes."
+          ],
+          "questions": [
+            {
+              "q": "Which reply gives the strongest evidence that a date was understood?",
+              "choices": [
+                "I’ll bring the report on Friday at noon.",
+                "OK.",
+                "I received a message."
+              ],
+              "why": "Repeating the actual requirement makes a misunderstanding visible."
+            },
+            {
+              "q": "Unexplained jargon causes which difficulty?",
+              "choices": [
+                "A barrier to meaning",
+                "Extra electrical noise",
+                "A clearer deadline"
+              ],
+              "why": "The reader may not know the code the sender assumes."
+            }
+          ],
+          "cue": "How does feedback improve communication?",
+          "answer": "A reply or reaction lets the sender check how the receiver interpreted the message and correct a misunderstanding.",
+          "example": "Fix an ambiguous instruction",
+          "steps": [
+            "“Submit it soon” leaves the document, time and place unclear.",
+            "Specify the report, submission folder and exact deadline.",
+            "Ask a partner to repeat when and where they will submit. Correct any difference immediately."
+          ],
+          "intro": "A receiver might hear every word and still misunderstand the meaning. Unfamiliar technical words create a barrier to meaning. Background noise can block the sound itself. Ask the receiver to restate important details such as the day and time. A reply containing both gives you more to check than “okay”.",
+          "glossary": [
+            {
+              "term": "feedback",
+              "meaning": "A receiver’s response that helps the sender check understanding."
+            },
+            {
+              "term": "jargon",
+              "meaning": "Specialised vocabulary that may confuse someone outside the group that uses it."
+            }
+          ],
+          "finale": {
+            "q": "A student hears an instruction clearly but has never met the term “compile”. Which response directly tackles the problem?",
+            "choices": [
+              "Explain the word and give an example",
+              "Repeat it more loudly",
+              "Move closer without changing the words"
+            ],
+            "why": "The difficulty concerns meaning. Defining the term addresses the barrier more directly than increasing volume."
+          }
+        }
+      ]
+    },
+    {
+      "id": "english-36",
+      "course": "english",
+      "label": "Word classes",
+      "title": "Nouns",
+      "format": "pptx",
+      "count": 5,
+      "lessons": [
+        {
+          "id": "en-nouns",
+          "title": "Count, classify and show possession",
+          "range": [
+            1,
+            5
+          ],
+          "body": [
+            "A concrete noun refers to something perceived through the senses. An abstract noun names an idea or quality. A collective noun can refer to a group as a unit.",
+            "Count nouns can combine directly with numbers. Mass nouns often need measures such as “two pieces of advice”. For possession, compare one student’s notebook with several students’ notebooks."
+          ],
+          "questions": [
+            {
+              "q": "Which word is an abstract noun?",
+              "choices": [
+                "Courage",
+                "Pencil",
+                "Chair"
+              ],
+              "why": "Courage names a quality."
+            },
+            {
+              "q": "Which phrase shows a room belonging to several students?",
+              "choices": [
+                "The students’ room",
+                "The student’s room",
+                "The student rooms’"
+              ],
+              "why": "First make the plural students, then add the apostrophe."
+            },
+            {
+              "q": "In “Akua visited a city”, which noun identifies a particular person?",
+              "choices": [
+                "Akua",
+                "City",
+                "Visited"
+              ],
+              "why": "Akua names a specific person and begins with a capital. City is a general category."
+            },
+            {
+              "q": "Which option shows that the bag belongs to one learner?",
+              "choices": [
+                "The learner’s bag",
+                "The learners’ bag",
+                "The learners bag"
+              ],
+              "why": "One owner means the singular learner followed by apostrophe and s."
+            }
+          ],
+          "cue": "What is the difference between a common noun and a proper noun?",
+          "answer": "A common noun names a category. A proper noun identifies a particular person, place or organisation and normally begins with a capital letter.",
+          "example": "Classify the nouns in a sentence",
+          "steps": [
+            "Read “Ama showed the team great patience in Accra.” Ama and Accra identify particular people or places.",
+            "Team is a collective noun. Patience names an abstract quality.",
+            "Change team to teams to show plural number. Change team to team’s to mark singular possession."
+          ],
+          "intro": "A noun can name a person, place, object or idea. “City” is a category, while “Accra” names one particular city. A concrete noun refers to something you can sense. An abstract noun names an idea or quality, such as honesty. For possession, one learner has a learner’s bag. Several learners share the learners’ room. Put the apostrophe after the regular plural s.",
+          "glossary": [
+            {
+              "term": "abstract",
+              "meaning": "The kind of noun that names a quality, feeling or idea rather than a physical object."
+            },
+            {
+              "term": "proper",
+              "meaning": "The kind of noun that names a particular person or place and usually begins with a capital letter."
+            },
+            {
+              "term": "common",
+              "meaning": "The type of noun that names a general category such as city."
+            },
+            {
+              "term": "possession",
+              "meaning": "The relationship marked by the apostrophe in the phrase “the singer’s voice”."
+            }
+          ],
+          "finale": {
+            "q": "Several teachers share an office. Which spelling shows that shared possession?",
+            "choices": [
+              "The teachers’ office",
+              "The teacher’s office",
+              "The teachers office"
+            ],
+            "why": "The plural is teachers. Place the apostrophe after its final s to mark possession by the group."
+          }
+        }
+      ]
+    },
+    {
+      "id": "english-37",
+      "course": "english",
+      "label": "Word classes",
+      "title": "Verbs and tense",
+      "format": "pptx",
+      "count": 8,
+      "lessons": [
+        {
+          "id": "en-verbs",
+          "title": "Finite verbs and principal forms",
+          "range": [
+            1,
+            4
+          ],
+          "body": [
+            "Regular verbs typically form their past and past participle with -ed. Irregular verbs may change in other ways, such as write, wrote and written.",
+            "In a verb group, the first auxiliary can carry tense while the main verb takes a participle form. Look at the whole group before identifying its parts."
+          ],
+          "questions": [
+            {
+              "q": "What is the past participle of “write”?",
+              "choices": [
+                "Written",
+                "Wrote",
+                "Writing"
+              ],
+              "why": "Write, wrote, written are its base, past and past participle forms."
+            },
+            {
+              "q": "In “She is reading”, which word is finite?",
+              "choices": [
+                "Is",
+                "Reading",
+                "She"
+              ],
+              "why": "Is carries the present tense and agrees with the subject."
+            }
+          ],
+          "cue": "What distinguishes a finite verb from a non-finite form?",
+          "answer": "A finite verb anchors a clause in tense or modality. An infinitive or participle does not carry that role by itself.",
+          "example": "Analyse “They have written a report”",
+          "steps": [
+            "Have is the finite auxiliary. Change the subject to “she” and it changes to “has”.",
+            "Written is the past participle of write. It stays the same after have or has.",
+            "The pair have written forms the present perfect."
+          ],
+          "intro": "Compare “she is reading” and “they are reading”. The helper changes with the subject, while reading stays the same. The helper is the finite verb here. Learn irregular forms as a group. The base write gives wrote in the simple past and written after has or have, as in “I have written”.",
+          "glossary": [
+            {
+              "term": "finite",
+              "meaning": "Describes the verb that carries tense or modality for the clause."
+            },
+            {
+              "term": "participle",
+              "meaning": "A verb form such as written or reading that can combine with an auxiliary."
+            }
+          ],
+          "finale": {
+            "q": "In “They have written the report”, which word is the finite verb?",
+            "choices": [
+              "Have",
+              "Written",
+              "Report"
+            ],
+            "why": "Change the subject to she and have becomes has. Written stays as the past participle."
+          }
+        },
+        {
+          "id": "en-verbtypes",
+          "title": "Transitive, intransitive and linking verbs",
+          "range": [
+            5,
+            8
+          ],
+          "body": [
+            "An intransitive use has no direct object. A linking verb connects the subject to a complement that describes or identifies it. The same verb can behave differently in different clauses.",
+            "Ask what follows the verb. A noun receiving an action is different from an adjective describing the subject. Tense and aspect then locate the action in time."
+          ],
+          "questions": [
+            {
+              "q": "Which clause uses a linking verb?",
+              "choices": [
+                "The soup tastes sweet.",
+                "The cook tastes the soup.",
+                "The guests laugh."
+              ],
+              "why": "Sweet describes the soup through the linking verb tastes."
+            },
+            {
+              "q": "In “They repaired the radio”, what is the direct object?",
+              "choices": [
+                "The radio",
+                "They",
+                "Repaired"
+              ],
+              "why": "The radio receives the action."
+            }
+          ],
+          "cue": "What does a transitive verb take in a clause?",
+          "answer": "A direct object, the person or thing affected by the verb in that use.",
+          "example": "Compare three sentences",
+          "steps": [
+            "“The student opened the file.” The file is a direct object.",
+            "“The student slept.” There is no direct object.",
+            "“The student became curious.” Curious describes the student, so became links the subject to a complement."
+          ],
+          "intro": "After an action verb, ask “what?” or “whom?” to look for a direct object. In “Esi carried the box”, the box answers “carried what?” A verb can also link the subject to a description. In “the soup tastes sweet”, sweet describes the soup. An intransitive verb can stand without a direct object, as in “she laughed”.",
+          "glossary": [
+            {
+              "term": "transitive",
+              "meaning": "Describes a use of a verb that takes a direct object."
+            },
+            {
+              "term": "linking",
+              "meaning": "Describes a verb that connects the subject to its description or identity."
+            }
+          ],
+          "finale": {
+            "q": "In “The cloth feels soft”, what is the job of feels?",
+            "choices": [
+              "It links the cloth to a description",
+              "It takes “soft” as a direct object",
+              "It helps a second verb express tense"
+            ],
+            "why": "Soft describes the cloth. The verb connects that description to the subject."
+          }
+        }
+      ]
+    },
+    {
+      "id": "english-38",
+      "course": "english",
+      "label": "Word classes",
+      "title": "Pronouns and modifiers",
+      "format": "pptx",
+      "count": 19,
+      "lessons": [
+        {
+          "id": "en-pronouns",
+          "title": "Choose the right pronoun",
+          "range": [
+            1,
+            12
+          ],
+          "body": [
+            "Subject forms include I, he, she and they. Object forms include me, him, her and them. Possessive pronouns such as mine and ours can stand alone. A relative pronoun introduces a clause giving more information.",
+            "Use an appropriate form and make sure the reader can tell who it refers to. If two possible people could be “she”, a name may be clearer."
+          ],
+          "questions": [
+            {
+              "q": "Choose the object form in “The tutor called ___.”",
+              "choices": [
+                "Them",
+                "They",
+                "Their"
+              ],
+              "why": "The pronoun receives the action of called."
+            },
+            {
+              "q": "Which is a standalone possessive pronoun in “The blue notebook is ___”?",
+              "choices": [
+                "Mine",
+                "My",
+                "Me"
+              ],
+              "why": "Mine can appear alone in this position."
+            }
+          ],
+          "cue": "When do you use a reflexive pronoun?",
+          "answer": "Use a form like herself or themselves when the object refers back to the subject of the clause.",
+          "example": "Replace repeated names",
+          "steps": [
+            "Start with “Esi thanked Kojo because Kojo helped Esi.”",
+            "Replace the second Kojo with he and the second Esi with her.",
+            "“Esi thanked Kojo because he helped her.” In “Esi taught herself”, herself points back to Esi."
+          ],
+          "intro": "Choose the form by the job it does. “They” is a subject, as in “they arrived”. “Them” is an object, as in “I saw them”. Before a noun use “my book”. When the noun is understood use “the book is mine”. A reflexive form like herself points back to the person acting.",
+          "glossary": [
+            {
+              "term": "pronoun",
+              "meaning": "A word such as she or them used in place of a noun phrase."
+            },
+            {
+              "term": "reflexive",
+              "meaning": "Describes a form such as myself that points back to the subject."
+            }
+          ],
+          "finale": {
+            "q": "Choose the form that refers back to Ama in “Ama reminded ___ to study.”",
+            "choices": [
+              "Herself",
+              "Her",
+              "She"
+            ],
+            "why": "Ama is both the person doing the reminding and the person being reminded. The reflexive form is herself."
+          }
+        },
+        {
+          "id": "en-modifiers",
+          "title": "Adjectives and adverbs",
+          "range": [
+            13,
+            18
+          ],
+          "body": [
+            "An attributive adjective comes before a noun, as in “a careful writer”. A predicative adjective follows a linking verb, as in “the writer is careful”.",
+            "Many adverbs end in -ly, though words such as often and very do not. Identify what the word modifies before assigning a word class."
+          ],
+          "questions": [
+            {
+              "q": "What does “extremely” modify in “extremely useful notes”?",
+              "choices": [
+                "Useful",
+                "Notes directly",
+                "An unstated object"
+              ],
+              "why": "Extremely indicates the degree of usefulness."
+            },
+            {
+              "q": "Which sentence has a predicative adjective?",
+              "choices": [
+                "The lab is quiet.",
+                "The quiet lab closed.",
+                "The students worked quietly."
+              ],
+              "why": "Quiet follows the linking verb and describes the subject."
+            }
+          ],
+          "cue": "What is the difference between an adjective and an adverb?",
+          "answer": "An adjective typically describes a noun. An adverb can modify a verb, adjective, another adverb or an entire sentence.",
+          "example": "Analyse “The very careful writer checks facts slowly”",
+          "steps": [
+            "Careful describes writer, so it is an adjective.",
+            "Very tells how careful and modifies the adjective.",
+            "Slowly explains how the writer checks. Very and slowly are both adverbs."
+          ],
+          "intro": "Find the word being described. In “a quiet lab”, quiet describes lab and is an adjective. In “the lab is quiet”, the adjective follows a linking verb and is predicative. In “very quiet”, very modifies the adjective. An adverb can also describe how someone acted, as in “worked carefully”.",
+          "glossary": [
+            {
+              "term": "adjective",
+              "meaning": "A word that describes a noun or gives a quality of the subject."
+            },
+            {
+              "term": "adverb",
+              "meaning": "A word that can describe an action or change the degree of another describing word."
+            }
+          ],
+          "finale": {
+            "q": "In “The notes were surprisingly clear”, which word does surprisingly modify?",
+            "choices": [
+              "Clear",
+              "Notes",
+              "Were"
+            ],
+            "why": "The adverb tells us how unexpected the degree of clarity is. It modifies the adjective clear."
+          }
+        }
+      ]
+    },
+    {
+      "id": "english-40",
+      "course": "english",
+      "label": "Sentences",
+      "title": "Clause elements and sentence types",
+      "format": "pptx",
+      "count": 10,
+      "lessons": [
+        {
+          "id": "en-clauses",
+          "title": "Subjects, objects and complements",
+          "range": [
+            1,
+            6
+          ],
+          "body": [
+            "The predicate includes the verb and the rest of what is said about the subject. A clause can be labelled with S for subject, V for verb, O for object, C for complement and A for adverbial.",
+            "Some verbs take two objects. Others take one object followed by a description of it. Check whether the two expressions refer to the same thing."
+          ],
+          "questions": [
+            {
+              "q": "What is the pattern of “Kofi sent a message”?",
+              "choices": [
+                "SVO",
+                "SVC",
+                "SVA"
+              ],
+              "why": "Kofi is the subject, sent is the verb and a message is the object."
+            },
+            {
+              "q": "What role does “happy” play in “She seems happy”?",
+              "choices": [
+                "Subject complement",
+                "Direct object",
+                "Subject"
+              ],
+              "why": "Happy describes the subject through seems."
+            }
+          ],
+          "cue": "How does a subject complement differ from an object?",
+          "answer": "A subject complement identifies or describes the subject. A direct object receives or completes the action of a transitive verb.",
+          "example": "Compare two patterns",
+          "steps": [
+            "“They gave Ama a book.” Ama receives a book. There are two objects, giving SVOO.",
+            "“They elected Ama captain.” Captain describes Ama. That gives SVOC.",
+            "“Ama is captain” has a linking verb and subject complement, giving SVC."
+          ],
+          "intro": "S stands for the subject, V for the verb, O for the object and C for the complement. In “Ama kicked the ball”, Ama acts, kicked is the action and the ball receives it. That gives SVO. In “Ama seems tired”, tired describes Ama, so the pattern is SVC.",
+          "glossary": [
+            {
+              "term": "subject",
+              "meaning": "The clause element that tells us who or what the clause is about."
+            },
+            {
+              "term": "complement",
+              "meaning": "A clause element that can identify or describe the subject after a linking verb."
+            }
+          ],
+          "finale": {
+            "q": "What is the pattern of “Kofi became a teacher”?",
+            "choices": [
+              "SVC",
+              "SVO",
+              "SV only"
+            ],
+            "why": "Kofi is S and became is V. A teacher identifies Kofi, which makes it a subject complement, C."
+          }
+        },
+        {
+          "id": "en-sentences",
+          "title": "Structure and function",
+          "range": [
+            7,
+            10
+          ],
+          "body": [
+            "A simple sentence has one independent clause. A compound-complex sentence combines at least two independent clauses with at least one dependent clause.",
+            "Function answers a different question. A declarative states, an interrogative asks, an imperative directs and an exclamative expresses strong feeling."
+          ],
+          "questions": [
+            {
+              "q": "Which is a compound sentence?",
+              "choices": [
+                "I read, and Kojo wrote.",
+                "When I read, Kojo wrote.",
+                "Kojo and I read."
+              ],
+              "why": "The first has two independent clauses joined by and."
+            },
+            {
+              "q": "Which sentence is imperative?",
+              "choices": [
+                "Save your file.",
+                "Have you saved your file?",
+                "The file is safe."
+              ],
+              "why": "The speaker gives an instruction."
+            }
+          ],
+          "cue": "How does a compound sentence differ from a complex one?",
+          "answer": "A compound sentence joins independent clauses without a dependent clause. A complex sentence includes a dependent clause with an independent one.",
+          "example": "Classify “When the bell rang, we left”",
+          "steps": [
+            "“We left” can stand alone. “When the bell rang” depends on the main clause.",
+            "Together they form a complex sentence by structure.",
+            "The sentence states what happened, so its function is declarative."
+          ],
+          "intro": "A clause with a subject and a verb can sometimes stand alone. “I read” and “you wrote” each make sense independently. Joining them with and creates a compound sentence. “Because I read” needs a main clause, giving a complex sentence when the two are joined. A command such as “Sit down” is imperative, with you understood.",
+          "glossary": [
+            {
+              "term": "compound",
+              "meaning": "A sentence with at least two independent clauses and no dependent clause."
+            },
+            {
+              "term": "imperative",
+              "meaning": "The sentence function used to give an instruction or command."
+            }
+          ],
+          "finale": {
+            "q": "“We stayed inside because it rained.” Which structural label fits?",
+            "choices": [
+              "Complex",
+              "Compound",
+              "Simple"
+            ],
+            "why": "“We stayed inside” stands alone. “Because it rained” depends on it and gives the reason."
+          }
+        }
+      ]
+    },
+    {
+      "id": "english-41",
+      "course": "english",
+      "label": "Speech sounds",
+      "title": "The English sound system",
+      "format": "pptx",
+      "count": 6,
+      "lessons": [
+        {
+          "id": "en-sounds",
+          "title": "Vowels, diphthongs and consonants",
+          "range": [
+            1,
+            6
+          ],
+          "body": [
+            "Written letters and spoken sounds do not have a one-to-one relationship. A phonetic transcription represents sounds between slashes. Pronunciation varies by accent, so compare examples within the same model.",
+            "A consonant involves narrowing or closing the airflow. The two letters sh can represent a single consonant /ʃ/. Changing one sound can distinguish two otherwise similar words."
+          ],
+          "questions": [
+            {
+              "q": "In standard British pronunciation, which word has the same /eɪ/ sound as “say”?",
+              "choices": [
+                "Day",
+                "Sit",
+                "Bed"
+              ],
+              "why": "The vowel in day moves from one quality towards another."
+            },
+            {
+              "q": "How many consonant sounds does “sh” represent at the start of ship?",
+              "choices": [
+                "One",
+                "Two",
+                "Three"
+              ],
+              "why": "The two letters together represent /ʃ/."
+            },
+            {
+              "q": "What does a pure vowel do within a syllable?",
+              "choices": [
+                "Keeps a fairly steady quality",
+                "Always changes into two syllables",
+                "Has to change quality halfway through"
+              ],
+              "why": "The defining feature of a pure vowel is its relatively steady sound quality throughout the syllable."
+            },
+            {
+              "q": "Compare ship /ʃɪp/ with sheep /ʃiːp/. Which part of the pronunciation changes?",
+              "choices": [
+                "The vowel in the middle",
+                "The final consonant",
+                "Both consonants"
+              ],
+              "why": "Both begin with /ʃ/ and end with /p/. Only the vowel changes, from /ɪ/ to /iː/."
+            }
+          ],
+          "cue": "How does a diphthong differ from a pure vowel?",
+          "answer": "A diphthong moves between vowel qualities within one syllable. A pure vowel has a relatively steady quality.",
+          "example": "Listen for a contrast",
+          "steps": [
+            "Compare ship /ʃɪp/ and sheep /ʃiːp/ in a common British transcription.",
+            "The beginning and final consonants stay the same. The vowel changes.",
+            "Now say day /deɪ/. Its vowel glides within a single syllable."
+          ],
+          "intro": "Count sounds by listening, since a pair of letters can represent one sound. The opening sh in ship is the single consonant /ʃ/. A pure vowel stays fairly steady. A diphthong glides within one syllable, as /eɪ/ does in day, play and rain in this pronunciation model. Spellings can differ even when sounds match. Vowels leave the airflow relatively open. Consonants narrow or block it.",
+          "glossary": [
+            {
+              "term": "diphthong",
+              "meaning": "A vowel that glides between two qualities within one syllable."
+            },
+            {
+              "term": "consonant",
+              "meaning": "A speech sound made with complete or partial obstruction of airflow, such as /ʃ/."
+            },
+            {
+              "term": "vowel",
+              "meaning": "A sound made with a relatively open airflow, as in the middle of ship."
+            },
+            {
+              "term": "glide",
+              "meaning": "The movement from one vowel quality towards another in a diphthong."
+            }
+          ],
+          "finale": {
+            "q": "In standard British pronunciation, which two words share the vowel glide /eɪ/ despite different spellings?",
+            "choices": [
+              "Play and rain",
+              "Ship and rain",
+              "Day and ship"
+            ],
+            "why": "Play ends in ay and rain contains ai, but both spellings represent the same vowel glide in this example."
+          }
+        }
+      ]
+    }
+  ]
+}

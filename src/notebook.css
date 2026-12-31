@@ -1,0 +1,531 @@
+/* Notebook and lesson modes */
+nav {
+  gap: clamp(12px, 2vw, 24px);
+}
+.nav {
+  gap: clamp(12px, 3vw, 44px);
+}
+.notebook-home {
+  max-width: 970px;
+  margin: auto;
+}
+.notebook-cover,
+.note-empty,
+.lesson-modes,
+.class-tools,
+.note-actions,
+.photo-controls,
+.note-linked,
+.save-note-row,
+.note-drop,
+.ink-check {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.notebook-cover {
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  padding: clamp(24px, 4vw, 49px);
+  background: linear-gradient(117deg, var(--card) 35%, var(--soft));
+}
+.notebook-cover > div:first-child {
+  max-width: 54%;
+  position: relative;
+  z-index: 1;
+}
+.notebook-cover h1 {
+  margin: 12px 0;
+}
+.notebook-cover p {
+  font-size: 17px;
+  margin-bottom: 24px;
+  max-width: 48ch;
+  color: var(--muted);
+}
+.note-preview {
+  width: 38%;
+  position: relative;
+  transform: rotate(6deg);
+  margin: 0 1%;
+}
+.note-preview img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  box-shadow:
+    0 14px 24px #221d5628,
+    0 0 0 7px var(--card),
+    0 0 0 8px var(--line);
+}
+.note-preview:before {
+  content: '';
+  width: 35%;
+  height: 26px;
+  background: #ffdb80b3;
+  position: absolute;
+  left: 33%;
+  top: -18px;
+  transform: rotate(-11deg);
+  clip-path: polygon(1% 0, 100% 0, 98% 45%, 100% 100%, 0 100%, 3% 64%);
+}
+.note-preview .item {
+  position: absolute;
+  bottom: -25px;
+  right: -18px;
+  transform: rotate(-13deg);
+}
+.note-empty {
+  padding: 25px;
+  gap: 20px;
+}
+.note-empty .ico {
+  color: var(--action);
+}
+.note-empty p {
+  margin-top: 6px;
+}
+.notebook-entry {
+  margin: 15px auto 0;
+}
+.sheet .intro p {
+  margin-top: 6px;
+}
+.sheet .idea strong {
+  display: block;
+  margin-top: 8px;
+}
+.terms {
+  margin: 24px 0;
+}
+.terms dl {
+  margin: 8px 0 0;
+}
+.terms dl > div {
+  display: grid;
+  grid-template-columns: minmax(110px, 24%) 1fr;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.terms dt {
+  font-weight: 800;
+  color: var(--action);
+}
+.terms dd {
+  margin: 0;
+  font-weight: 450;
+}
+.terms ul {
+  padding-left: 20px;
+}
+.terms li {
+  margin-bottom: 8px;
+}
+.lesson-modes,
+.class-tools,
+.note-toolbar,
+.save-note-row,
+.class-foot {
+  flex-wrap: wrap;
+}
+.lesson-modes {
+  margin: 4px 0 22px;
+}
+.lesson-modes .switcher {
+  margin: 0;
+  flex: 1;
+  max-width: 460px;
+  min-width: min(345px, 100%);
+  align-items: stretch;
+  border: 1px solid var(--line);
+}
+.lesson-modes button {
+  line-height: 1.35;
+}
+.lesson-modes .ico {
+  margin-right: 3px;
+}
+.class-tools {
+  margin-bottom: 22px;
+  justify-content: space-between;
+}
+.class-tools select {
+  max-width: 100%;
+}
+.original-link {
+  text-align: left;
+  overflow-wrap: anywhere;
+  margin-top: 15px;
+}
+.my-guide ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.my-guide li {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.my-guide li:first-child {
+  padding-top: 2px;
+}
+.my-guide strong {
+  font-size: 17px;
+}
+.guide-hint {
+  font-size: 15px;
+  font-weight: 450;
+  color: var(--muted);
+  margin-top: 5px;
+  line-height: 1.6;
+}
+.guide-hint b {
+  color: var(--action);
+}
+.sheet .guide-sub,
+.sheet .mode-reminder {
+  font-size: 14px;
+  color: var(--muted);
+}
+.note-check {
+  background: var(--safe);
+  border-radius: 14px;
+  padding: 18px;
+  margin: 19px 0;
+}
+.note-check b {
+  color: var(--green);
+}
+.note-check p {
+  margin: 3px 0 0;
+  font-size: 16px;
+}
+.notebook-dialog {
+  width: min(1000px, 96%);
+}
+.notebook-dialog .modal-head {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--card);
+}
+.note-linked {
+  color: var(--action);
+  font-size: 14px;
+  font-weight: 700;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+.note-editor {
+  padding-top: 15px;
+}
+.note-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+}
+.note-actions,
+.photo-controls {
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 12px 0;
+}
+.note-actions .btn,
+.note-toolbar .btn {
+  padding: 9px 10px;
+  flex: 1;
+  min-height: 41px;
+  font-size: 14px;
+}
+.note-toolbar .btn {
+  flex: none;
+}
+.note-toolbar select,
+.class-tools select {
+  min-width: 0;
+  padding: 9px;
+  max-width: 100%;
+  font-size: 14px;
+}
+.note-drop {
+  min-height: 228px;
+  padding: 18px;
+  border: 2px dashed var(--line);
+  border-radius: 16px;
+  background: var(--bg);
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 7px;
+}
+.note-drop > span {
+  max-width: 38ch;
+  color: var(--muted);
+  font-size: 14px;
+}
+.note-drop > .ico {
+  color: var(--action);
+  margin-bottom: 8px;
+}
+.note-drop .link {
+  margin-top: 6px;
+}
+.note-drop.hover {
+  border-color: var(--action);
+}
+.photo-frame {
+  background: var(--bg);
+  border-radius: 12px;
+  max-height: 360px;
+  overflow: auto;
+  border: 1px solid var(--line);
+}
+.photo-frame img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+.photo-frame img.zoom {
+  width: 200%;
+  max-width: none;
+}
+#ink-pad {
+  display: block;
+  touch-action: none;
+  width: 100%;
+  cursor: crosshair;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+#stop-ink {
+  margin-top: 12px;
+}
+.note-writing label.tiny {
+  display: flex;
+  font-size: 12px;
+  margin: 0 0 12px;
+}
+#transcript {
+  font:
+    500 16px/29px DM,
+    sans-serif;
+  resize: vertical;
+  width: 100%;
+  min-height: 180px;
+  padding: 10px 16px;
+  margin-bottom: 6px;
+  background: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 28px,
+      var(--line) 28px,
+      var(--line) 29px
+    )
+    var(--card);
+  background-position: left 7px;
+  background-attachment: local;
+}
+.note-writing label.ink-check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 10px 0 0;
+  cursor: pointer;
+  font-weight: 550;
+}
+#ink-checked {
+  width: 18px;
+  flex: none;
+  height: 18px;
+  accent-color: var(--base);
+  margin: 2px 0;
+}
+#note-status {
+  color: var(--muted);
+}
+#note-status.alert {
+  color: var(--red);
+  font-weight: 700;
+}
+#scan-result {
+  background: var(--soft);
+  padding: 13px 14px;
+  margin-top: 9px;
+  border-radius: 12px;
+}
+#scan-words {
+  font: inherit;
+  white-space: pre-wrap;
+  font-size: 14px;
+  max-height: 125px;
+  overflow: auto;
+}
+.save-note-row {
+  padding-top: 20px;
+  margin-top: 20px;
+  border-top: 1px solid var(--line);
+}
+#discard-note {
+  margin: 0 0 16px;
+  position: sticky;
+  top: 74px;
+  z-index: 2;
+  border: 1px solid var(--action);
+}
+#discard-note .actions {
+  margin-top: 12px;
+}
+.note-editor button:disabled {
+  opacity: 0.55;
+}
+.note-editor select,
+.note-editor .actions {
+  max-width: 100%;
+}
+@media (max-width: 940px) {
+  .nav {
+    column-gap: 12px;
+  }
+  nav {
+    gap: 12px;
+  }
+  nav a {
+    font-size: 14px;
+    gap: 4px;
+  }
+  .nav .right {
+    gap: 8px;
+  }
+}
+@media (max-width: 875px) and (min-width: 821px) {
+  .nav nav a svg {
+    display: none;
+  }
+}
+@media (max-width: 820px) {
+  .nav {
+    column-gap: 0;
+  }
+  nav {
+    gap: 0;
+    justify-content: space-between;
+  }
+  .notebook-cover > div:first-child {
+    max-width: 62%;
+  }
+  .note-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .note-drop {
+    min-height: 110px;
+    padding: 14px;
+  }
+  .note-drop > .ico {
+    display: none;
+  }
+  #transcript {
+    height: 210px;
+  }
+  .note-actions,
+  .note-toolbar {
+    gap: 6px;
+  }
+  .photo-frame {
+    max-height: 255px;
+  }
+  .save-note-row .btn {
+    width: 100%;
+  }
+  .notebook-dialog .modal-head {
+    padding: 12px 17px;
+  }
+}
+@media (max-width: 570px) {
+  .notebook-cover {
+    padding: 21px;
+  }
+  .note-preview {
+    display: none;
+  }
+  .notebook-cover > div:first-child {
+    max-width: 100%;
+  }
+  .note-empty {
+    align-items: flex-start;
+    padding: 18px;
+    gap: 10px;
+  }
+  .lesson-modes .switcher button {
+    padding: 9px 5px;
+    font-size: 13px;
+  }
+  .lesson-modes .switcher svg {
+    display: none;
+  }
+  .terms dl > div {
+    display: block;
+  }
+  .terms dt {
+    margin: 0 0 4px;
+  }
+  .note-actions .btn {
+    padding: 8px 4px;
+    gap: 4px;
+    font-size: 13px;
+  }
+  .notebook-home .actions .btn {
+    flex: 1;
+    white-space: nowrap;
+    padding: 9px 6px;
+    font-size: 13px;
+  }
+  .note-toolbar .actions {
+    gap: 5px;
+  }
+  .note-toolbar .btn,
+  .note-toolbar select {
+    font-size: 13px;
+    padding: 8px 6px;
+  }
+  .notebook-dialog .modal-head h2 {
+    font-size: 19px;
+  }
+  .notebook-dialog .modal-body {
+    padding: 13px;
+  }
+  .notebook-dialog .actions {
+    flex-wrap: wrap;
+  }
+  .notebook-dialog .note-writing label.tiny {
+    font-size: 11px;
+  }
+}
+@media (max-width: 480px) {
+  nav a {
+    font-size: 13px;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.2;
+    min-width: 58px;
+  }
+  nav {
+    height: 55px;
+  }
+  .my-guide li {
+    gap: 9px;
+  }
+  .class-foot a {
+    width: 100%;
+  }
+  .notebook-home .actions .btn .ico {
+    display: none;
+  }
+}

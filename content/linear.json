@@ -1,0 +1,1040 @@
+{
+  "id": "linear",
+  "short": "Linear Algebra",
+  "title": "Linear Algebra",
+  "description": "Matrices, equations and vectors",
+  "art": 3,
+  "tint": "#d8f5ed",
+  "decks": [
+    {
+      "id": "linear-34",
+      "course": "linear",
+      "label": "Systems workshop",
+      "title": "From equations to solutions",
+      "format": "pdf",
+      "count": 35,
+      "lessons": [
+        {
+          "id": "la-model",
+          "title": "Read a system as Ax = b",
+          "range": [
+            3,
+            12
+          ],
+          "body": [
+            "A linear equation uses unknowns to the first power with constant coefficients. A product such as xy makes an equation nonlinear. Each row of the system describes one constraint on the same unknowns.",
+            "In the augmented matrix, put the constants in one extra column. Insert a zero coefficient for a missing variable so all the columns stay aligned."
+          ],
+          "questions": [
+            {
+              "q": "Which equation is linear in x and y?",
+              "choices": [
+                "2x − y = 4",
+                "xy = 6",
+                "x² + y = 2"
+              ],
+              "why": "The first equation uses variables only to power one with no products between them."
+            },
+            {
+              "q": "Which row represents 3y = 9 in the variable order x, y?",
+              "choices": [
+                "[0, 3 ∣ 9]",
+                "[3, 0 ∣ 9]",
+                "[9, 3 ∣ 0]"
+              ],
+              "why": "The missing x coefficient must occupy column one."
+            }
+          ],
+          "cue": "What do A, x and b represent in a linear system?",
+          "answer": "A holds coefficients, x holds unknowns in a fixed order, and b holds the right-hand sides.",
+          "example": "Write 2x + z = 8 and y − z = 1 as rows",
+          "steps": [
+            "Choose the order x, y, z.",
+            "The first augmented row is [2, 0, 1 ∣ 8]. The missing y contributes zero.",
+            "The second is [0, 1, −1 ∣ 1]. Both rows have three coefficients and one constant."
+          ],
+          "intro": "An equation is linear in its unknowns when each appears to the first power with a constant coefficient. Multiplying unknowns together or squaring one breaks linearity. Keep columns in a fixed order. In 2x + 5y = 7 the row is [2, 5 ∣ 7]. If x is missing, its coefficient is zero. The bar separates the right side.",
+          "glossary": [
+            {
+              "term": "coefficient",
+              "meaning": "The number multiplying a variable in a term."
+            },
+            {
+              "term": "augmented",
+              "meaning": "Describes a matrix that includes the constants alongside the variable coefficients."
+            }
+          ],
+          "finale": {
+            "q": "Using the order x, y, what equation is encoded by [4, 0 ∣ 12]?",
+            "choices": [
+              "4x = 12",
+              "4y = 12",
+              "4x + 12y = 0"
+            ],
+            "why": "The first column multiplies x, the second contributes zero times y and the right side equals 12."
+          }
+        },
+        {
+          "id": "la-free",
+          "title": "Pivot and free variables",
+          "range": [
+            13,
+            33
+          ],
+          "body": [
+            "After row reduction, a leading nonzero entry is a pivot. In a consistent system, non-pivot variable columns give free variables. A pivot in every variable column gives a unique solution.",
+            "A homogeneous system has zero on every right-hand side and always admits the zero solution. Free variables then allow nonzero solutions as well."
+          ],
+          "questions": [
+            {
+              "q": "A consistent system has four unknowns and two pivot columns. How many variables are free?",
+              "choices": [
+                "2",
+                "4",
+                "0"
+              ],
+              "why": "The two remaining variable columns have no pivot."
+            },
+            {
+              "q": "What does [0, 0 ∣ 4] mean?",
+              "choices": [
+                "No solution",
+                "A free fourth variable",
+                "Two zero-valued variables"
+              ],
+              "why": "The row demands 0 = 4."
+            }
+          ],
+          "cue": "How can an augmented matrix reveal inconsistency?",
+          "answer": "A row of zero coefficients with a nonzero right-hand side states an impossibility, such as 0 = 5.",
+          "example": "Describe a family of solutions",
+          "steps": [
+            "The reduced rows mean x + 2z = 5 and y − z = 1. No row determines z.",
+            "Let z = t. Then x = 5 − 2t and y = 1 + t.",
+            "At t = 2 the solution is (1, 3, 2). Check 1 + 4 = 5 and 3 − 2 = 1."
+          ],
+          "intro": "Reduce the equations to rows with leading nonzero entries, called pivots. A variable column without a pivot is free in a consistent system, so its value can be chosen. Subtract the number of pivot columns for variables from the number of unknowns. Always check the right side first. A row that reads 0 = 7 makes the whole system impossible.",
+          "glossary": [
+            {
+              "term": "pivot",
+              "meaning": "A leading nonzero entry used to eliminate entries in other rows."
+            },
+            {
+              "term": "consistent",
+              "meaning": "Describes a system with at least one solution."
+            }
+          ],
+          "finale": {
+            "q": "A consistent system has five variables and three pivot columns among them. How many independent choices of variable values remain?",
+            "choices": [
+              "2",
+              "3",
+              "5"
+            ],
+            "why": "Only the variables in the three pivot columns are determined by the others. Five minus three leaves two free variables."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-19",
+      "course": "linear",
+      "label": "Lecture 1",
+      "title": "Matrix notation and operations",
+      "format": "pptx",
+      "count": 53,
+      "lessons": [
+        {
+          "id": "la-order",
+          "title": "Rows, columns and special matrices",
+          "range": [
+            3,
+            25
+          ],
+          "body": [
+            "A row vector has one row. A column vector has one column. A square matrix has the same number of rows and columns. Its main diagonal runs from top left to bottom right.",
+            "An upper triangular matrix has zeros below that diagonal. A diagonal matrix has zeros on both sides. An identity matrix has ones on the diagonal and zeros everywhere else."
+          ],
+          "questions": [
+            {
+              "q": "What is the order of a matrix with five rows and two columns?",
+              "choices": [
+                "5 × 2",
+                "2 × 5",
+                "10 × 1"
+              ],
+              "why": "Row count comes first."
+            },
+            {
+              "q": "Which feature identifies the identity matrix among diagonal matrices?",
+              "choices": [
+                "Every diagonal entry equals 1",
+                "Every entry equals 1",
+                "Only the first row is zero"
+              ],
+              "why": "The identity has ones on its main diagonal and zeros elsewhere."
+            }
+          ],
+          "cue": "How do you read the order m × n?",
+          "answer": "There are m horizontal rows and n vertical columns. The entry aᵢⱼ sits in row i and column j.",
+          "example": "Read a small table",
+          "steps": [
+            "Use rows [4, 8, 2] and [7, 9, 1]. Two rows and three columns give order 2 × 3.",
+            "For a₂₁, choose the second row and first column. Its value is 7.",
+            "For a₁₃, choose the first row and third column. Its value is 2."
+          ],
+          "intro": "A matrix is a rectangular table of numbers. Count horizontal rows before vertical columns. A 2 × 3 matrix has six entries, with a₂₃ in its second row and third column. For a square diagonal matrix, everything outside the main diagonal is zero. The identity matrix also has a 1 at every position on that diagonal.",
+          "glossary": [
+            {
+              "term": "row",
+              "meaning": "A horizontal line of entries in a matrix."
+            },
+            {
+              "term": "identity",
+              "meaning": "The square matrix with ones down the main diagonal and zero everywhere else."
+            }
+          ],
+          "finale": {
+            "q": "A matrix has rows [4, 7, 1] and [6, 9, 2]. What is a₂₁?",
+            "choices": [
+              "6",
+              "7",
+              "9"
+            ],
+            "why": "The first subscript points to row two. The second points to column one, where the value is 6."
+          }
+        },
+        {
+          "id": "la-transpose",
+          "title": "Transpose, add and scale",
+          "range": [
+            26,
+            50
+          ],
+          "body": [
+            "A symmetric matrix equals its transpose. Compare entries reflected across the main diagonal. To add or subtract two matrices they must have equal dimensions, since entries combine at corresponding positions.",
+            "Scalar multiplication applies to every entry, including negative numbers and zeros. Equality of matrices requires both equal shape and equal corresponding entries."
+          ],
+          "questions": [
+            {
+              "q": "A is 2 × 5. What is the order of its transpose?",
+              "choices": [
+                "5 × 2",
+                "2 × 5",
+                "5 × 5"
+              ],
+              "why": "Transposition interchanges the two dimensions."
+            },
+            {
+              "q": "When can A and B be added directly?",
+              "choices": [
+                "When they have the same shape",
+                "Whenever both contain six entries",
+                "When only their inner dimensions agree"
+              ],
+              "why": "Each position must have a corresponding entry."
+            }
+          ],
+          "cue": "What happens to entry aᵢⱼ under a transpose?",
+          "answer": "Its value moves to row j, column i. A matrix of order m × n becomes n × m.",
+          "example": "Compute 2A + Aᵀ",
+          "steps": [
+            "Let A have rows [1, 3] and [2, 4]. Its transpose has rows [1, 2] and [3, 4].",
+            "Double A to obtain [2, 6] and [4, 8].",
+            "Add matching entries. The result has rows [3, 8] and [7, 12]."
+          ],
+          "intro": "Transposing turns each row into a column. A table with two rows and three columns becomes one with three rows and two columns. For addition, pair entries at matching positions. Every position needs a partner, which requires identical shapes. For scalar multiplication, multiply each entry by the same number.",
+          "glossary": [
+            {
+              "term": "transpose",
+              "meaning": "The operation that exchanges the row and column indices of every entry."
+            },
+            {
+              "term": "scalar",
+              "meaning": "A single number used to multiply all entries in a matrix."
+            }
+          ],
+          "finale": {
+            "q": "A has order 3 × 2 and B has order 2 × 3. Which sum has matching shapes?",
+            "choices": [
+              "A + Bᵀ",
+              "A + B",
+              "Aᵀ + Bᵀ"
+            ],
+            "why": "The transpose of B has order 3 × 2, which matches A. Transposing both would leave two different shapes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-35",
+      "course": "linear",
+      "label": "Matrices workshop",
+      "title": "Applying matrix operations",
+      "format": "pdf",
+      "count": 38,
+      "lessons": [
+        {
+          "id": "la-product",
+          "title": "Rows times columns",
+          "range": [
+            3,
+            19
+          ],
+          "body": [
+            "To calculate one output entry, pair every value in a row of A with its matching value in a column of B. Multiply the pairs and add the results. This is a dot product.",
+            "Order matters. Even when both products exist, AB and BA can have different shapes or different values."
+          ],
+          "questions": [
+            {
+              "q": "What shape results from (3 × 2)(2 × 4)?",
+              "choices": [
+                "3 × 4",
+                "2 × 2",
+                "4 × 3"
+              ],
+              "why": "The matching inner dimensions are 2. The outer pair gives the result."
+            },
+            {
+              "q": "Compute the dot product of [1, 4] and [3, 2].",
+              "choices": [
+                "11",
+                "10",
+                "14"
+              ],
+              "why": "1 × 3 + 4 × 2 = 3 + 8."
+            }
+          ],
+          "cue": "When does the product AB exist?",
+          "answer": "The number of columns in A must equal the number of rows in B. The outer dimensions give the product’s shape.",
+          "example": "Multiply a 1 × 3 row by a 3 × 1 column",
+          "steps": [
+            "Use row [2, 3, 1] and column [4, −1, 5]ᵀ.",
+            "Multiply the matching entries to get 8, −3 and 5.",
+            "Add them for the single output entry 10."
+          ],
+          "intro": "For each entry of AB, take one row from A and one column from B. Multiply the first pair, then the next pair, and add the products. For [2, 3] and [4, 1] this gives 2 × 4 + 3 × 1 = 11. The inner sizes must match for the pairs to exist. The outer sizes give the answer’s dimensions.",
+          "glossary": [
+            {
+              "term": "column",
+              "meaning": "A vertical collection of entries in a matrix."
+            },
+            {
+              "term": "product",
+              "meaning": "The matrix obtained by combining rows of the first matrix with columns of the second."
+            }
+          ],
+          "finale": {
+            "q": "A row [2, −1, 3] meets the column [4, 5, 2]ᵀ. What entry do they produce?",
+            "choices": [
+              "9",
+              "19",
+              "3"
+            ],
+            "why": "Multiply matching positions and add. The result is 8 − 5 + 6 = 9. The negative sign belongs to the middle entry."
+          }
+        },
+        {
+          "id": "la-elementary",
+          "title": "Undo matrix operations",
+          "range": [
+            20,
+            36
+          ],
+          "body": [
+            "A square matrix A has inverse A⁻¹ when multiplication in either order gives the identity. An elementary row operation can be reversed by undoing the swap, scale or row addition.",
+            "In a matrix equation, apply the same valid operation to both sides in the correct order. Solve an equation such as 2X + B = C by subtracting B and then halving each entry."
+          ],
+          "questions": [
+            {
+              "q": "What is the inverse operation to multiplying a row by 4?",
+              "choices": [
+                "Multiply the row by 1/4",
+                "Subtract 4 from every entry",
+                "Swap the two columns"
+              ],
+              "why": "The scale factors multiply to one."
+            },
+            {
+              "q": "If 2X + B = C, which expression gives X?",
+              "choices": [
+                "(C − B)/2",
+                "C − 2B",
+                "2(C − B)"
+              ],
+              "why": "Subtract B from both sides and multiply by one half."
+            }
+          ],
+          "cue": "What is an elementary matrix?",
+          "answer": "It is an identity matrix after one elementary row operation. Left multiplication applies that operation to another matrix.",
+          "example": "Build a row swap",
+          "steps": [
+            "Start with a 2 × 2 identity matrix. Exchange its rows to get E with rows [0,1] and [1,0].",
+            "Left multiply a column [8,3]ᵀ by E to get [3,8]ᵀ.",
+            "Apply E again to restore [8,3]ᵀ. This swap matrix is its own inverse."
+          ],
+          "intro": "To undo a row operation, reverse its effect. A second swap restores two swapped rows. Multiplying a row by 5 is undone by multiplying by 1/5. Adding 3 times one row to another is undone by subtracting the same multiple. For a matrix equation, use the same operation on both sides and undo the outside addition before scaling.",
+          "glossary": [
+            {
+              "term": "inverse",
+              "meaning": "An operation or matrix that reverses the effect of another."
+            },
+            {
+              "term": "elementary",
+              "meaning": "Describes a matrix formed by applying a single allowed row operation to the identity."
+            }
+          ],
+          "finale": {
+            "q": "Starting from 3X − D = E, which expression isolates X?",
+            "choices": [
+              "(E + D)/3",
+              "(E − D)/3",
+              "3(E + D)"
+            ],
+            "why": "Add D to both sides to get 3X = E + D. Then multiply every entry by one third."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-25",
+      "course": "linear",
+      "label": "Lecture 2",
+      "title": "Products, determinants and inverses",
+      "format": "pptx",
+      "count": 62,
+      "lessons": [
+        {
+          "id": "la-det",
+          "title": "Calculate a determinant",
+          "range": [
+            4,
+            29
+          ],
+          "body": [
+            "A determinant is a single number attached to a square matrix. A zero determinant means the matrix has no inverse. For a triangle-shaped matrix with zeros below its main diagonal, multiply the diagonal entries.",
+            "In two dimensions, the absolute determinant is the area scale of the associated linear map. A negative sign indicates an orientation reversal."
+          ],
+          "questions": [
+            {
+              "q": "What is the determinant of rows [2,3] and [4,6]?",
+              "choices": [
+                "0",
+                "12",
+                "24"
+              ],
+              "why": "The products 2 × 6 and 3 × 4 are equal."
+            },
+            {
+              "q": "What is the determinant of a triangular matrix with diagonal 2, −1, 5?",
+              "choices": [
+                "−10",
+                "6",
+                "10"
+              ],
+              "why": "Multiply the three entries, keeping the negative sign."
+            }
+          ],
+          "cue": "How do you compute a 2 × 2 determinant?",
+          "answer": "For rows [a,b] and [c,d], calculate ad − bc.",
+          "example": "Check whether a matrix is invertible",
+          "steps": [
+            "Use the two rows [4, 1] and [2, 3].",
+            "Compute 4 × 3 − 1 × 2 = 10.",
+            "Because the result is nonzero, the matrix has an inverse."
+          ],
+          "intro": "A determinant is a number calculated from a square matrix. For two rows [a, b] and [c, d], multiply along the main diagonal and subtract the other diagonal’s product. Rows [1, 2] and [3, 4] give 4 − 6 = −2. For a triangular matrix, the shortcut is to multiply the main diagonal entries, including their signs.",
+          "glossary": [
+            {
+              "term": "determinant",
+              "meaning": "A number that is zero exactly when a square matrix lacks an inverse."
+            },
+            {
+              "term": "triangular",
+              "meaning": "Describes a square matrix with all entries below or all entries above its main diagonal equal to zero."
+            }
+          ],
+          "finale": {
+            "q": "What is the determinant for rows [3, −2] and [1, 4]?",
+            "choices": [
+              "14",
+              "10",
+              "−14"
+            ],
+            "why": "The diagonal products are 12 and −2. Subtracting −2 adds 2, producing 14."
+          }
+        },
+        {
+          "id": "la-cofactor",
+          "title": "Minors, cofactors and the adjugate",
+          "range": [
+            30,
+            43
+          ],
+          "body": [
+            "Delete row i and column j to obtain a smaller matrix. Its determinant is the minor at that position. The cofactor sign alternates like a checkerboard starting with plus at the top left.",
+            "To expand a determinant, multiply each entry in one row by its cofactor and add. The adjugate, also called the classical adjoint, is the transpose of the cofactor matrix."
+          ],
+          "questions": [
+            {
+              "q": "What is the sign at position (2,2) in a cofactor expansion?",
+              "choices": [
+                "Positive",
+                "Negative",
+                "Always zero"
+              ],
+              "why": "The exponent 2 + 2 is even."
+            },
+            {
+              "q": "How is the adjugate obtained from the cofactor matrix?",
+              "choices": [
+                "Transpose it",
+                "Square each entry",
+                "Discard its diagonal"
+              ],
+              "why": "Transposition exchanges row and column positions."
+            }
+          ],
+          "cue": "What turns a minor into a cofactor?",
+          "answer": "Multiply the minor by (−1) raised to the sum of its row and column indices.",
+          "example": "Compute the cofactor in position (1,2)",
+          "steps": [
+            "The rows are [1, 2, 0], [3, 4, 1] and [2, 1, 5]. Remove row one and column two.",
+            "The remaining rows [3, 1] and [2, 5] have determinant 15 − 2 = 13.",
+            "The position has odd index sum, so its cofactor is −13."
+          ],
+          "intro": "To find a minor, cross out one row and one column, then find the determinant of what remains. For the cofactor, attach a sign. Start with plus in the top left and alternate like a chessboard. An even sum of row and column indices gives plus, an odd sum gives minus. Transpose the complete cofactor matrix for the adjugate.",
+          "glossary": [
+            {
+              "term": "minor",
+              "meaning": "The determinant left after deleting a chosen row and column."
+            },
+            {
+              "term": "adjugate",
+              "meaning": "The transpose of the matrix of signed minors."
+            }
+          ],
+          "finale": {
+            "q": "The minor at row 2, column 3 equals 7. What is its cofactor?",
+            "choices": [
+              "−7",
+              "7",
+              "35"
+            ],
+            "why": "The index sum is 5, which is odd. The sign is negative, so the cofactor is −7."
+          }
+        },
+        {
+          "id": "la-inverse",
+          "title": "Invert a 2 × 2 matrix",
+          "range": [
+            44,
+            59
+          ],
+          "body": [
+            "Check the determinant first. If it is zero the divisions are undefined. The general adjugate rule also divides by the determinant.",
+            "To check a proposed inverse, multiply it by the original matrix. The answer should be the identity with ones on the main diagonal and zeros elsewhere."
+          ],
+          "questions": [
+            {
+              "q": "When does the 2 × 2 inverse formula fail?",
+              "choices": [
+                "When ad − bc = 0",
+                "When a = 0 in every possible case",
+                "When ad − bc = 1"
+              ],
+              "why": "Division by a zero determinant is undefined."
+            },
+            {
+              "q": "What should AA⁻¹ equal?",
+              "choices": [
+                "The identity matrix",
+                "The zero matrix",
+                "The transpose of A"
+              ],
+              "why": "The inverse undoes the action of A."
+            }
+          ],
+          "cue": "How do you construct a 2 × 2 inverse?",
+          "answer": "For nonzero determinant, swap the diagonal entries, negate the off-diagonal entries and divide every entry by the determinant.",
+          "example": "Invert the rows [2, 1] and [1, 1]",
+          "steps": [
+            "The determinant is 2 × 1 − 1 × 1 = 1.",
+            "Swap the diagonal and negate the other entries. The inverse rows are [1, −1] and [−1, 2].",
+            "The first product row is [2 − 1, −2 + 2] = [1, 0]. The second is [0, 1]."
+          ],
+          "intro": "An inverse undoes a matrix transformation. Multiplying a square matrix by its inverse brings you back to the identity. Check the determinant first because the two-by-two formula divides by it. With rows [a,b] and [c,d], the numerator becomes rows [d,−b] and [−c,a]. The divisor is ad − bc.",
+          "glossary": [
+            {
+              "term": "singular",
+              "meaning": "Describes a square matrix whose determinant is zero."
+            },
+            {
+              "term": "diagonal",
+              "meaning": "The positions running from the upper left to lower right where the two indices agree."
+            }
+          ],
+          "finale": {
+            "q": "For rows [2, 1] and [0, 3], what is the top row of the inverse?",
+            "choices": [
+              "[3/6, −1/6]",
+              "[2/6, 1/6]",
+              "[−3, 1]"
+            ],
+            "why": "The determinant is 6. Swap 2 with 3, change the sign of 1 and divide the whole row by 6."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-26",
+      "course": "linear",
+      "label": "Lecture 3",
+      "title": "Solving systems with determinants",
+      "format": "pptx",
+      "count": 59,
+      "lessons": [
+        {
+          "id": "la-methods",
+          "title": "Unique, absent or infinite solutions",
+          "range": [
+            3,
+            39
+          ],
+          "body": [
+            "Two nonparallel lines in the plane meet once. Distinct parallel lines never meet. Two equations of the same line share every point on that line.",
+            "If A is invertible, left multiply Ax = b by A⁻¹ to get x = A⁻¹b. A zero determinant means this method fails, so check consistency separately."
+          ],
+          "questions": [
+            {
+              "q": "Two equations represent exactly the same line in the plane. How many common points are there?",
+              "choices": [
+                "Infinitely many",
+                "Exactly one",
+                "None"
+              ],
+              "why": "Every point of that line satisfies both equations."
+            },
+            {
+              "q": "For invertible A, which expression solves Ax = b?",
+              "choices": [
+                "A⁻¹b",
+                "Ab",
+                "b − A"
+              ],
+              "why": "Multiplying on the left by the inverse gives Ix = A⁻¹b."
+            }
+          ],
+          "cue": "What are the three possible outcomes of a real linear system?",
+          "answer": "It can have one solution, no solution or infinitely many solutions.",
+          "example": "Compare two equations",
+          "steps": [
+            "Start with x + y = 4. Doubling gives 2x + 2y = 8. The pair describes the same line.",
+            "Replace 8 by 9. Subtracting twice the first equation produces 0 = 1. No solution exists.",
+            "Instead pair the first equation with x − y = 2. Adding gives x = 3 and then y = 1."
+          ],
+          "intro": "Each linear equation in two variables can describe a straight line. A solution lies on both lines. Crossing lines give one point, distinct parallel lines give none, and identical lines share every point. For Ax = b with invertible A, multiply both sides on the left by A⁻¹. The product A⁻¹A is the identity, leaving x.",
+          "glossary": [
+            {
+              "term": "solution",
+              "meaning": "A choice of values that satisfies every equation in a system at once."
+            },
+            {
+              "term": "parallel",
+              "meaning": "Describes distinct lines in a plane that travel in the same direction and never meet."
+            }
+          ],
+          "finale": {
+            "q": "One equation gives y = 2x + 1. The other gives y = 2x + 4. How many common solutions exist?",
+            "choices": [
+              "None",
+              "Exactly one",
+              "Infinitely many"
+            ],
+            "why": "The slopes are equal but the intercepts differ. The two lines stay three vertical units apart."
+          }
+        },
+        {
+          "id": "la-cramer",
+          "title": "Cramer’s rule",
+          "range": [
+            40,
+            56
+          ],
+          "body": [
+            "The rule applies to a square system with nonzero coefficient determinant. Leave the other columns in their original order. The denominator stays the same for every variable.",
+            "Compute one determinant per unknown and check the result by substitution into the original equations."
+          ],
+          "questions": [
+            {
+              "q": "To calculate y in a two-variable system ordered x, y, which column changes?",
+              "choices": [
+                "The second column",
+                "The first column",
+                "Both columns"
+              ],
+              "why": "The column position follows the variable order."
+            },
+            {
+              "q": "If det A = 5 and det A₁ = −10, what is x₁?",
+              "choices": [
+                "−2",
+                "−50",
+                "−0.5"
+              ],
+              "why": "The replacement determinant is divided by the original determinant."
+            }
+          ],
+          "cue": "Which column changes when solving for xⱼ with Cramer’s rule?",
+          "answer": "Replace column j of the coefficient matrix with the constants, then divide that determinant by the original determinant.",
+          "example": "Solve 2x + y = 7 and x − y = 2",
+          "steps": [
+            "The denominator is 2(−1) − 1(1) = −3.",
+            "Replace the first column with [7,2]ᵀ. The new determinant is −7 − 2 = −9. Thus x = 3.",
+            "Replace the second column instead. The determinant is 4 − 7 = −3. Thus y = 1."
+          ],
+          "intro": "Cramer’s rule applies to a square system with nonzero coefficient determinant. Keep a copy of the original matrix. For x replace the x column with the constants. For y go back to the original and replace only the y column. Divide each replacement determinant by the same original determinant, keeping negative signs.",
+          "glossary": [
+            {
+              "term": "constants",
+              "meaning": "The known values on the right of a linear system."
+            },
+            {
+              "term": "numerator",
+              "meaning": "The part above the fraction bar, here the determinant of the replacement matrix."
+            }
+          ],
+          "finale": {
+            "q": "The original determinant is −3. Replacing the y column gives a determinant of 12. What is y?",
+            "choices": [
+              "−4",
+              "4",
+              "−1/4"
+            ],
+            "why": "Put the replacement result on top. Dividing 12 by −3 gives −4."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-28",
+      "course": "linear",
+      "label": "Lecture 4",
+      "title": "Elimination and rank",
+      "format": "pdf",
+      "count": 54,
+      "lessons": [
+        {
+          "id": "la-gauss",
+          "title": "Gaussian elimination",
+          "range": [
+            9,
+            33
+          ],
+          "body": [
+            "Gaussian elimination builds a staircase of pivots with zeros underneath. Apply every operation to the entire augmented row, including the constants. Use back-substitution from the bottom upward.",
+            "A row of all zeros adds no restriction. A zero row on the coefficient side with a nonzero constant means the equations are inconsistent."
+          ],
+          "questions": [
+            {
+              "q": "Which operation is invalid as an elementary row operation?",
+              "choices": [
+                "Multiply a row by zero",
+                "Swap rows one and two",
+                "Add twice row one to row two"
+              ],
+              "why": "Scaling by zero destroys information and cannot be reversed."
+            },
+            {
+              "q": "What comes after reaching echelon form in basic Gaussian elimination?",
+              "choices": [
+                "Back-substitution",
+                "Discarding the constant column",
+                "Multiplying all entries by zero"
+              ],
+              "why": "Start at the last pivot equation and work upward."
+            }
+          ],
+          "cue": "Which row operations preserve the solution set?",
+          "answer": "Swap two rows, scale a row by a nonzero number or add a multiple of one row to another.",
+          "example": "Eliminate x from two equations",
+          "steps": [
+            "Use x + y = 5 and 2x + 3y = 12. The augmented rows are [1,1 ∣ 5] and [2,3 ∣ 12].",
+            "Replace row two by row two minus twice row one. It becomes [0,1 ∣ 2], so y = 2.",
+            "Put y into the first equation. Then x = 3. Check 2(3) + 3(2) = 12."
+          ],
+          "intro": "Each legal row operation must preserve the solutions. Swapping equations changes their order. Multiplying by a nonzero number can be undone by division. Adding a multiple of another row can be undone by subtraction. Multiplying by zero destroys information. Once the leading entries form a staircase, solve the bottom equation first and substitute upwards.",
+          "glossary": [
+            {
+              "term": "elimination",
+              "meaning": "Removing a variable from one equation by combining it with another equation."
+            },
+            {
+              "term": "echelon",
+              "meaning": "A staircase arrangement in which each next nonzero row begins farther to the right."
+            }
+          ],
+          "finale": {
+            "q": "After elimination the bottom equation is y = 3 and the top is x + 2y = 11. What is x?",
+            "choices": [
+              "5",
+              "8",
+              "17"
+            ],
+            "why": "Use the bottom result in the top equation. Substituting y = 3 gives x + 6 = 11, so x = 5."
+          }
+        },
+        {
+          "id": "la-rank",
+          "title": "Gauss–Jordan and rank",
+          "range": [
+            34,
+            51
+          ],
+          "body": [
+            "Gauss–Jordan elimination goes further than ordinary Gaussian elimination. Scale each pivot to 1 and clear entries both above and below it. The resulting reduced row echelon form makes variable relationships visible.",
+            "For a system, distinguish the rank of the coefficient matrix from the rank of the augmented matrix. A pivot in the extra column signals inconsistency."
+          ],
+          "questions": [
+            {
+              "q": "A row echelon matrix has five rows but only three nonzero rows. What is its rank?",
+              "choices": [
+                "3",
+                "5",
+                "2"
+              ],
+              "why": "Each nonzero echelon row contributes one pivot."
+            },
+            {
+              "q": "Which feature is required in reduced row echelon form?",
+              "choices": [
+                "A pivot is the only nonzero entry in its column",
+                "All rows must be nonzero",
+                "Every entry must equal one"
+              ],
+              "why": "Reduced pivots are 1 with zeros above and below."
+            }
+          ],
+          "cue": "What does the rank of a matrix count?",
+          "answer": "It counts pivot positions, equivalently the number of nonzero rows in row echelon form.",
+          "example": "Reduce the rows [1,2 ∣ 7] and [0,1 ∣ 3]",
+          "steps": [
+            "The second pivot already equals 1. Eliminate the 2 above it with R₁ ← R₁ − 2R₂.",
+            "The first row becomes [1,0 ∣ 1]. The second remains [0,1 ∣ 3].",
+            "There are two coefficient pivots, so the rank is 2. Read x = 1 and y = 3."
+          ],
+          "intro": "A pivot marks a leading entry that gives new information. In echelon form, count the nonzero rows to find the rank. Zero rows add nothing. Gauss–Jordan elimination continues until each pivot is 1 and all entries above and below it in that column are zero. This makes the solved relationships easier to read.",
+          "glossary": [
+            {
+              "term": "rank",
+              "meaning": "The number of independent pivot positions in a matrix."
+            },
+            {
+              "term": "reduced",
+              "meaning": "Describes echelon form in which each pivot is 1 and alone in its column."
+            }
+          ],
+          "finale": {
+            "q": "A matrix in echelon form has seven rows, including three zero rows. What is the rank?",
+            "choices": [
+              "4",
+              "3",
+              "7"
+            ],
+            "why": "Four rows still contain a leading entry. The three zero rows supply no new pivot."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-31",
+      "course": "linear",
+      "label": "Lecture 5",
+      "title": "Vectors and products",
+      "format": "pptx",
+      "count": 64,
+      "lessons": [
+        {
+          "id": "la-vectors",
+          "title": "Displacement, magnitude and direction",
+          "range": [
+            3,
+            39
+          ],
+          "body": [
+            "A scalar has magnitude. A vector also carries direction. Its length is the square root of the sum of the squared components. Divide a nonzero vector by its length to obtain a unit vector.",
+            "A compass bearing is measured clockwise from north. This differs from the usual mathematical angle measured anticlockwise from the positive horizontal axis."
+          ],
+          "questions": [
+            {
+              "q": "What is the length of (−6,8)?",
+              "choices": [
+                "10",
+                "2",
+                "14"
+              ],
+              "why": "Squares give 36 + 64 = 100. The square root is 10."
+            },
+            {
+              "q": "Which vector cannot be normalised to a unit vector?",
+              "choices": [
+                "The zero vector",
+                "A vector of length 5",
+                "A vector pointing west"
+              ],
+              "why": "It has length zero, so normalisation would divide by zero."
+            }
+          ],
+          "cue": "How do you get the vector from A to B?",
+          "answer": "Subtract the starting coordinates from the ending coordinates, component by component.",
+          "example": "Walk from (1, 2) to (4, 6)",
+          "steps": [
+            "Subtract to obtain displacement (3,4).",
+            "The length is √(3² + 4²) = 5.",
+            "Divide both components by 5. The unit direction is (3/5,4/5)."
+          ],
+          "intro": "A displacement says how far to move along each axis. From (1, 2) to (4, 6) subtract the start from the end to get (3, 4). Use Pythagoras for length, √(3² + 4²) = 5. To make a unit vector, divide each component by the length. The zero vector has no direction and dividing by zero is undefined.",
+          "glossary": [
+            {
+              "term": "magnitude",
+              "meaning": "The length of a vector, found from the square root of the sum of squared components."
+            },
+            {
+              "term": "displacement",
+              "meaning": "The vector from a starting point to an ending point."
+            }
+          ],
+          "finale": {
+            "q": "Move from (2, 1) to (−1, 5). What displacement and distance result?",
+            "choices": [
+              "(−3, 4) and 5",
+              "(3, −4) and 5",
+              "(−3, 4) and 7"
+            ],
+            "why": "Subtract (2, 1) from (−1, 5). Squaring −3 and 4 gives 9 + 16 = 25. Its square root is 5."
+          }
+        },
+        {
+          "id": "la-dot",
+          "title": "Add vectors and test for a right angle",
+          "range": [
+            40,
+            53
+          ],
+          "body": [
+            "Add vectors by adding corresponding components. Scaling multiplies every component by the same scalar. A negative scale also reverses the direction.",
+            "The dot product multiplies corresponding entries and adds them. It is a scalar equal to the product of the magnitudes times the cosine of the angle."
+          ],
+          "questions": [
+            {
+              "q": "What is (3,1) · (2,4)?",
+              "choices": [
+                "10",
+                "6",
+                "14"
+              ],
+              "why": "Multiply and add to get 6 + 4."
+            },
+            {
+              "q": "What is −2 times (3,−1)?",
+              "choices": [
+                "(−6,2)",
+                "(−6,−1)",
+                "(6,−2)"
+              ],
+              "why": "Both components are multiplied by −2."
+            }
+          ],
+          "cue": "What does zero dot product tell you about two nonzero vectors?",
+          "answer": "They are perpendicular because their angle has cosine zero.",
+          "example": "Compare (2,1) and (1,−2)",
+          "steps": [
+            "Their sum is (3,−1).",
+            "Their dot product is 2 × 1 + 1 × (−2) = 0.",
+            "Both vectors are nonzero, so the angle between them is 90 degrees."
+          ],
+          "intro": "Add vectors one coordinate at a time. To scale a vector, multiply every component by the same factor, including its sign. A dot product instead multiplies corresponding components and adds. It gives a single number. For example, (1, 2) · (2, −1) = 2 − 2 = 0. Two nonzero vectors with dot product zero meet at a right angle.",
+          "glossary": [
+            {
+              "term": "perpendicular",
+              "meaning": "Describes two nonzero directions that meet at a right angle."
+            },
+            {
+              "term": "component",
+              "meaning": "One coordinate of a vector along a particular axis."
+            }
+          ],
+          "finale": {
+            "q": "Which nonzero vector is perpendicular to (2, 3)?",
+            "choices": [
+              "(3, −2)",
+              "(2, 3)",
+              "(−2, −3)"
+            ],
+            "why": "The dot product of (2, 3) and (3, −2) is 6 − 6 = 0. The other two choices point along the original line."
+          }
+        },
+        {
+          "id": "la-cross",
+          "title": "A perpendicular vector in three dimensions",
+          "range": [
+            54,
+            61
+          ],
+          "body": [
+            "For a = (a₁,a₂,a₃) and b = (b₁,b₂,b₃), the components are a₂b₃ − a₃b₂, a₃b₁ − a₁b₃ and a₁b₂ − a₂b₁. Reversing the order reverses the sign.",
+            "Check a calculated cross product by taking its dot product with each original vector. Both results should be zero."
+          ],
+          "questions": [
+            {
+              "q": "How does b × a relate to a × b?",
+              "choices": [
+                "It is the negative of a × b",
+                "It always equals a × b",
+                "It is the dot product"
+              ],
+              "why": "Cross products reverse sign when input order is reversed."
+            },
+            {
+              "q": "What is the cross product of two parallel vectors?",
+              "choices": [
+                "The zero vector",
+                "A unit vector in their direction",
+                "The number one"
+              ],
+              "why": "The parallelogram has zero area, so the cross product has zero magnitude."
+            }
+          ],
+          "cue": "What does the cross product of two nonparallel 3D vectors produce?",
+          "answer": "A vector perpendicular to both. Its magnitude is the area of their parallelogram.",
+          "example": "Find a normal to two directions",
+          "steps": [
+            "Use a = (1,0,0) and b = (0,2,0).",
+            "Only the third component survives, 1 × 2 − 0 × 0 = 2. The cross product is (0,0,2).",
+            "Its length is 2. Divide by 2 to obtain the unit normal (0,0,1)."
+          ],
+          "intro": "Imagine two arrows forming adjacent sides of a parallelogram in space. Their cross product points at right angles to that surface. Its length is base times perpendicular height, the area. Parallel arrows have zero height and give the zero vector. Reversing the order of the arrows reverses the direction of a nonzero cross product.",
+          "glossary": [
+            {
+              "term": "area",
+              "meaning": "The size of the parallelogram measured by the magnitude of a cross product."
+            },
+            {
+              "term": "direction",
+              "meaning": "The feature of a nonzero cross product that reverses when its two inputs are exchanged."
+            }
+          ],
+          "finale": {
+            "q": "If a × b = (0, 0, 6), what is b × a?",
+            "choices": [
+              "(0, 0, −6)",
+              "(0, 0, 6)",
+              "(6, 0, 0)"
+            ],
+            "why": "Changing the order negates every component. The length stays 6 and the vector points the other way."
+          }
+        }
+      ]
+    }
+  ]
+}

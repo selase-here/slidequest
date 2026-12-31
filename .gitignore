@@ -1,0 +1,25 @@
+node_modules/
+.env
+.env.*
+*.log
+coverage/
+test-results/
+.DS_Store
+Thumbs.db
+
+# Keep local coursework and personalized copies out of the public repository.
+*.ppt
+*.pptx
+*.pptm
+*.ppsx
+*.pdf
+*.docx
+*.wav
+*.zip
+*.private.*
+*Private*.html
+private/
+.local/
+
+# Superseded separate reader build
+/handwriting.js

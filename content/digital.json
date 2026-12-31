@@ -1,0 +1,843 @@
+{
+  "id": "digital",
+  "short": "Digital Electronics",
+  "title": "Digital Electronics",
+  "description": "Binary codes, logic gates and Karnaugh maps",
+  "art": 4,
+  "tint": "#f2e6ff",
+  "decks": [
+    {
+      "id": "digital-05",
+      "course": "digital",
+      "label": "Lecture 1",
+      "title": "Signals and digital systems",
+      "format": "pptx",
+      "count": 53,
+      "lessons": [
+        {
+          "id": "de-signal",
+          "title": "Analog and digital signals",
+          "range": [
+            5,
+            17
+          ],
+          "body": [
+            "A microphone converts changing air pressure into an electrical signal. An analog-to-digital converter samples that signal in time and assigns each sample a discrete level. Quantisation introduces an approximation.",
+            "A digital-to-analog converter can turn stored samples back into a varying signal for an output device. A digital representation can be copied accurately even if the original measurement was imperfect."
+          ],
+          "questions": [
+            {
+              "q": "Which operation selects a nearby allowed amplitude level?",
+              "choices": [
+                "Quantisation",
+                "Playback",
+                "Routing"
+              ],
+              "why": "Quantisation maps a measured value to a discrete level."
+            },
+            {
+              "q": "What converts an analog measurement into digital values?",
+              "choices": [
+                "An ADC",
+                "A DAC",
+                "A loudspeaker"
+              ],
+              "why": "ADC means analog-to-digital converter."
+            }
+          ],
+          "cue": "What makes a signal digital?",
+          "answer": "A digital system interprets a signal as one of a set of distinct values. An analog quantity may vary continuously.",
+          "example": "Follow a voice message",
+          "steps": [
+            "The microphone produces an analog signal. The converter measures it at regular times.",
+            "Each measurement is rounded to an available level and stored as bits.",
+            "Playback converts the sample values into a changing signal that drives a speaker."
+          ],
+          "intro": "A microphone produces a voltage that changes smoothly with sound. An analog-to-digital converter (ADC) measures it at particular times, called sampling. It then rounds each measurement to one of the available levels, called quantisation, and encodes that level as bits. Sampling answers “when?” and quantisation answers “which level?”.",
+          "glossary": [
+            {
+              "term": "sampling",
+              "meaning": "Taking measurements at selected instants in time."
+            },
+            {
+              "term": "quantisation",
+              "meaning": "Rounding an amplitude to one of a finite set of permitted levels."
+            }
+          ],
+          "finale": {
+            "q": "A recorder measures voltage 8,000 times each second. Which part of the conversion does that number describe?",
+            "choices": [
+              "Sampling rate",
+              "Number of available amplitude levels",
+              "Bits stored per sample"
+            ],
+            "why": "The unit is measurements per second. The number of amplitude levels depends on how each measurement is represented."
+          }
+        },
+        {
+          "id": "de-clock",
+          "title": "Logic levels and clock timing",
+          "range": [
+            18,
+            30
+          ],
+          "body": [
+            "A logic family specifies ranges that count as high or low. The high noise margin is the minimum high output minus the minimum accepted high input. The low margin is the maximum accepted low input minus the maximum low output.",
+            "A period covers one whole cycle. Duty cycle is the high time divided by the period, multiplied by 100 percent. Read both intervals in the same units."
+          ],
+          "questions": [
+            {
+              "q": "A clock has a period of 1 millisecond. What is its frequency?",
+              "choices": [
+                "1 kHz",
+                "1 Hz",
+                "1 MHz"
+              ],
+              "why": "One millisecond is 0.001 seconds. Its reciprocal is 1,000 Hz."
+            },
+            {
+              "q": "An output guarantees at least 2.6 V for high. An input accepts high from 2.0 V. What is the high margin?",
+              "choices": [
+                "0.6 V",
+                "4.6 V",
+                "1.3 V"
+              ],
+              "why": "Subtract the input threshold from the guaranteed output."
+            }
+          ],
+          "cue": "How do you calculate the frequency of a periodic signal?",
+          "answer": "Take the reciprocal of the period in seconds. The result is in hertz.",
+          "example": "Read a pulse train",
+          "steps": [
+            "A signal stays high for 2 μs and low for 6 μs. One period is 8 μs.",
+            "The frequency is 1 ÷ 0.000008 = 125,000 Hz or 125 kHz.",
+            "The duty cycle is 2 ÷ 8 × 100% = 25%."
+          ],
+          "intro": "The period T is the duration of one cycle. Convert milliseconds to seconds by dividing by 1,000, then use frequency f = 1/T. For 2 ms, T = 0.002 s and f = 500 Hz. A separate quantity, high noise margin, is the guaranteed minimum high output minus the minimum voltage an input accepts as high.",
+          "glossary": [
+            {
+              "term": "period",
+              "meaning": "The time occupied by a single complete cycle."
+            },
+            {
+              "term": "hertz",
+              "meaning": "The unit for the number of cycles per second."
+            }
+          ],
+          "finale": {
+            "q": "A clock repeats every 0.5 ms. What frequency does it have?",
+            "choices": [
+              "2 kHz",
+              "500 Hz",
+              "0.5 Hz"
+            ],
+            "why": "Half a millisecond is 0.0005 seconds. Its reciprocal is 2,000 cycles per second, or 2 kHz."
+          }
+        },
+        {
+          "id": "de-transfer",
+          "title": "Bytes, transfer time and integrated circuits",
+          "range": [
+            31,
+            46
+          ],
+          "body": [
+            "A nibble is four bits and a byte is eight. For transfer time, express the file and rate in compatible units, then divide size by rate. Serial links send bits in sequence on a lane. Parallel links use several paths together.",
+            "An integrated circuit combines electronic components on a chip. Logic families such as TTL and CMOS have different electrical properties. Propagation delay measures how long an input change takes to affect an output."
+          ],
+          "questions": [
+            {
+              "q": "How many bits are in two bytes?",
+              "choices": [
+                "16",
+                "8",
+                "4"
+              ],
+              "why": "Each byte has eight bits."
+            },
+            {
+              "q": "What does propagation delay measure in a gate?",
+              "choices": [
+                "Time from an input change to the corresponding output change",
+                "Length of the file name",
+                "How many bits form a byte"
+              ],
+              "why": "A physical gate needs time to respond."
+            }
+          ],
+          "cue": "What is the difference between a kilobyte and a kibibyte?",
+          "answer": "A decimal kB is 1,000 bytes. A binary KiB is 1,024 bytes.",
+          "example": "Send a 3 MB photograph at 6 Mb/s",
+          "steps": [
+            "Using decimal units, 3 MB is 3 million bytes. Multiply by eight for 24 million bits.",
+            "Divide 24 Mb by 6 Mb/s to get 4 seconds.",
+            "This is an ideal time. Protocol overhead and interruptions can add delay."
+          ],
+          "intro": "A bit holds 0 or 1. A byte contains eight bits. Convert a file size in bytes to bits before dividing by a speed in bits per second. For example, 3 bytes are 24 bits. A logic gate also takes a short time to respond to an input change. That interval is its propagation delay.",
+          "glossary": [
+            {
+              "term": "byte",
+              "meaning": "A storage unit consisting of eight bits."
+            },
+            {
+              "term": "delay",
+              "meaning": "The time between a change at a logic input and the corresponding output change."
+            }
+          ],
+          "finale": {
+            "q": "Ignoring overhead, how long does it take to send 250 bytes at 1,000 bits per second?",
+            "choices": [
+              "2 seconds",
+              "0.25 seconds",
+              "8 seconds"
+            ],
+            "why": "The message contains 250 × 8 = 2,000 bits. Divide that by 1,000 bits per second to get two seconds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "digital-06",
+      "course": "digital",
+      "label": "Lecture 2",
+      "title": "Binary arithmetic and conversion",
+      "format": "pptx",
+      "count": 49,
+      "lessons": [
+        {
+          "id": "de-bases",
+          "title": "Group bits on either side of the point",
+          "range": [
+            5,
+            29
+          ],
+          "lab": "bits",
+          "body": [
+            "An integer can be converted by repeated division. A fraction uses repeated multiplication. If the remainder keeps repeating, the binary fraction may require rounding.",
+            "Padding at the outer edges leaves the value unchanged. Adding a zero close to the point can shift the weights and change the value."
+          ],
+          "questions": [
+            {
+              "q": "What is the hexadecimal form of 1111 0001₂?",
+              "choices": [
+                "F1",
+                "1F",
+                "E1"
+              ],
+              "why": "The first nibble is 15 and the second is 1."
+            },
+            {
+              "q": "What is the value of binary 0.001?",
+              "choices": [
+                "1/8",
+                "1/3",
+                "1/4"
+              ],
+              "why": "The third fractional position has weight two to the power negative three."
+            }
+          ],
+          "cue": "Where should grouping begin when a binary fraction is present?",
+          "answer": "Start at the binary point and work outward. Use groups of four for hex or three for octal.",
+          "example": "Convert 10111.11₂ to hexadecimal",
+          "steps": [
+            "Group the whole part as 0001 0111. The digits are 1 and 7.",
+            "Group the fraction as 1100. Its hex digit is C.",
+            "The answer is 17.C₁₆. Its decimal value is 16 + 7 + 12/16 = 23.75."
+          ],
+          "intro": "One hexadecimal digit represents four bits. Groups 1010 to 1111 stand for A through F, with decimal values 10 to 15. When grouping around a binary point, add zeros on the outer side to complete a group. Fractional positions to the right have weights 1/2, 1/4, 1/8 and so on.",
+          "glossary": [
+            {
+              "term": "hexadecimal",
+              "meaning": "A base-sixteen system that uses the symbols 0 through 9 and A through F."
+            },
+            {
+              "term": "fraction",
+              "meaning": "The part to the right of the point, represented by negative powers of the base."
+            }
+          ],
+          "finale": {
+            "q": "Convert 1010.11₂ to hexadecimal. What is the result?",
+            "choices": [
+              "A.C",
+              "A.3",
+              "C.A"
+            ],
+            "why": "The integer group 1010 is A. Pad the fractional group on the right to make 1100, which is C. Padding on the left would change the value."
+          }
+        },
+        {
+          "id": "de-arithmetic",
+          "title": "Binary carries and shifts",
+          "range": [
+            30,
+            42
+          ],
+          "lab": "bits",
+          "body": [
+            "A binary column with two ones gives 10₂. Write zero and carry one. Three ones give 11₂, so write one and carry one. In subtraction a borrowed unit contributes two to the next lower column.",
+            "In hexadecimal, carry when the total reaches 16. A two-digit hex pair can store one byte, which is why a six-digit RGB colour uses three pairs."
+          ],
+          "questions": [
+            {
+              "q": "What does 101₂ become after one left shift with room for another bit?",
+              "choices": [
+                "1010₂",
+                "0101₂",
+                "111₂"
+              ],
+              "why": "Each bit moves to twice its former weight."
+            },
+            {
+              "q": "What is E + 5 in hexadecimal?",
+              "choices": [
+                "13₁₆",
+                "19₁₆",
+                "F₁₆"
+              ],
+              "why": "14 + 5 equals 19 decimal. That is one group of 16 and three units."
+            }
+          ],
+          "cue": "How do you multiply a nonnegative binary integer by two?",
+          "answer": "Shift its bits left by one position and append zero, provided the result fits the available width.",
+          "example": "Add 1011₂ and 0110₂",
+          "steps": [
+            "Move right to left. The first column gives 1. The next gives 0 with a carry.",
+            "The next two columns also give 0 with a carry. Keep the last carry on the left.",
+            "The sum is 10001₂. Decimal 11 + 6 = 17 confirms it."
+          ],
+          "intro": "When a digit reaches the base, write the remainder and carry one place left. In binary 1 + 1 = 10₂. In hexadecimal A, B, C, D, E and F mean 10, 11, 12, 13, 14 and 15, so F + 2 = 17 in decimal, written 11₁₆. Shifting unsigned bits left adds a zero on the right and doubles the value when there is room.",
+          "glossary": [
+            {
+              "term": "carry",
+              "meaning": "An amount passed to the next higher place during addition."
+            },
+            {
+              "term": "shift",
+              "meaning": "Moving all bits a specified number of positions left or right."
+            }
+          ],
+          "finale": {
+            "q": "With enough room, an unsigned 0110₂ is shifted left once. What decimal value is stored?",
+            "choices": [
+              "12",
+              "3",
+              "7"
+            ],
+            "why": "The bit pattern becomes 1100₂, with weights 8 + 4. The original 6 has doubled."
+          }
+        }
+      ]
+    },
+    {
+      "id": "digital-07",
+      "course": "digital",
+      "label": "Lecture 3",
+      "title": "Signed numbers and codes",
+      "format": "pptx",
+      "count": 47,
+      "lessons": [
+        {
+          "id": "de-complements",
+          "title": "Signed representations and overflow",
+          "range": [
+            5,
+            21
+          ],
+          "lab": "bits",
+          "body": [
+            "Sign-magnitude keeps the magnitude and adds a sign bit. One’s complement flips every bit of a positive number to negate it. Both have two patterns for zero. Two’s complement adds one after inversion and has one zero.",
+            "A carry beyond the left edge and signed overflow are different tests. Compare the mathematical answer with the permitted range as an independent check."
+          ],
+          "questions": [
+            {
+              "q": "What is the four-bit one’s complement of 0011?",
+              "choices": [
+                "1100",
+                "1101",
+                "1011"
+              ],
+              "why": "One’s complement inverts all four bits without adding one."
+            },
+            {
+              "q": "Does 7 + 1 fit in four-bit two’s complement?",
+              "choices": [
+                "No, the largest positive value is 7",
+                "Yes, because it is below 16",
+                "Yes, the range ends at 8"
+              ],
+              "why": "The signed range is −8 to 7."
+            }
+          ],
+          "cue": "How can you recognise overflow when adding two’s complement values of the same width?",
+          "answer": "If the addends have the same sign but the stored result has the opposite sign, signed overflow occurred.",
+          "example": "Add 5 and 4 using four bits",
+          "steps": [
+            "The patterns are 0101 and 0100. Adding gives 1001.",
+            "The four-bit signed range is −8 to 7. Nine is outside it.",
+            "The stored pattern reads as −7. Two positive inputs produced a negative sign, signalling overflow."
+          ],
+          "intro": "Choose a width first. A one’s complement flips every bit. For a two’s complement negative, flip and then add one within that width. In four-bit two’s complement, the left bit weighs −8 and the remaining bits weigh 4, 2 and 1, giving a range from −8 to 7. A result outside the range cannot fit.",
+          "glossary": [
+            {
+              "term": "overflow",
+              "meaning": "The mathematical result lies outside the range available in the chosen width."
+            },
+            {
+              "term": "complement",
+              "meaning": "A representation obtained in the one’s version by changing every bit to its opposite."
+            }
+          ],
+          "finale": {
+            "q": "A four-bit signed addition gives 0101 + 0100 = 1001. What happened?",
+            "choices": [
+              "Positive overflow",
+              "The exact positive sum is stored",
+              "The inputs had opposite signs"
+            ],
+            "why": "The inputs mean 5 and 4. Their sum is 9, above the largest representable positive value of 7. The stored sign bit is 1."
+          }
+        },
+        {
+          "id": "de-codes",
+          "title": "BCD, excess-3 and Gray code",
+          "range": [
+            22,
+            34
+          ],
+          "body": [
+            "8421 BCD represents each decimal digit in four bits. After adding a digit pair, add six if the sum exceeds nine or generates a carry. Excess-3 represents a decimal digit by its value plus three in four bits.",
+            "For reflected Gray code, copy the leftmost binary bit. Each remaining Gray bit is the XOR of the corresponding binary bit and its left neighbour. Text uses separate conventions such as ASCII and Unicode."
+          ],
+          "questions": [
+            {
+              "q": "How many bits change between successive reflected Gray code values?",
+              "choices": [
+                "One",
+                "Two",
+                "All of them"
+              ],
+              "why": "A single-bit transition is the defining feature."
+            },
+            {
+              "q": "What is the excess-3 code of decimal 4?",
+              "choices": [
+                "0111",
+                "0100",
+                "1000"
+              ],
+              "why": "Add three to get seven, then encode in four bits."
+            }
+          ],
+          "cue": "Why is Gray code useful for an encoder?",
+          "answer": "Consecutive positions differ by one bit, reducing ambiguity when several sensors cannot change at precisely the same instant.",
+          "example": "Encode decimal 7 in different ways",
+          "steps": [
+            "BCD for 7 is 0111. Excess-3 adds 3, giving 1010.",
+            "For Gray code take 0111. Copy 0 and compute successive XORs, 0 XOR 1, 1 XOR 1, 1 XOR 1.",
+            "The Gray pattern is 0100. Always name the encoding."
+          ],
+          "intro": "Ordinary 8421 BCD gives each decimal digit its four-bit binary value. Excess-3 adds 3 to each digit before encoding, so 2 becomes 5, or 0101. Reflected Gray code instead arranges neighbouring values so only one bit changes. This reduces ambiguity during a sensor transition.",
+          "glossary": [
+            {
+              "term": "Gray",
+              "meaning": "The reflected code in which neighbouring positions differ in just one bit."
+            },
+            {
+              "term": "digit",
+              "meaning": "One symbol in a written number, encoded separately in BCD."
+            }
+          ],
+          "finale": {
+            "q": "Which four-bit group is the excess-3 code for decimal 6?",
+            "choices": [
+              "1001",
+              "0110",
+              "0011"
+            ],
+            "why": "Add three to six to obtain nine. The 8 and 1 positions of the four-bit group make 1001."
+          }
+        },
+        {
+          "id": "de-parity",
+          "title": "Detect transmission errors",
+          "range": [
+            35,
+            40
+          ],
+          "body": [
+            "Count the ones. Attach a one to an odd count and a zero to an even count. A single flipped bit changes parity. Two flips can preserve parity, so a passing result cannot prove the message is unchanged.",
+            "A cyclic redundancy check computes a check value using a polynomial remainder. The receiver checks the resulting pattern. This is an error-detection technique for transmission and storage."
+          ],
+          "questions": [
+            {
+              "q": "What even parity bit belongs with 1100?",
+              "choices": [
+                "0",
+                "1",
+                "Two bits are required"
+              ],
+              "why": "There are already two ones, an even count."
+            },
+            {
+              "q": "Which event always changes the parity of a binary word?",
+              "choices": [
+                "One bit flips",
+                "Exactly two bits flip",
+                "The bits are rearranged"
+              ],
+              "why": "One flip increases or decreases the one count by one."
+            }
+          ],
+          "cue": "What does even parity guarantee for the transmitted word?",
+          "answer": "The total number of ones, including the parity bit, is even.",
+          "example": "Check the word 10110",
+          "steps": [
+            "Three bits are one. Add a parity bit of 1 for four ones altogether.",
+            "If one of the bits flips, the number of ones becomes odd.",
+            "If two bits flip, parity can still be even. More structure is needed to detect such cases reliably."
+          ],
+          "intro": "Count the ones before choosing a check bit. For even parity the final count must be even. If it is already even, add 0. If it is odd, add 1. Changing one bit increases or decreases the count by one. Two changes can leave the count even and escape the test.",
+          "glossary": [
+            {
+              "term": "parity",
+              "meaning": "A check based on whether the number of ones is odd or even."
+            },
+            {
+              "term": "error",
+              "meaning": "A change that makes received data differ from the data that was sent."
+            }
+          ],
+          "finale": {
+            "q": "Data 10011 is sent with even parity. Which bit should be appended, and why?",
+            "choices": [
+              "1, to bring the count of ones to four",
+              "0, to keep three ones",
+              "1, because the last bit is 1"
+            ],
+            "why": "There are three ones in 10011. Adding a 1 makes four, an even count."
+          }
+        }
+      ]
+    },
+    {
+      "id": "digital-08",
+      "course": "digital",
+      "label": "Lecture 4",
+      "title": "Logic gates and Boolean algebra",
+      "format": "pdf",
+      "count": 40,
+      "lessons": [
+        {
+          "id": "de-gates",
+          "title": "Predict a gate output",
+          "range": [
+            4,
+            20
+          ],
+          "body": [
+            "AND requires both inputs high. NOT reverses one input. NAND and NOR invert AND and OR respectively. XNOR indicates equality for two inputs.",
+            "A truth table lists all combinations. A timing diagram instead shows the sequence of changes. Divide the time axis at every input change and evaluate one interval at a time."
+          ],
+          "questions": [
+            {
+              "q": "Which two-input gate outputs 1 exactly when inputs agree?",
+              "choices": [
+                "XNOR",
+                "XOR",
+                "NOR"
+              ],
+              "why": "XNOR is high for both 00 and 11."
+            },
+            {
+              "q": "What is NAND(1, 0)?",
+              "choices": [
+                "1",
+                "0",
+                "Undefined"
+              ],
+              "why": "AND gives 0 and inversion gives 1."
+            }
+          ],
+          "cue": "How do OR and XOR differ for two inputs?",
+          "answer": "OR is true if either or both are true. XOR is true only when the two inputs differ.",
+          "example": "Compare gates for A = 1 and B = 1",
+          "steps": [
+            "AND and OR both output 1. NAND and NOR both output 0.",
+            "The inputs are equal, so XOR outputs 0 and XNOR outputs 1.",
+            "When B falls to 0, XOR rises to 1 while OR stays at 1."
+          ],
+          "intro": "AND needs two ones. OR accepts one or both. XOR gives 1 for different inputs. Inverting a gate’s result turns AND into NAND, OR into NOR and XOR into XNOR. For example, AND of 1 and 0 gives 0, so NAND of those same inputs gives 1. Matching inputs make XNOR high.",
+          "glossary": [
+            {
+              "term": "inverter",
+              "meaning": "A gate that changes a 1 into a 0 and a 0 into a 1."
+            },
+            {
+              "term": "XNOR",
+              "meaning": "The two-input gate that indicates equality by returning 1."
+            }
+          ],
+          "finale": {
+            "q": "Both inputs are 1. What do XOR and NAND output, in that order?",
+            "choices": [
+              "0 and 0",
+              "1 and 0",
+              "0 and 1"
+            ],
+            "why": "XOR is zero because the inputs match. AND would be one, so its inverted result NAND is zero."
+          }
+        },
+        {
+          "id": "de-demorgan",
+          "title": "De Morgan’s laws and simplification",
+          "range": [
+            21,
+            36
+          ],
+          "body": [
+            "A prime means NOT, adjacent letters mean AND and plus means OR. Work inside parentheses first. For nested circuits, label intermediate signals before writing the final expression.",
+            "Look for a common factor and use complement identities such as B + B′ = 1. Verify the shortened circuit against the original truth table."
+          ],
+          "questions": [
+            {
+              "q": "Which expression equals (A + B)′?",
+              "choices": [
+                "A′B′",
+                "A′ + B′",
+                "AB"
+              ],
+              "why": "A NOR output is high only when both inputs are low."
+            },
+            {
+              "q": "What is A + AB after absorption?",
+              "choices": [
+                "A",
+                "B",
+                "AB"
+              ],
+              "why": "If A is 1 the result is already 1. If A is 0 both terms are 0."
+            }
+          ],
+          "cue": "What happens when you move a complement through a Boolean group?",
+          "answer": "Complement each input and exchange AND with OR. Thus (AB)′ = A′ + B′ and (A + B)′ = A′B′.",
+          "example": "Simplify AB + AB′",
+          "steps": [
+            "Both terms include A, so factor to obtain A(B + B′).",
+            "For either value of B, one of B and B′ is high. Their OR is 1.",
+            "A × 1 = A in Boolean algebra. B has no influence on this output."
+          ],
+          "intro": "Read a prime as NOT, a plus as OR and adjacent letters as AND. Moving a prime inside brackets flips the operation and complements each input. For absorption, consider A + AB. When A is 1, the result is 1 already. When A is 0, both terms are 0. Either way the expression equals A.",
+          "glossary": [
+            {
+              "term": "absorption",
+              "meaning": "The simplification rule that removes a redundant term such as AB from A + AB."
+            },
+            {
+              "term": "negation",
+              "meaning": "The logical operation that reverses the truth value of an expression."
+            }
+          ],
+          "finale": {
+            "q": "Apply De Morgan’s law to (XY)′. Which expression matches?",
+            "choices": [
+              "X′ + Y′",
+              "X′Y′",
+              "X + Y"
+            ],
+            "why": "Complement both inputs and exchange the AND between them for an OR. If either input is zero, XY is zero and its complement is one."
+          }
+        }
+      ]
+    },
+    {
+      "id": "digital-09",
+      "course": "digital",
+      "label": "Lecture 5",
+      "title": "Standard forms and Karnaugh maps",
+      "format": "pdf",
+      "count": 47,
+      "lessons": [
+        {
+          "id": "de-canonical",
+          "title": "Read minterms and maxterms",
+          "range": [
+            4,
+            16
+          ],
+          "body": [
+            "A product term joins literals by AND. A sum term joins them by OR. A canonical term includes each variable exactly once.",
+            "A minterm has to be one at its chosen row, so complement each zero input. A maxterm has to be zero at its row, so complement each one input instead."
+          ],
+          "questions": [
+            {
+              "q": "Which form is a product of sums?",
+              "choices": [
+                "(A + B)(C + D)",
+                "AB + CD",
+                "A′B + AC"
+              ],
+              "why": "The outer operation is AND between OR groups."
+            },
+            {
+              "q": "Which rows are used to list canonical minterms?",
+              "choices": [
+                "Rows where the output is one",
+                "Rows where the output is zero",
+                "Only the even-numbered rows"
+              ],
+              "why": "An OR of the selected minterms recreates the one rows."
+            }
+          ],
+          "cue": "Which rows supply canonical SOP and POS terms?",
+          "answer": "For sum of products, use the rows where the output is 1. For product of sums, use the rows where it is 0.",
+          "example": "Use row A B C = 101",
+          "steps": [
+            "The binary row index is 5. To produce 1 only there, write the minterm AB′C.",
+            "To produce 0 only there, use the maxterm A′ + B + C′.",
+            "Substituting 1,0,1 gives 1 for the minterm and 0 for the maxterm."
+          ],
+          "intro": "A product term uses AND, such as AB. A sum term uses OR, such as A + B. In a sum of products, the final operation is OR. In a product of sums, it is AND between brackets. A canonical minterm selects one row with output 1. A maxterm is zero on a chosen row with output 0.",
+          "glossary": [
+            {
+              "term": "minterm",
+              "meaning": "A product involving every variable that singles out one row as true."
+            },
+            {
+              "term": "maxterm",
+              "meaning": "A sum involving every variable that singles out one row as false."
+            }
+          ],
+          "finale": {
+            "q": "A truth table is zero on rows 0 and 3 only. Which rows contribute factors to the canonical product of sums?",
+            "choices": [
+              "Rows 0 and 3",
+              "Only the rows whose output is 1",
+              "Every row regardless of output"
+            ],
+            "why": "A product becomes zero if any factor is zero. Pick one maxterm for each row that must give zero."
+          }
+        },
+        {
+          "id": "de-group",
+          "title": "Find legal K-map groups",
+          "range": [
+            17,
+            36
+          ],
+          "body": [
+            "Label neighbouring columns in Gray order 00, 01, 11, 10. The first and last columns touch. Diagonal corners alone are not adjacent. A cell may belong to several groups.",
+            "Cover all required ones and keep only variables that stay constant within each group. Don’t-care cells are optional. For POS, group zeros and write sum terms."
+          ],
+          "questions": [
+            {
+              "q": "A K-map lists the columns 00, 01, 11, 10. Which pair touches across the left and right boundaries?",
+              "choices": [
+                "00 and 10",
+                "00 and 11",
+                "01 and 10"
+              ],
+              "why": "The outer pair differs in one bit in Gray order."
+            },
+            {
+              "q": "When can a don’t-care cell be included?",
+              "choices": [
+                "When it helps form a useful larger group",
+                "Only when every group is a singleton",
+                "It must always be used"
+              ],
+              "why": "Its output is unspecified, so use it only when helpful."
+            }
+          ],
+          "cue": "What counts as a legal group for an SOP K-map?",
+          "answer": "Use rectangles of 1, 2, 4, 8 or another power of two cells, containing ones and any permitted don’t-cares, but no zeros.",
+          "example": "Simplify Σm(0,2,4,6) for A, B, C",
+          "steps": [
+            "Write the numbered rows in binary as 000, 010, 100 and 110.",
+            "The first and last Gray columns touch, so these four cells make one group across the edge.",
+            "A and B vary. C stays at 0, so the simplified expression is C′."
+          ],
+          "intro": "Label the columns of a three-variable Karnaugh map in Gray order 00, 01, 11, 10. The outside edges wrap around, so the first and last columns are neighbours. Cover the ones with rectangles whose sizes are powers of two. A don’t-care may act as a one if that creates a larger useful rectangle. A zero cannot.",
+          "glossary": [
+            {
+              "term": "rectangle",
+              "meaning": "The permitted shape for a group of adjacent cells on a Karnaugh map."
+            },
+            {
+              "term": "neighbours",
+              "meaning": "Map cells whose labels differ by exactly one bit, even across an outside boundary."
+            }
+          ],
+          "finale": {
+            "q": "Three adjacent ones and one don’t-care form a 2 × 2 square. Can they form one group?",
+            "choices": [
+              "Yes, it is a legal group of four",
+              "No, a don’t-care always acts as zero",
+              "Only if another zero is added"
+            ],
+            "why": "The optional cell completes a power-of-two rectangle. Counting it as one allows a larger group without covering any required zero."
+          }
+        },
+        {
+          "id": "de-universal",
+          "title": "Build with one type of gate",
+          "range": [
+            37,
+            43
+          ],
+          "body": [
+            "Join the inputs of a NAND to invert a signal. A second inversion turns a NAND output into an AND. By De Morgan’s law, NAND applied to inverted inputs produces OR.",
+            "A two-level sum of products suits NAND followed by NAND. A product of sums suits NOR followed by NOR. The paired inversions preserve the intended function."
+          ],
+          "questions": [
+            {
+              "q": "What is NAND(A,A)?",
+              "choices": [
+                "A′",
+                "A",
+                "Always one"
+              ],
+              "why": "A AND itself is A. NAND then complements it."
+            },
+            {
+              "q": "Which two-layer implementation directly fits a sum of products?",
+              "choices": [
+                "NAND followed by NAND",
+                "Two layers of NOT alone",
+                "OR followed by OR only"
+              ],
+              "why": "The second NAND complements the combined inverted product outputs."
+            }
+          ],
+          "cue": "Why are NAND and NOR called universal gates?",
+          "answer": "Either gate type alone can implement NOT, AND and OR, which are enough to build any Boolean function.",
+          "example": "Implement AB + CD using NAND",
+          "steps": [
+            "Create X = (AB)′ and Y = (CD)′ with two NAND gates.",
+            "Feed X and Y to a third NAND to obtain (XY)′.",
+            "De Morgan’s law gives X′ + Y′ = AB + CD."
+          ],
+          "intro": "A NAND gives the opposite of AND. Joining both inputs to A gives (AA)′ = A′, so it acts as an inverter. Invert a NAND output again to recover AND. For AB + CD, first make (AB)′ and (CD)′. A final NAND combines these into AB + CD by De Morgan’s law.",
+          "glossary": [
+            {
+              "term": "NAND",
+              "meaning": "The gate that gives zero only when every input is one."
+            },
+            {
+              "term": "universal",
+              "meaning": "Describes a type of gate that can implement any Boolean function on its own."
+            }
+          ],
+          "finale": {
+            "q": "Two NAND gates produce (XY)′ and (ZW)′. A third NAND receives those outputs. What function does it give?",
+            "choices": [
+              "XY + ZW",
+              "XYZW",
+              "X + Y + Z + W"
+            ],
+            "why": "The outer NAND complements the product of the two complemented terms. De Morgan’s law cancels each inner complement and joins the products with OR."
+          }
+        }
+      ]
+    }
+  ]
+}

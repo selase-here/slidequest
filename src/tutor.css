@@ -1,0 +1,415 @@
+/* Optional tutor, including the smaller navigation bar on phones. */
+.tutor-launch,
+.tutor-intro,
+.tutor-facts > div,
+.tutor-controls,
+.tutor-saved,
+.tutor-context,
+.tutor-prompts,
+.tutor-compose {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.tutor-launch {
+  align-self: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--action);
+  background: var(--soft);
+  padding: 8px 12px;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+.tutor-launch:hover,
+.tutor-lesson:hover,
+.tutor-prompts button:hover:enabled {
+  background: var(--base);
+  color: white;
+}
+.tutor-launch.is-on .ico {
+  fill: currentColor;
+}
+.tutor-lesson {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--soft);
+}
+.tutor-review {
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+dialog.tutor-dialog {
+  width: min(94%, 610px);
+  max-height: 94dvh;
+}
+.tutor-dialog:has(.tutor-chat) {
+  width: min(94%, 730px);
+}
+#tutor-body {
+  overflow-wrap: anywhere;
+}
+.tutor-check {
+  padding: 40px 20px;
+  color: var(--muted);
+  text-align: center;
+}
+.tutor-settings {
+  padding: 20px 25px 24px;
+  display: grid;
+  gap: 16px;
+  font-size: 15px;
+}
+.tutor-settings > * {
+  min-width: 0;
+}
+.tutor-intro {
+  background: linear-gradient(125deg, var(--soft), var(--bg));
+  border: 1px solid var(--line);
+  padding: 12px 14px;
+  border-radius: 16px;
+}
+.tutor-intro .tiny {
+  margin-bottom: 6px;
+}
+.tutor-state {
+  margin-left: auto;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--card);
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--muted);
+}
+.tutor-state.ready {
+  background: var(--safe);
+  color: var(--green);
+}
+.tutor-facts {
+  display: grid;
+  gap: 13px;
+}
+.tutor-facts > div {
+  gap: 12px;
+  align-items: flex-start;
+}
+.tutor-facts svg {
+  margin-top: 2px;
+  color: var(--action);
+}
+.tutor-facts p,
+.tutor-welcome p {
+  font-size: 14px;
+  color: var(--muted);
+}
+.tutor-facts .tutor-good svg {
+  color: var(--green);
+}
+.tutor-facts .tutor-warning b,
+.tutor-facts .tutor-warning svg,
+.tutor-delete {
+  color: var(--red);
+}
+.tutor-saved,
+.tutor-controls {
+  font-size: 13px;
+  color: var(--muted);
+}
+.tutor-controls {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.tutor-settings .link {
+  min-height: 30px;
+}
+.tutor-dialog progress {
+  width: 100%;
+  height: 16px;
+  accent-color: var(--base);
+}
+.tutor-notice {
+  background: var(--soft);
+  padding: 12px 14px;
+  font-size: 14px;
+  border-radius: 12px;
+}
+.tutor-chat {
+  display: grid;
+  grid-template-rows: auto minmax(130px, 1fr) auto;
+  height: min(680px, calc(94dvh - 78px));
+  min-height: 400px;
+}
+.tutor-context,
+.tutor-bottom {
+  padding: 14px 22px;
+}
+.tutor-context .tiny {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.045em;
+}
+.tutor-context h3,
+.tutor-context .tiny {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tutor-context h3 {
+  margin-top: 5px;
+}
+.tutor-thread {
+  padding: 20px 22px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  min-height: 0;
+  background: var(--bg);
+  border-block: 1px solid var(--line);
+  scrollbar-width: thin;
+}
+.tutor-welcome {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 100%;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+.tutor-welcome small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.tutor-user,
+.tutor-response {
+  font-size: 15px;
+  padding: 12px 16px;
+  width: fit-content;
+  max-width: 94%;
+  line-height: 1.55;
+}
+.tutor-user {
+  margin-left: auto;
+  background: var(--base);
+  color: white;
+  border-radius: 16px 16px 2px 16px;
+  white-space: pre-wrap;
+}
+.tutor-response {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px 16px 16px 2px;
+  margin-top: 12px;
+}
+.tutor-turn + .tutor-turn {
+  margin-top: 22px;
+}
+.tutor-output {
+  white-space: pre-wrap;
+  margin-top: 7px;
+}
+.tutor-output:empty:before {
+  content: '•••';
+  color: var(--action);
+  letter-spacing: 3px;
+}
+.tutor-response .tutor-notice {
+  margin-top: 10px;
+}
+.tutor-response details {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.tutor-response summary {
+  font-weight: 750;
+  color: var(--action);
+  padding: 5px 0;
+}
+.tutor-evidence {
+  border-top: 1px solid var(--line);
+  padding-top: 3px;
+}
+.tutor-evidence > div {
+  border-left: 3px solid var(--line);
+  padding: 0 9px;
+  margin: 10px 0;
+}
+.tutor-evidence p {
+  margin-top: 4px;
+  color: var(--muted);
+  white-space: pre-wrap;
+}
+.tutor-card p {
+  margin-top: 6px;
+}
+.tutor-prompts {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.tutor-prompts button {
+  color: var(--action);
+  background: var(--soft);
+  font-size: 13px;
+  font-weight: 750;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  padding: 7px 13px;
+}
+.tutor-prompts button:disabled {
+  opacity: 0.5;
+}
+.tutor-compose {
+  margin: 12px 0;
+  align-items: stretch;
+}
+.tutor-compose textarea {
+  min-width: 0;
+  flex: 1;
+  display: block;
+  resize: none;
+  min-height: 50px;
+  line-height: 1.35;
+  font-size: 16px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+.tutor-compose .btn {
+  padding: 10px 14px;
+  min-width: 49px;
+}
+.tutor-bottom .tutor-controls {
+  flex-wrap: nowrap;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.tutor-bottom .link {
+  white-space: nowrap;
+  font-size: 13px;
+}
+@media (max-width: 1080px) and (min-width: 821px) {
+  .nav {
+    column-gap: 12px;
+  }
+  nav {
+    gap: 12px;
+  }
+  .nav nav a svg {
+    display: none;
+  }
+  .nav .right {
+    gap: 7px;
+  }
+  .nav .brand {
+    font-size: 21px;
+  }
+  nav a {
+    font-size: 14px;
+  }
+  .tutor-launch {
+    padding: 7px 9px;
+  }
+}
+@media (max-width: 920px) and (min-width: 821px) {
+  .nav nav {
+    gap: 10px;
+  }
+  .nav .brand {
+    font-size: 19px;
+    gap: 4px;
+  }
+  .nav .brand .item {
+    width: 30px;
+    height: 30px;
+  }
+  .nav .tutor-launch svg {
+    display: none;
+  }
+  .nav .right .player {
+    display: none;
+  }
+}
+@media (max-width: 570px) {
+  .tutor-settings {
+    padding: 14px 16px 20px;
+    gap: 13px;
+  }
+  .tutor-intro {
+    padding: 12px;
+    gap: 8px;
+  }
+  .tutor-intro h3,
+  .tutor-context h3 {
+    font-size: 16px;
+  }
+  .tutor-intro .sprite {
+    width: 42px;
+    height: 42px;
+  }
+  .tutor-context,
+  .tutor-thread,
+  .tutor-bottom {
+    padding: 12px;
+  }
+  .tutor-context .tiny {
+    font-size: 10px;
+  }
+  .tutor-prompts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .tutor-prompts button {
+    font-size: 12px;
+    padding: 7px 3px;
+  }
+  .tutor-user,
+  .tutor-response {
+    font-size: 14px;
+    padding: 10px 12px;
+    max-width: 100%;
+  }
+  .tutor-welcome .sprite {
+    width: 50px;
+    height: 50px;
+  }
+  .tutor-chat {
+    height: calc(94dvh - 72px);
+  }
+  .tutor-controls .link {
+    font-size: 13px;
+  }
+  .tutor-launch {
+    font-size: 13px;
+    padding: 6px;
+    gap: 3px;
+  }
+}
+@media (max-width: 480px) {
+  nav a,
+  .tutor-launch {
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    background: none;
+    padding: 0 1px;
+    gap: 4px;
+    line-height: 1.2;
+    height: 100%;
+  }
+  .tutor-launch:hover {
+    background: none;
+    color: var(--action);
+  }
+}
+@media (max-width: 360px) {
+  nav a,
+  .tutor-launch {
+    font-size: 12px;
+  }
+  .tutor-intro .sprite {
+    display: none;
+  }
+}

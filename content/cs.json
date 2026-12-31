@@ -1,0 +1,1594 @@
+{
+  "id": "cs",
+  "short": "Computer Science",
+  "title": "Intro to Computer Science",
+  "description": "Architecture, software, operating systems and networks",
+  "art": 0,
+  "tint": "#eae4ff",
+  "decks": [
+    {
+      "id": "cs-43",
+      "course": "cs",
+      "label": "Week 1",
+      "title": "What computer science studies",
+      "format": "pptx",
+      "count": 34,
+      "lessons": [
+        {
+          "id": "cs-fields",
+          "title": "Computer science, IT and information systems",
+          "range": [
+            6,
+            12
+          ],
+          "body": [
+            "Imagine the university wants to shorten the lunch queue. Before anyone opens a code editor, somebody has to decide how to assign orders to kitchens. A precise method that eventually finishes is an algorithm.",
+            "The three fields overlap. To distinguish them, ask whether the central question concerns a method, a working technical service, or the way an organisation uses that service."
+          ],
+          "questions": [
+            {
+              "q": "Which task centres on designing or comparing methods of computation?",
+              "choices": [
+                "Someone comparing two queue algorithms",
+                "Someone replacing a faulty switch",
+                "Someone mapping staff duties"
+              ],
+              "why": "Designing and evaluating a computational method is the core CS task."
+            },
+            {
+              "q": "A team changes the approval process around a registration system. Which field fits best?",
+              "choices": [
+                "Information systems",
+                "Hardware engineering",
+                "Numerical analysis"
+              ],
+              "why": "The team is fitting a system to an organisational workflow."
+            }
+          ],
+          "cue": "How do CS, IT and IS approach the same problem?",
+          "answer": "Computer science designs methods of computation. IT deploys and maintains technology. Information systems connects technology to people and work.",
+          "example": "An online ordering system",
+          "steps": [
+            "CS compares two algorithms for arranging orders and checks how long students wait.",
+            "IT keeps the ordering tablets and network available.",
+            "IS studies how the kitchen receives orders and changes the process to stop duplicates."
+          ],
+          "intro": "Imagine a university choosing how to register students. A computer scientist compares ways to find a free seat quickly. An IT specialist keeps the registration server running. An information systems specialist decides who should approve a request and how staff will use the result. Look at the task each person performs, even when they all use the same computer.",
+          "glossary": [
+            {
+              "term": "algorithm",
+              "meaning": "A precise series of steps that solves a problem."
+            },
+            {
+              "term": "workflow",
+              "meaning": "The order in which people or systems pass a task from one step to the next."
+            }
+          ],
+          "finale": {
+            "q": "The course portal is down. Someone restores the server and fixes its network settings. Which role best fits that work?",
+            "choices": [
+              "IT specialist",
+              "Software designer",
+              "Computer science researcher"
+            ],
+            "why": "Restoring a service and configuring the network are operations tasks. The registration rules and search method stay the same."
+          }
+        },
+        {
+          "id": "cs-system",
+          "title": "How data becomes information",
+          "range": [
+            13,
+            17
+          ],
+          "body": [
+            "A computer system combines hardware, software, data, people and procedures. An input is a fact supplied to the system. The processor follows instructions that transform those facts into an output.",
+            "Fast processing cannot rescue a bad input. An incorrect score can pass through perfectly correct arithmetic and still give a misleading average."
+          ],
+          "questions": [
+            {
+              "q": "Which item is the processed output of a class average calculator?",
+              "choices": [
+                "The mean mark",
+                "The keyboard",
+                "The unprocessed marks"
+              ],
+              "why": "The mean answers the question that motivated the calculation."
+            },
+            {
+              "q": "A score of 14 was entered as 41. What would best catch this mistake for a test out of 20?",
+              "choices": [
+                "A range check on each mark",
+                "A faster processor",
+                "A higher resolution screen"
+              ],
+              "why": "Rejecting numbers outside 0 to 20 catches this impossible input."
+            }
+          ],
+          "cue": "What turns raw data into useful information?",
+          "answer": "A process applies rules to the inputs so the output answers a question. Storage keeps data or results for later use.",
+          "example": "Three quiz marks",
+          "steps": [
+            "Enter 12, 16 and 17, each out of 20.",
+            "Add to get 45. Divide by 3 to obtain 15.",
+            "Show the average as 15 out of 20 and save the record."
+          ],
+          "intro": "Suppose four learners score 8, 10, 12 and 14 out of 20. Those individual marks are data. Check that each mark is between 0 and 20, add them to get 44 and divide by four. The mean of 11 answers a question about the whole class. A mark can pass a range check and still be mistyped.",
+          "glossary": [
+            {
+              "term": "input",
+              "meaning": "A value supplied before a computer starts its calculation."
+            },
+            {
+              "term": "validation",
+              "meaning": "Checking that a value follows an agreed rule, such as falling inside an allowed range."
+            }
+          ],
+          "finale": {
+            "q": "A mark of 12 is mistyped as 15 on a test out of 20. Why does the range check accept it?",
+            "choices": [
+              "Both marks are within the permitted range",
+              "The check compares the mark with the class average",
+              "The check compares only the final digit"
+            ],
+            "why": "A range check detects impossible values. Comparing the entry to the original script can catch a plausible but wrong mark."
+          }
+        },
+        {
+          "id": "cs-history",
+          "title": "From vacuum tubes to microprocessors",
+          "range": [
+            18,
+            30
+          ],
+          "body": [
+            "A transistor can act as an electronic switch. Putting many switches on one integrated circuit reduced the number of individual components and connections needed for computation.",
+            "With more computing power available to more people, designers must consider who benefits and who may be left out. A campus service that only works on an expensive new phone creates a barrier."
+          ],
+          "questions": [
+            {
+              "q": "What followed individual transistors in the usual generation model?",
+              "choices": [
+                "Integrated circuits",
+                "Vacuum tubes",
+                "Mechanical gears"
+              ],
+              "why": "Integrated circuits combined multiple electronic components on a chip."
+            },
+            {
+              "q": "Which design choice would help students with limited mobile data?",
+              "choices": [
+                "Keep a downloadable offline copy",
+                "Require video for every page",
+                "Reload all images on each visit"
+              ],
+              "why": "A local copy lets a student revisit a lesson without downloading it each time."
+            }
+          ],
+          "cue": "What hardware changes distinguish the first four computing generations?",
+          "answer": "Vacuum tubes gave way to individual transistors, integrated circuits and then complete microprocessors.",
+          "example": "Place three machines in order",
+          "steps": [
+            "One machine uses boards of separate transistors. Another relies on vacuum tubes. A third has a CPU on one chip.",
+            "The vacuum tube machine comes first. The transistor machine follows.",
+            "The single-chip CPU places the third machine in the microprocessor era."
+          ],
+          "intro": "Early electronic computers used large, hot vacuum tubes as switches. Smaller transistors took over that job. Engineers then put many transistors together on one integrated circuit and eventually fitted the central processor on a chip. Smaller hardware made portable computers practical. Access also depends on network cost, so a lesson saved locally can help learners with limited data.",
+          "glossary": [
+            {
+              "term": "transistor",
+              "meaning": "An electronic component that can act as a tiny switch."
+            },
+            {
+              "term": "offline",
+              "meaning": "Able to run while the device has no network connection."
+            }
+          ],
+          "finale": {
+            "q": "A museum sign describes the first time many switching components were made together on one chip. What should the label say?",
+            "choices": [
+              "Integrated circuit",
+              "A single transistor",
+              "A vacuum tube"
+            ],
+            "why": "The clue is combining many components on one chip. A microprocessor goes further by putting a processor on a chip."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cs-44",
+      "course": "cs",
+      "label": "Week 2",
+      "title": "Hardware and architecture",
+      "format": "pptx",
+      "count": 66,
+      "lessons": [
+        {
+          "id": "cs-architecture",
+          "title": "Follow an instruction through the CPU",
+          "range": [
+            2,
+            12
+          ],
+          "body": [
+            "In the classic von Neumann model, instructions and data share memory. The program counter identifies the next instruction. The control unit organises the work, the arithmetic logic unit performs operations and registers hold nearby values.",
+            "An address bus identifies a location, a data bus carries the contents and control signals specify actions such as read or write. A shared path can slow the CPU when it waits for transfers. A classic Harvard design separates instruction and data paths."
+          ],
+          "questions": [
+            {
+              "q": "Which component carries out the arithmetic in ADD?",
+              "choices": [
+                "Arithmetic logic unit",
+                "Program counter",
+                "Address bus"
+              ],
+              "why": "The ALU performs arithmetic and logical operations."
+            },
+            {
+              "q": "What creates the classic von Neumann bottleneck?",
+              "choices": [
+                "Instruction and data transfers compete for a shared path",
+                "Every instruction needs an internet connection",
+                "Registers cannot hold numbers"
+              ],
+              "why": "The CPU may wait even when it can compute faster than memory can supply data."
+            }
+          ],
+          "cue": "What happens during fetch, decode and execute?",
+          "answer": "The CPU reads the next instruction, interprets its operation and carries it out. A result may be written to a register or memory.",
+          "example": "Trace an ADD operation",
+          "steps": [
+            "Suppose registers R1 and R2 hold 9 and 4. The next instruction is ADD R1, R2 into R3.",
+            "Fetch the instruction, decode the source and destination registers, then ask the ALU to add.",
+            "R3 now holds 13. The next instruction can use it without first fetching that result from main memory."
+          ],
+          "intro": "The processor, or CPU, follows coded instructions. For an addition, it fetches a command, decodes it, then sends the values to the arithmetic logic unit (ALU). A register holds the result close by. In a classic von Neumann computer, both the command and the numbers use the same route from memory. Only so much can pass through that route at once.",
+          "glossary": [
+            {
+              "term": "register",
+              "meaning": "A very small storage location inside a processor."
+            },
+            {
+              "term": "decode",
+              "meaning": "Work out which operation an instruction requests."
+            }
+          ],
+          "finale": {
+            "q": "A processor finishes arithmetic quickly but waits for instructions while data uses the shared memory path. Which change directly reduces that delay?",
+            "choices": [
+              "Increase the capacity of the shared memory path",
+              "Make the arithmetic unit faster",
+              "Increase disk storage capacity"
+            ],
+            "why": "The wait happens while information travels to the processor. A faster adder would still be waiting for its inputs."
+          }
+        },
+        {
+          "id": "cs-memory",
+          "title": "Why small caches help",
+          "range": [
+            13,
+            20
+          ],
+          "body": [
+            "Registers sit closest to the arithmetic unit. Cache holds recently needed data in small fast stores. RAM holds the working set of running programs. SSDs and hard disks keep files when the power is off.",
+            "A cache hit lets the CPU reuse a local copy. A miss needs a slower level. The hierarchy works because many programs repeatedly visit a small part of their data."
+          ],
+          "questions": [
+            {
+              "q": "A loop reads successive elements of an array. Which property helps a cache fetch useful neighbours?",
+              "choices": [
+                "Spatial locality",
+                "Temporal locality only",
+                "Permanent storage"
+              ],
+              "why": "Nearby addresses are likely to be requested together."
+            },
+            {
+              "q": "Which item normally keeps a saved essay after a shutdown?",
+              "choices": [
+                "An SSD",
+                "A CPU register",
+                "Ordinary RAM"
+              ],
+              "why": "The SSD stores data without continuous power."
+            }
+          ],
+          "cue": "How do temporal and spatial locality differ?",
+          "answer": "Temporal locality means reusing the same item soon. Spatial locality means using nearby items soon.",
+          "example": "Read a row of pixels",
+          "steps": [
+            "A loop updates the same total for each pixel. This repeated use illustrates temporal locality.",
+            "The pixels lie next to each other in memory. Reading them in sequence illustrates spatial locality.",
+            "Fetching a block containing several pixels may serve multiple loop iterations."
+          ],
+          "intro": "A CPU can work faster than main memory can supply data. A cache keeps a small set of recently used data close by. Reading the same value again soon is temporal locality. Reading the next item in a row is spatial locality. Ordinary cache and RAM lose their contents when power stops, while a saved file stays on persistent storage such as an SSD.",
+          "glossary": [
+            {
+              "term": "cache",
+              "meaning": "Small, fast storage near a processor that holds copies of useful data."
+            },
+            {
+              "term": "temporal",
+              "meaning": "The kind of locality in which the same item is used again soon."
+            }
+          ],
+          "finale": {
+            "q": "A loop updates the same total every turn. Why might a cache help even if the input values are far apart?",
+            "choices": [
+              "The total is reused frequently",
+              "The total becomes permanent when cached",
+              "Every input lies next to the total"
+            ],
+            "why": "Frequent use of one value demonstrates temporal locality. It does not require neighbouring input addresses."
+          }
+        },
+        {
+          "id": "cs-io",
+          "title": "Input, output and devices that do both",
+          "range": [
+            21,
+            65
+          ],
+          "body": [
+            "Keyboards and touch sensors capture deliberate actions. Scanners, microphones and barcode readers convert physical observations into digital inputs. Displays and speakers turn stored data into visible or audible output.",
+            "A laser printer transfers toner to paper. A thermal printer uses heat, often for receipts. A screen can show results and a separate touch layer on that screen can receive a response."
+          ],
+          "questions": [
+            {
+              "q": "A smartphone displays a button and detects a tap. What role does its screen assembly play?",
+              "choices": [
+                "Both input and output",
+                "Output only",
+                "Storage only"
+              ],
+              "why": "The display sends information to the user and the touch sensor receives it."
+            },
+            {
+              "q": "Which action captures data automatically?",
+              "choices": [
+                "Reading a printed barcode",
+                "Displaying a receipt",
+                "Projecting a graph"
+              ],
+              "why": "The scanner converts the marks into input the computer can process."
+            }
+          ],
+          "cue": "How do you classify an input or output device?",
+          "answer": "Follow the data relative to the computer. Input enters the system. Output leaves it. A device may handle both directions.",
+          "example": "Pay at a self-service kiosk",
+          "steps": [
+            "A barcode reader supplies the product code as input.",
+            "The computer maps the code to a price and updates the total.",
+            "The display shows the total. A tap on the display supplies a new input and the printer produces a receipt."
+          ],
+          "intro": "Put an imaginary boundary around the computer. A keyboard sends letters across that boundary into the machine. A speaker sends sound out. A touchscreen does both jobs through separate parts. A scanner reads a pattern directly, so it avoids the manual step of a person retyping a code.",
+          "glossary": [
+            {
+              "term": "sensor",
+              "meaning": "A component that measures a physical condition and supplies a signal."
+            },
+            {
+              "term": "output",
+              "meaning": "Information that travels from the computer to a person or another device."
+            }
+          ],
+          "finale": {
+            "q": "A self-checkout reads a barcode and then prints a receipt. Which direction does each operation take?",
+            "choices": [
+              "The scan is input and the receipt is output",
+              "Both are inputs",
+              "The scan is output and the receipt is input"
+            ],
+            "why": "Trace each signal relative to the checkout computer. The code enters and the receipt leaves."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cs-45",
+      "course": "cs",
+      "label": "Week 3",
+      "title": "Software and operating environments",
+      "format": "pptx",
+      "count": 65,
+      "lessons": [
+        {
+          "id": "cs-software",
+          "title": "System software and applications",
+          "range": [
+            3,
+            16
+          ],
+          "body": [
+            "The operating system allocates processor time, memory and access to devices. Utilities support maintenance. These components form a software layer that many applications can share.",
+            "A graphical user interface offers controls such as menus, checkboxes and buttons. The visible interface is only one part of the software stack."
+          ],
+          "questions": [
+            {
+              "q": "Which program is application software?",
+              "choices": [
+                "A spreadsheet editor",
+                "A printer driver",
+                "A system boot utility"
+              ],
+              "why": "A spreadsheet directly supports a task the user wants to perform."
+            },
+            {
+              "q": "Which part allows several apps to use a device through common system calls?",
+              "choices": [
+                "The driver and operating system",
+                "A document template",
+                "A folder name"
+              ],
+              "why": "The system presents an interface while the driver handles device-specific behaviour."
+            }
+          ],
+          "cue": "What is the difference between an application and a driver?",
+          "answer": "An application performs a user task. A driver translates the operating system’s requests for a specific device.",
+          "example": "Print a document",
+          "steps": [
+            "The word processor prepares the pages and asks the operating system to print.",
+            "The system manages the print queue. A compatible driver helps turn the job into instructions for the printer.",
+            "If only one model fails across several apps, the device or its driver is worth checking."
+          ],
+          "intro": "A spreadsheet is an application because the user wants to calculate or organise something. Behind it, the operating system coordinates requests for memory, files and hardware. When you print, the application makes a standard request and a driver handles device-specific details. That division lets different programs share one printer.",
+          "glossary": [
+            {
+              "term": "driver",
+              "meaning": "Software that translates a system request into instructions a particular device understands."
+            },
+            {
+              "term": "application",
+              "meaning": "A program designed to help a person complete a task."
+            }
+          ],
+          "finale": {
+            "q": "A new printer works from a browser and a spreadsheet after one software installation. What most likely changed?",
+            "choices": [
+              "The system gained a compatible printer driver",
+              "Each program gained its own driver",
+              "The operating system converted both files to PDF"
+            ],
+            "why": "A common driver lets both applications use the same installed printer through the operating system."
+          }
+        },
+        {
+          "id": "cs-platforms",
+          "title": "Buffers, background tasks and platforms",
+          "range": [
+            17,
+            36
+          ],
+          "body": [
+            "A foreground app receives your attention. A background task can continue to copy a file or receive a message. The operating system schedules both and manages the memory they need.",
+            "Desktop, server and mobile systems serve different environments. A phone may restrict background execution to conserve battery, while a server is often designed to keep shared services available."
+          ],
+          "questions": [
+            {
+              "q": "A player stores a few seconds ahead of playback. What is this called?",
+              "choices": [
+                "Buffering",
+                "Compiling",
+                "Printing"
+              ],
+              "why": "The buffer absorbs differences between download and playback rates."
+            },
+            {
+              "q": "Why might a mobile system pause a background app?",
+              "choices": [
+                "To reduce energy use",
+                "To enlarge the display",
+                "To change a file extension"
+              ],
+              "why": "Restricting unnecessary background work can save battery power."
+            }
+          ],
+          "cue": "Why does a computer buffer data?",
+          "answer": "A buffer holds data temporarily so a producer and a consumer can work at different speeds.",
+          "example": "Listen to a recorded lecture",
+          "steps": [
+            "The network delivers audio in bursts while playback consumes a steady stream.",
+            "The player queues a few seconds of data in memory.",
+            "A brief delay can go unnoticed. If the buffer empties before more data arrives, playback pauses."
+          ],
+          "intro": "A video player receives data in bursts but displays frames at a steady pace. It stores a little ahead of the current frame. A short connection pause uses up that reserve. If the pause lasts longer, playback stops. Phones also limit work in background apps because even an invisible task can use processor time and battery power.",
+          "glossary": [
+            {
+              "term": "buffer",
+              "meaning": "Temporary storage that smooths a difference between the rate data arrives and the rate it is used."
+            },
+            {
+              "term": "background",
+              "meaning": "The state of a task that continues while another app is in front."
+            }
+          ],
+          "finale": {
+            "q": "A video has 8 seconds stored ahead of playback. The connection drops for 11 seconds. With no new data, how much time is uncovered?",
+            "choices": [
+              "3 seconds",
+              "8 seconds",
+              "19 seconds"
+            ],
+            "why": "The first 8 seconds play from the buffer. Subtract them from the 11-second interruption to get 3 seconds."
+          }
+        },
+        {
+          "id": "cs-files",
+          "title": "Files, utilities and virtual machines",
+          "range": [
+            37,
+            64
+          ],
+          "body": [
+            "A path describes where a file is located. Copying creates a second file while moving changes its location. A name extension gives software a clue about the format. Renaming a file does not convert its contents.",
+            "Management utilities show running tasks, storage and accounts. A virtual machine shares the host’s real resources while presenting its own virtual disk, processor and memory to the guest."
+          ],
+          "questions": [
+            {
+              "q": "What happens when a plain text file is only renamed with a .pdf extension?",
+              "choices": [
+                "Its bytes remain plain text",
+                "The OS converts its contents to PDF",
+                "It is automatically compressed"
+              ],
+              "why": "A name change edits the file entry, not the document format."
+            },
+            {
+              "q": "On a computer that simulates a second computer, where does the guest operating system run?",
+              "choices": [
+                "Inside a virtual machine",
+                "Inside a file extension",
+                "Inside a keyboard driver"
+              ],
+              "why": "A virtual machine presents the hardware environment the guest expects."
+            }
+          ],
+          "cue": "What separates a file, a folder and a virtual machine?",
+          "answer": "A file contains data, a folder organises entries, and a virtual machine runs a guest system on virtual hardware.",
+          "example": "Keep a working copy",
+          "steps": [
+            "Copy notes.txt into a practice folder and edit the copy. The original file stays unchanged.",
+            "Rename the copy notes.pdf. Its contents are still plain text.",
+            "Use an actual PDF export when you need the PDF format."
+          ],
+          "intro": "Think of a filename as a label and the contents as a sequence of bytes. Changing a label can change which app tries to open the file. A converter must rewrite the contents to create a different format. A host computer can also imitate a separate machine, giving a second operating system its own virtual processor, disk and memory.",
+          "glossary": [
+            {
+              "term": "extension",
+              "meaning": "The ending of a filename that often suggests its format."
+            },
+            {
+              "term": "guest",
+              "meaning": "An operating system running inside a virtual machine."
+            }
+          ],
+          "finale": {
+            "q": "A teacher needs a genuine PDF of a text document. Which action creates the required file structure?",
+            "choices": [
+              "Use a PDF export or conversion tool",
+              "Rename the extension to .pdf",
+              "Put the text document in a ZIP archive"
+            ],
+            "why": "Exporting writes bytes in the new format. Renaming or moving changes how the same bytes are labelled or located."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cs-46",
+      "course": "cs",
+      "label": "Week 4",
+      "title": "Data representation",
+      "format": "pptx",
+      "count": 42,
+      "lessons": [
+        {
+          "id": "cs-binary",
+          "title": "Switch between binary, octal and hex",
+          "range": [
+            3,
+            17
+          ],
+          "lab": "bits",
+          "body": [
+            "The rightmost whole-number bit has weight 1. Each step left doubles the weight. To read a binary value, add the weights that have a 1. To write a decimal integer in binary, divide by 2 repeatedly and read the remainders from last to first.",
+            "For octal or hex, group bits from the units end. Pad the left edge with zeros if needed. Hexadecimal uses A through F for values 10 through 15."
+          ],
+          "questions": [
+            {
+              "q": "What is 10110₂ in decimal?",
+              "choices": [
+                "22",
+                "20",
+                "26"
+              ],
+              "why": "The set positions weigh 16, 4 and 2. Their sum is 22."
+            },
+            {
+              "q": "Which hexadecimal value represents 1101 0010₂?",
+              "choices": [
+                "D2",
+                "C2",
+                "2D"
+              ],
+              "why": "1101 is 13, written D, and 0010 is 2."
+            }
+          ],
+          "cue": "How many binary digits correspond to one octal or hexadecimal digit?",
+          "answer": "One octal digit holds three bits because 8 = 2³. One hexadecimal digit holds four because 16 = 2⁴.",
+          "example": "Write 58 in three other bases",
+          "steps": [
+            "58 = 32 + 16 + 8 + 2. Its bits are 111010₂.",
+            "Pair the groups 0011 and 1010. They give 3 and A, so the hex value is 3A.",
+            "Groups 111 and 010 give octal 72. Check 7 × 8 + 2 = 58."
+          ],
+          "intro": "Read binary from the right. The places are worth 1, 2, 4, 8, 16 and so on. Add the values under the ones. For 10101₂ that gives 16 + 4 + 1 = 21. For hexadecimal, group four bits from the right. The values 10 through 15 become A, B, C, D, E and F, so 1011 becomes B.",
+          "glossary": [
+            {
+              "term": "binary",
+              "meaning": "A place-value system with only the digits 0 and 1."
+            },
+            {
+              "term": "octal",
+              "meaning": "The base in which one digit represents three bits."
+            }
+          ],
+          "finale": {
+            "q": "A byte is written as 1010 1111₂. Which hexadecimal pair should a debugger display?",
+            "choices": [
+              "AF",
+              "FA",
+              "A7"
+            ],
+            "why": "The left group is 8 + 2 = 10, written A. The right group is 8 + 4 + 2 + 1 = 15, written F. Keep the groups in their original order."
+          }
+        },
+        {
+          "id": "cs-signed",
+          "title": "Binary addition and negative numbers",
+          "range": [
+            18,
+            26
+          ],
+          "lab": "bits",
+          "body": [
+            "Binary addition carries when a column totals two or more. For example, 1 + 1 writes a 0 and carries a 1. An n-bit two’s complement number gives the leftmost bit weight −2ⁿ⁻¹.",
+            "Four bits can represent −8 through 7. Always check that the intended answer fits. A bit string has no unique signed meaning until you specify the interpretation and width."
+          ],
+          "questions": [
+            {
+              "q": "Which four-bit pattern represents −3 in two’s complement?",
+              "choices": [
+                "1101",
+                "1011",
+                "0011"
+              ],
+              "why": "Invert 0011 to get 1100, then add one."
+            },
+            {
+              "q": "What is the largest positive eight-bit two’s complement value?",
+              "choices": [
+                "127",
+                "128",
+                "255"
+              ],
+              "why": "The leading bit must be 0. The seven remaining ones sum to 127."
+            }
+          ],
+          "cue": "How do you represent a negative integer in two’s complement?",
+          "answer": "Choose a width, write the positive magnitude, invert every bit, add one and keep that width.",
+          "example": "Subtract 5 from 3 in four bits",
+          "steps": [
+            "Write 5 as 0101. Invert to 1010 and add 1 to get 1011, which represents −5.",
+            "Add 0011 + 1011 to obtain 1110.",
+            "Read the weights as −8 + 4 + 2 = −2."
+          ],
+          "intro": "At four bits, positive 5 is 0101. Flip each bit to get 1010, then add 1 to get 1011, the pattern for −5. Keep all four places. At eight bits the leftmost place has weight −128. The biggest positive value sets that bit to zero and adds the other seven weights, 64 + 32 + 16 + 8 + 4 + 2 + 1.",
+          "glossary": [
+            {
+              "term": "invert",
+              "meaning": "Swap every 0 for a 1 and every 1 for a 0."
+            },
+            {
+              "term": "width",
+              "meaning": "The fixed number of bit positions available for a number."
+            }
+          ],
+          "finale": {
+            "q": "Read 1110 as a four-bit two’s complement integer. What is its value?",
+            "choices": [
+              "−2",
+              "14",
+              "−1"
+            ],
+            "why": "The place values are −8, 4, 2 and 1. Add the places containing ones to get −8 + 4 + 2 = −2."
+          }
+        },
+        {
+          "id": "cs-text",
+          "title": "From a letter to bytes",
+          "range": [
+            27,
+            37
+          ],
+          "lab": "bits",
+          "body": [
+            "ASCII has 128 codes and fits in seven bits. The uppercase letters begin at decimal 65, so you can count forward from A. Uppercase and lowercase letters have different codes.",
+            "UTF-8 keeps the original ASCII values in one byte. Many characters, including accented letters, need more than one byte. Character count and file size can therefore differ."
+          ],
+          "questions": [
+            {
+              "q": "What is the ASCII decimal code of uppercase C?",
+              "choices": [
+                "67",
+                "68",
+                "99"
+              ],
+              "why": "A is 65. Move two places ahead to C."
+            },
+            {
+              "q": "Why can two five-letter words occupy different numbers of UTF-8 bytes?",
+              "choices": [
+                "Some characters need several bytes",
+                "Every word has a random prefix",
+                "Each letter always takes four bytes"
+              ],
+              "why": "UTF-8 has variable-length encodings."
+            }
+          ],
+          "cue": "How do a Unicode code point and UTF-8 differ?",
+          "answer": "A code point identifies a character in Unicode. UTF-8 specifies how to store that number as one to four bytes.",
+          "example": "Find uppercase F in binary",
+          "steps": [
+            "F is five positions after A. Its decimal code is 65 + 5 = 70.",
+            "70 = 64 + 4 + 2, so the seven-bit ASCII code is 1000110.",
+            "Pad on the left for a byte, giving 01000110. The byte is 46 in hex."
+          ],
+          "intro": "Computers store characters as numbers. In ASCII the uppercase letters are consecutive, beginning at A = 65. Move forward one number for each letter, so B = 66. Unicode covers a much wider repertoire. UTF-8 uses one byte for an ASCII character but can use several for a character such as é.",
+          "glossary": [
+            {
+              "term": "character",
+              "meaning": "A unit of written text such as a letter or punctuation mark."
+            },
+            {
+              "term": "encoding",
+              "meaning": "A rule that maps characters or their identifying numbers to stored units such as bytes."
+            }
+          ],
+          "finale": {
+            "q": "A file contains only the single uppercase letter D in ASCII. What decimal code is stored?",
+            "choices": [
+              "68",
+              "64",
+              "70"
+            ],
+            "why": "D is three places after A. Starting at 65 and moving three places gives 68."
+          }
+        },
+        {
+          "id": "cs-media",
+          "title": "How pictures and sound occupy space",
+          "range": [
+            38,
+            40
+          ],
+          "body": [
+            "Raster images store a grid of pixels. Vector graphics describe shapes that can be redrawn at many sizes. A photo often suits a raster, while a simple logo may suit vectors.",
+            "For raw digital audio, multiply samples per second by duration, bits per sample and number of channels. Stereo has two channels. Compression can reduce the stored size."
+          ],
+          "questions": [
+            {
+              "q": "How many bytes do 200 pixels need at 24 bits each, ignoring overhead?",
+              "choices": [
+                "600",
+                "4,800",
+                "200"
+              ],
+              "why": "Each pixel needs 3 bytes, so 200 × 3 = 600."
+            },
+            {
+              "q": "What doubles raw audio size while keeping the duration, sample rate and bit depth fixed?",
+              "choices": [
+                "Changing from mono to stereo",
+                "Changing the file name",
+                "Halving the channel count"
+              ],
+              "why": "Two channels store twice the number of samples."
+            }
+          ],
+          "cue": "What determines the raw size of a raster image?",
+          "answer": "Multiply width by height and bits per pixel. Divide by eight for bytes, ignoring headers, padding and compression.",
+          "example": "Estimate two files",
+          "steps": [
+            "A 100 × 80 image has 8,000 pixels. At 24 bits per pixel it needs 192,000 bits or 24,000 bytes.",
+            "Two seconds of mono audio at 8,000 samples per second and 16 bits per sample uses 256,000 bits.",
+            "Divide by 8 to get 32,000 bytes before any header or compression."
+          ],
+          "intro": "A picture is a grid of pixels. If each pixel needs 16 bits, that is 2 bytes because 8 bits make 1 byte. A 10 by 5 image then uses 50 × 2 = 100 raw bytes. For sound, count samples each second, multiply by seconds and bits per sample, then by channels. Mono has one channel and stereo has two.",
+          "glossary": [
+            {
+              "term": "pixel",
+              "meaning": "One position in the grid of a digital image."
+            },
+            {
+              "term": "stereo",
+              "meaning": "Sound recorded or played using a left and a right channel."
+            }
+          ],
+          "finale": {
+            "q": "A 2-second mono clip has 1,000 samples per second and 16 bits per sample. How many raw bytes are needed?",
+            "choices": [
+              "4,000",
+              "2,000",
+              "32,000"
+            ],
+            "why": "There are 2,000 samples in two seconds. Each sample needs 2 bytes. The total is 4,000 bytes before headers and compression."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cs-47",
+      "course": "cs",
+      "label": "Week 5",
+      "title": "Operating systems",
+      "format": "pptx",
+      "count": 35,
+      "lessons": [
+        {
+          "id": "cs-kernel",
+          "title": "What happens when you launch an app?",
+          "range": [
+            3,
+            14
+          ],
+          "body": [
+            "The operating system manages hardware for applications. The kernel is its privileged core. A shell gives the user a way to request services. Batch processing grouped jobs, while time sharing let users interact with a computer during short turns.",
+            "A ready process could use the CPU now. A blocked process must wait for an event such as a completed disk read. A running process has the processor. The OS saves its state during a context switch."
+          ],
+          "questions": [
+            {
+              "q": "An app has all the data it needs and is waiting only for the CPU. Which state is it in?",
+              "choices": [
+                "Ready",
+                "Blocked",
+                "Terminated"
+              ],
+              "why": "A ready process is able to run as soon as the scheduler selects it."
+            },
+            {
+              "q": "Which component manages privileged access to hardware?",
+              "choices": [
+                "Kernel",
+                "Text editor",
+                "File extension"
+              ],
+              "why": "The kernel coordinates protected operations for applications."
+            }
+          ],
+          "cue": "What is a process?",
+          "answer": "A process is a running instance of a program, with its own execution state, memory and resources.",
+          "example": "Open a saved assignment",
+          "steps": [
+            "The editor starts and joins the ready queue. The scheduler selects it to run.",
+            "The editor asks for a file. It blocks until the file becomes available, so another process can run.",
+            "After the disk read, the editor becomes ready again. It still has to wait for the CPU."
+          ],
+          "intro": "A program is a set of stored instructions. When you open it, the operating system starts a process. The CPU is the part that executes instructions. A process using it is running. A process waiting only for a turn is ready. If it needs a file to arrive first, it is blocked. The kernel controls which processes can use hardware.",
+          "glossary": [
+            {
+              "term": "kernel",
+              "meaning": "The privileged part of an operating system that manages access to hardware and memory."
+            },
+            {
+              "term": "blocked",
+              "meaning": "Unable to continue until an event, such as a disk read, finishes."
+            }
+          ],
+          "finale": {
+            "q": "A disk read finishes while another process owns the CPU. What is the waiting process’s next state if it now has everything it needs?",
+            "choices": [
+              "Ready",
+              "Running immediately",
+              "Blocked until the CPU is idle"
+            ],
+            "why": "The event it needed has happened. It can compete for a turn, but it has not been given the CPU yet."
+          }
+        },
+        {
+          "id": "cs-schedule",
+          "title": "Who gets the CPU next?",
+          "range": [
+            15,
+            20
+          ],
+          "lab": "queue",
+          "body": [
+            "First come, first served runs ready jobs in arrival order. Shortest job first picks the smallest predicted CPU burst when a choice is needed. Round Robin sends an unfinished job to the back of the ready queue when its time slice expires.",
+            "Priority scheduling can delay low-priority jobs indefinitely. This is starvation. Aging gradually increases the priority of waiting jobs. QueueLab also explores shortest remaining time, the preemptive version of shortest job first."
+          ],
+          "questions": [
+            {
+              "q": "P1 needs 6 seconds. P2 is waiting. With a 2-second Round Robin quantum, what happens after P1’s first turn?",
+              "choices": [
+                "P2 runs and P1 has 4 s left",
+                "P1 runs to completion",
+                "P2 loses its place"
+              ],
+              "why": "P1 used 2 of 6 seconds. Its unused work returns to the back of the queue."
+            },
+            {
+              "q": "Which change helps a low-priority job that keeps getting passed over?",
+              "choices": [
+                "Raise its priority as it waits",
+                "Keep reducing its priority",
+                "Always run the newest job"
+              ],
+              "why": "Aging gives long-waiting processes a better chance to run."
+            }
+          ],
+          "cue": "What makes scheduling preemptive?",
+          "answer": "The operating system can interrupt a running process and give the CPU to another before the first has finished or voluntarily blocked.",
+          "example": "Trace a Round Robin queue",
+          "steps": [
+            "P1 arrives at 0 s and needs 7 s. P2 arrives at 1 s and needs 5 s. P3 arrives at 2 s and needs 2 s.",
+            "At 3 s, P1 has used its three-second turn. P2 and P3 are already waiting.",
+            "Place P1 behind them. The ready order is P2, P3, P1. P2 now runs."
+          ],
+          "intro": "Imagine one cashier serving several queues. In Round Robin, each waiting task gets up to a fixed time called a quantum. With 7 seconds of work and a 3-second turn, a task uses 3, has 4 left and moves behind the others. In priority scheduling, continually favouring urgent work can starve a low-priority task. Ageing raises its priority while it waits.",
+          "glossary": [
+            {
+              "term": "quantum",
+              "meaning": "The maximum CPU time allowed in one Round Robin turn."
+            },
+            {
+              "term": "starvation",
+              "meaning": "A runnable task keeps being passed over and may wait indefinitely."
+            }
+          ],
+          "finale": {
+            "q": "A task needs only 2 seconds, and the quantum is 5. Another task is ready. When can the next task start if switching takes no time?",
+            "choices": [
+              "After 2 seconds",
+              "After 5 seconds",
+              "After 7 seconds"
+            ],
+            "why": "The quantum is an upper limit. Finishing early releases the processor immediately."
+          }
+        },
+        {
+          "id": "cs-virtual",
+          "title": "Pages, files and permissions",
+          "range": [
+            21,
+            32
+          ],
+          "body": [
+            "Virtual memory gives each process a logical address space. Paging splits it into fixed-size pages mapped to physical frames. A valid page may need to be brought into RAM before execution continues.",
+            "A file system organises persistent data in files and directories. Authentication establishes who is signed in. Authorisation determines which resources that user can access. In Windows Command Prompt, dir lists entries and cd changes the current directory."
+          ],
+          "questions": [
+            {
+              "q": "What is a physical slot for one page in RAM called?",
+              "choices": [
+                "A frame",
+                "A folder",
+                "A shell"
+              ],
+              "why": "Virtual pages can map to physical memory frames."
+            },
+            {
+              "q": "A student is signed in but cannot edit a file. Which decision governs the edit?",
+              "choices": [
+                "Authorisation",
+                "Time slicing",
+                "Name resolution"
+              ],
+              "why": "Permission to edit is separate from establishing who the person is."
+            }
+          ],
+          "cue": "What is a page fault?",
+          "answer": "A process accessed a page that needs operating system intervention, often because the page is absent from RAM.",
+          "example": "Read a report",
+          "steps": [
+            "The system checks whether the signed-in user may open the file.",
+            "A needed page of the mapped report is absent from RAM. The OS arranges a transfer into a frame.",
+            "The mapping is updated and the interrupted instruction can try again."
+          ],
+          "intro": "A program sees memory as numbered pages. Physical RAM has matching slots called frames. A page table tells the processor where each page is and which actions are allowed. The operating system intervenes on a page fault. For files, authentication checks who signed in, while authorisation decides what that person may read or change. File permissions can allow reading, writing or running a program (executing it).",
+          "glossary": [
+            {
+              "term": "frame",
+              "meaning": "A fixed-size slot in physical memory that can hold one page."
+            },
+            {
+              "term": "authentication",
+              "meaning": "Checking the identity of a user, for example during sign-in."
+            }
+          ],
+          "finale": {
+            "q": "A user opens a report successfully but cannot save edits. Which permission should the owner check first?",
+            "choices": [
+              "Write permission",
+              "Read permission",
+              "Execute permission"
+            ],
+            "why": "Read permission lets the user open the report. Write permission allows changes. Execute permission is for running a program."
+          }
+        },
+        {
+          "id": "cs-deadlock",
+          "title": "When processes wait for each other",
+          "range": [
+            13,
+            16
+          ],
+          "body": [
+            "A scheduler can select a ready process, but it cannot make a blocked process run simply by giving it more CPU time. This extension uses the process states from the lecture to explain deadlock.",
+            "One useful design is to request shared resources in a common order. With that rule, two jobs cannot each hold the later resource while waiting for the earlier one."
+          ],
+          "questions": [
+            {
+              "q": "A process owns the printer, waits for the scanner, and the scanner’s owner is waiting for its printer. What can this create?",
+              "choices": [
+                "Deadlock",
+                "A cache hit",
+                "Time sharing"
+              ],
+              "why": "Each process is waiting for a resource the other cannot release while blocked."
+            },
+            {
+              "q": "Several tasks need both a printer and a scanner. Which rule can prevent them waiting on each other in a circle?",
+              "choices": [
+                "Request the devices in the same order",
+                "Give each process a shorter quantum",
+                "Add more waiting jobs"
+              ],
+              "why": "An agreed order prevents one job from holding the second device while it waits for the first."
+            }
+          ],
+          "cue": "How is waiting for the CPU different from deadlock?",
+          "answer": "A ready task only needs a turn. In a deadlock, each participant needs something another participant holds and cannot release in the current state.",
+          "example": "Two print jobs stall",
+          "steps": [
+            "Job A holds the scanner and requests the printer. Job B holds the printer and requests the scanner.",
+            "Both wait, and neither can reach the step that releases its device.",
+            "Require both jobs to request the scanner before the printer. A job waiting for the scanner will no longer be holding the printer."
+          ],
+          "intro": "Suppose two workers need both a key and a stamp. One has the key and waits for the stamp. The other has the stamp and waits for the key. Neither can finish and release what they hold. If both must request the key first, the second worker waits without taking the stamp, leaving the first free to finish.",
+          "glossary": [
+            {
+              "term": "deadlock",
+              "meaning": "A group of tasks is stuck because each needs a resource another task in the group holds."
+            },
+            {
+              "term": "resource",
+              "meaning": "Something a task needs to use, such as a device, a file or a lock."
+            }
+          ],
+          "finale": {
+            "q": "Two tasks require the same devices. One takes both, finishes and releases them while the other waits. Is that a deadlock?",
+            "choices": [
+              "No, the first task can still finish",
+              "Yes, any waiting creates a deadlock",
+              "Yes, using two devices always creates a cycle"
+            ],
+            "why": "At least one task is making progress. It can release both devices, which breaks the wait."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cs-48",
+      "course": "cs",
+      "label": "Week 6",
+      "title": "Algorithms and computational thinking",
+      "format": "pptx",
+      "count": 39,
+      "lessons": [
+        {
+          "id": "cs-algo",
+          "title": "Write unambiguous instructions",
+          "range": [
+            3,
+            13
+          ],
+          "body": [
+            "Pseudocode uses plain language and a few consistent control words. A flowchart uses arrows for execution order and a diamond for a decision. Both can describe the same method.",
+            "Test the boundaries. A procedure that returns the larger of two numbers needs a defined outcome for equality even if the values look interchangeable."
+          ],
+          "questions": [
+            {
+              "q": "Which flowchart shape usually tests a condition?",
+              "choices": [
+                "Diamond",
+                "Rectangle",
+                "Parallelogram"
+              ],
+              "why": "A diamond has alternative paths based on the outcome of a test."
+            },
+            {
+              "q": "Which instruction is precise enough to implement as written?",
+              "choices": [
+                "Add 2 to the counter",
+                "Improve the number",
+                "Repeat until it looks good"
+              ],
+              "why": "An exact operation has a predictable effect."
+            }
+          ],
+          "cue": "What makes an algorithm usable?",
+          "answer": "It specifies inputs and outputs, gives precise executable steps for every valid case and terminates.",
+          "example": "Return the larger of a and b",
+          "steps": [
+            "Read both numbers. If a ≥ b, return a. Otherwise return b.",
+            "For 7 and 3, the first branch returns 7. For 2 and 5, the second returns 5.",
+            "For 4 and 4, the first branch returns 4. Every input pair has an outcome."
+          ],
+          "intro": "An algorithm is a finite recipe a machine can follow. “Improve the total” leaves the operation unclear. “Add the next mark to the total” gives a specific action. In a flowchart, an oval starts or ends the path, a rectangle performs an action, a parallelogram handles input or output, and a diamond asks which branch to take.",
+          "glossary": [
+            {
+              "term": "diamond",
+              "meaning": "The flowchart shape whose exits represent different answers to a condition."
+            },
+            {
+              "term": "sequence",
+              "meaning": "Instructions carried out in a specified order, one after another."
+            }
+          ],
+          "finale": {
+            "q": "A chart has a box that says “multiply total by 2”. Which shape shows that action?",
+            "choices": [
+              "Rectangle",
+              "Diamond",
+              "Start oval"
+            ],
+            "why": "Multiplication is a processing step. There is only one next action and no true or false decision to make."
+          }
+        },
+        {
+          "id": "cs-trace",
+          "title": "Trace a counter or an accumulator",
+          "range": [
+            14,
+            31
+          ],
+          "body": [
+            "Decompose a task into reading inputs, updating the state and reporting the result. Recognise repeated work and represent it with a loop. Abstraction keeps only the data the loop needs.",
+            "Use a trace table to record each value before and after a step. Initialise the total before the loop so that it survives each iteration."
+          ],
+          "questions": [
+            {
+              "q": "A loop starts at total = 0 and adds 2, 5 and 1. What is the final total?",
+              "choices": [
+                "8",
+                "3",
+                "1"
+              ],
+              "why": "The successive totals are 2, 7 and 8."
+            },
+            {
+              "q": "What does decomposition do?",
+              "choices": [
+                "Splits a problem into smaller tasks",
+                "Makes every instruction run twice",
+                "Removes the stopping condition"
+              ],
+              "why": "Smaller parts can be understood, implemented and checked separately."
+            }
+          ],
+          "cue": "How does a counter differ from an accumulator?",
+          "answer": "A counter records how often an event occurs. An accumulator combines successive values, often by adding them to a total.",
+          "example": "Sum the even entries in 3, 4, 6, 1",
+          "steps": [
+            "Start with total = 0 and count = 0. Skip 3 because its remainder on division by 2 is 1.",
+            "For 4, set total = 4 and count = 1. For 6, set total = 10 and count = 2.",
+            "Skip 1. Report two matches with a total of 10."
+          ],
+          "intro": "Break a class-average problem into reading, adding and dividing. That separation is decomposition. To trace a loop, write down the values after every pass. For fees 4, 3 and 6, a counter moves from 0 to 1, 2, 3. A running total moves from 0 to 4, 7, 13. The two variables answer different questions.",
+          "glossary": [
+            {
+              "term": "counter",
+              "meaning": "A variable that records how many times an event occurs."
+            },
+            {
+              "term": "accumulator",
+              "meaning": "A variable that combines values into a running result."
+            }
+          ],
+          "finale": {
+            "q": "A loop accepts marks of 10 and 15 and rejects an invalid mark. Which two values should it use for the average?",
+            "choices": [
+              "Total 25 and count 2",
+              "Total 25 and count 3",
+              "Total 2 and count 25"
+            ],
+            "why": "Only accepted entries increase the count. Their values add to 25, so the mean is 25 divided by 2."
+          }
+        },
+        {
+          "id": "cs-patterns",
+          "title": "Weighted averages",
+          "range": [
+            32,
+            36
+          ],
+          "body": [
+            "In a credit-weighted grade average, a course with three credits influences the result more than one with a single credit. Track two totals as you go. One stores weighted points, the other stores credits.",
+            "If total credits are zero, the result is undefined. Decide what message to show before attempting division."
+          ],
+          "questions": [
+            {
+              "q": "What is the correct denominator of a credit-weighted mean?",
+              "choices": [
+                "Total credits",
+                "Number of subjects regardless of credits",
+                "Highest grade"
+              ],
+              "why": "Each unit of credit contributes to the denominator."
+            },
+            {
+              "q": "Two grades are 3 and 1, each worth 2 credits. What is their weighted mean?",
+              "choices": [
+                "2",
+                "4",
+                "8"
+              ],
+              "why": "The weighted points total 8 and the credits total 4."
+            }
+          ],
+          "cue": "How do you calculate a weighted mean?",
+          "answer": "Multiply each value by its weight, add those products, then divide by the sum of the weights.",
+          "example": "Two completed courses",
+          "steps": [
+            "A three-credit course has a grade point of 4. A one-credit course has a grade point of 2.",
+            "The weighted sum is 3 × 4 + 1 × 2 = 14. The credit total is 4.",
+            "The result is 14 ÷ 4 = 3.5. A simple average would have treated the courses equally."
+          ],
+          "intro": "A credit tells you how much influence a course has. A grade of 4 in a three-credit course contributes 12 points. A grade of 2 in a one-credit course contributes 2. You have 14 points across 4 credits. Divide 14 by 4 to get 3.5. If all weights are equal, the ordinary mean gives the same result.",
+          "glossary": [
+            {
+              "term": "weight",
+              "meaning": "The amount of influence assigned to one value in an average."
+            },
+            {
+              "term": "denominator",
+              "meaning": "The number below a fraction bar, equal to total credits in a credit-weighted mean."
+            }
+          ],
+          "finale": {
+            "q": "One course has grade 2 and three credits. A second has grade 4 and one credit. What is the credit-weighted mean?",
+            "choices": [
+              "2.5",
+              "3",
+              "5"
+            ],
+            "why": "The contributions are 2 × 3 = 6 and 4 × 1 = 4. Divide their sum of 10 by the 4 total credits."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cs-42",
+      "course": "cs",
+      "label": "Week 10",
+      "title": "Computer networks and the internet",
+      "format": "pptx",
+      "count": 32,
+      "lessons": [
+        {
+          "id": "cs-network",
+          "title": "Choose a switch or a router",
+          "range": [
+            3,
+            9
+          ],
+          "body": [
+            "A network shares resources between devices. A PAN covers personal devices. A LAN connects a limited area, such as a lab. A WAN connects networks across greater distances.",
+            "Topology describes how the parts connect. In a star, devices have individual links to a central point. A broken outer link affects one device. Losing the centre can disconnect them all."
+          ],
+          "questions": [
+            {
+              "q": "Which device connects separate IP networks?",
+              "choices": [
+                "A router",
+                "A keyboard",
+                "A basic Ethernet switch acting only at layer 2"
+              ],
+              "why": "The routing decision selects a path between IP networks."
+            },
+            {
+              "q": "What is the centre of a star network most responsible for?",
+              "choices": [
+                "Connecting its outer devices",
+                "Encoding text",
+                "Storing every user password"
+              ],
+              "why": "Each outer device relies on the centre for a path to the others."
+            }
+          ],
+          "cue": "What separates switching from routing?",
+          "answer": "A switch normally delivers frames inside a local network. A router forwards packets between IP networks.",
+          "example": "Print a document from the lab",
+          "steps": [
+            "A desktop and printer on the same local network exchange frames through a switch.",
+            "To reach an off-campus service, the computer sends traffic to its default gateway.",
+            "The router forwards packets towards the destination network."
+          ],
+          "intro": "A local network connects nearby devices. In a star arrangement, each device has a separate link to a centre, usually a switch. The switch directs data within the local network. A router chooses where to send packets addressed to another IP network. Losing one outer cable affects one device, but losing the centre affects every path through it.",
+          "glossary": [
+            {
+              "term": "router",
+              "meaning": "A device that forwards packets between different IP networks."
+            },
+            {
+              "term": "switch",
+              "meaning": "A device that uses local hardware addresses to deliver frames within a network."
+            }
+          ],
+          "finale": {
+            "q": "One student’s cable breaks in a wired star network. The central device is fine. Who normally loses the connection?",
+            "choices": [
+              "Only the device on that cable",
+              "All the other devices",
+              "Only the central switch"
+            ],
+            "why": "Every outer device has its own path to the centre. The other cables can still carry traffic."
+          }
+        },
+        {
+          "id": "cs-protocols",
+          "title": "Follow a web request",
+          "range": [
+            10,
+            19
+          ],
+          "body": [
+            "A web browser acts as a client. A server responds with content. In peer-to-peer designs the same computer may both offer and request resources.",
+            "Protocols divide the work into layers. Consider a browser using HTTPS over TCP. It finds a server address, sets up a transport connection, negotiates a protected session and requests the resource."
+          ],
+          "questions": [
+            {
+              "q": "Which service can translate a host name into an address?",
+              "choices": [
+                "DNS",
+                "A printer driver",
+                "An image codec"
+              ],
+              "why": "DNS stores several kinds of records including address records."
+            },
+            {
+              "q": "Which protocol is responsible for reliable, ordered delivery of a stream of bytes?",
+              "choices": [
+                "TCP",
+                "IP alone",
+                "DNS"
+              ],
+              "why": "TCP reconstructs the byte stream and handles retransmission."
+            }
+          ],
+          "cue": "What roles do DNS, IP and TCP play?",
+          "answer": "DNS resolves names to records such as addresses. IP routes packets. TCP provides an ordered, reliable byte stream.",
+          "example": "Open a course page",
+          "steps": [
+            "The browser looks up the site name through DNS if it lacks a cached result.",
+            "IP carries packets. TCP orders the bytes and handles missing data in this example.",
+            "The browser interprets the HTTP response and displays the page."
+          ],
+          "intro": "When you enter a website name, the browser needs an address. DNS looks up the name. IP moves packets toward that address. In a connection using TCP, missing data can be sent again and pieces are put back into order. HTTP defines requests for web resources. HTTPS adds protection for the conversation.",
+          "glossary": [
+            {
+              "term": "packet",
+              "meaning": "A unit of network data with addressing information for delivery."
+            },
+            {
+              "term": "protocol",
+              "meaning": "An agreed set of rules for communicating between systems."
+            }
+          ],
+          "finale": {
+            "q": "A site name resolves successfully. Some data arrives out of order on a TCP connection. Which protocol reassembles the bytes in sequence?",
+            "choices": [
+              "TCP",
+              "DNS",
+              "IP"
+            ],
+            "why": "DNS has already supplied the address. TCP tracks the order of bytes and gives the application an ordered stream."
+          }
+        },
+        {
+          "id": "cs-diagnose",
+          "title": "Read network diagnostics",
+          "range": [
+            20,
+            31
+          ],
+          "body": [
+            "A device address identifies an interface. A gateway provides a path beyond its local network. Name lookup is another separate step, and nslookup reports the response of a DNS server.",
+            "A timeout alone cannot identify the cause. A device may ignore diagnostic messages while still serving normal requests. Match the observation to the question before drawing conclusions."
+          ],
+          "questions": [
+            {
+              "q": "Which Windows tool displays the adapter’s local IP configuration?",
+              "choices": [
+                "ipconfig",
+                "tracert",
+                "A compiler"
+              ],
+              "why": "The address and default gateway are local settings."
+            },
+            {
+              "q": "Which report lists responding intermediate hops?",
+              "choices": [
+                "tracert output",
+                "A file directory",
+                "An ASCII chart"
+              ],
+              "why": "Route tracing reports replies from devices at successive points along a path."
+            }
+          ],
+          "cue": "What questions do ipconfig, ping and tracert answer?",
+          "answer": "On Windows, ipconfig shows local configuration, ping tests replies and round-trip time, and tracert reports responding hops along a route.",
+          "example": "Interpret a practice report",
+          "steps": [
+            "A sample computer has a local address and a default gateway. These are configuration details.",
+            "A test report shows four replies with delays of 12, 13, 15 and 12 milliseconds. Their mean is 13 ms.",
+            "A separate report lists several hops. Those rows describe a route rather than a single delay average."
+          ],
+          "intro": "Start with what you want to know. An address and default gateway belong to the local configuration, which Windows shows with ipconfig. A round trip measures how long a request and reply take, reported by ping. A hop is an intermediate step along the route. Tracert lists the devices along that route that respond.",
+          "glossary": [
+            {
+              "term": "gateway",
+              "meaning": "The usual next destination for traffic leaving a local network."
+            },
+            {
+              "term": "latency",
+              "meaning": "The delay experienced as information travels between endpoints."
+            }
+          ],
+          "finale": {
+            "q": "A support report needs the time taken for a reply from a known reachable device. Which Windows tool supplies round-trip times directly?",
+            "choices": [
+              "ping",
+              "ipconfig",
+              "dir"
+            ],
+            "why": "Ping times request and reply pairs. A missing reply alone does not establish why the device did not respond."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cs-49",
+      "course": "cs",
+      "label": "Finale",
+      "title": "Emerging trends in computing",
+      "format": "pptx",
+      "count": 24,
+      "lessons": [
+        {
+          "id": "cs-ai",
+          "title": "AI and cloud services",
+          "range": [
+            3,
+            12
+          ],
+          "body": [
+            "Artificial intelligence includes systems that recognise patterns, plan or make predictions. Machine learning uses examples to fit a model. Hosting such a model online is a separate choice about deployment.",
+            "Ask what the user manages. Renting a virtual machine leaves the operating system to the renter. A managed application platform handles more of that work. Using a finished online editor only requires the editor itself."
+          ],
+          "questions": [
+            {
+              "q": "A student opens a complete online spreadsheet. Which model fits?",
+              "choices": [
+                "SaaS",
+                "IaaS",
+                "Bare-metal assembly"
+              ],
+              "why": "The provider delivers the finished application."
+            },
+            {
+              "q": "Which task is an example of machine learning?",
+              "choices": [
+                "Fitting a classifier from labelled examples",
+                "Storing a file without changes",
+                "Adding a fixed pair of numbers"
+              ],
+              "why": "The classifier learns a pattern from data."
+            }
+          ],
+          "cue": "How are IaaS, PaaS and SaaS different?",
+          "answer": "Infrastructure offers computing resources, a platform provides a managed environment for code, and software delivers a finished application.",
+          "example": "Build a feedback tool",
+          "steps": [
+            "A team trains a model to group comments by subject.",
+            "It deploys its code to a managed runtime. This is a platform service for the developers.",
+            "Students sign into a complete feedback dashboard. They use it as software."
+          ],
+          "intro": "Cloud services differ in what you manage. IaaS rents computing resources such as virtual machines. PaaS supplies an environment to run your code. SaaS is ready-to-use software. Machine learning is a different idea. A program can learn a classification rule from examples with known labels, such as messages already marked spam or genuine.",
+          "glossary": [
+            {
+              "term": "classifier",
+              "meaning": "A model that assigns an example to a category."
+            },
+            {
+              "term": "platform",
+              "meaning": "A managed environment where developers deploy their own application code."
+            }
+          ],
+          "finale": {
+            "q": "A team writes a web application and uploads its code to a provider that manages the runtime and servers. Which model is closest?",
+            "choices": [
+              "PaaS",
+              "SaaS",
+              "IaaS"
+            ],
+            "why": "The team supplies the application. The provider takes responsibility for the environment in which it runs."
+          }
+        },
+        {
+          "id": "cs-iot",
+          "title": "Sensors, data and responsible choices",
+          "range": [
+            13,
+            23
+          ],
+          "body": [
+            "The five Vs of big data describe volume, velocity, variety, veracity and value. Ask how much arrives, how fast, in what forms, how trustworthy it is and what decision it supports.",
+            "The people who rely on the result need to know what the system measured, where it may be wrong and how to correct it. A faulty sensor can create an impressive collection of unreliable data."
+          ],
+          "questions": [
+            {
+              "q": "Which V asks whether the readings can be trusted?",
+              "choices": [
+                "Veracity",
+                "Velocity",
+                "Volume"
+              ],
+              "why": "Veracity concerns reliability and quality."
+            },
+            {
+              "q": "A garden tracks soil conditions and sends readings online. Which part is a connected physical device?",
+              "choices": [
+                "A connected moisture sensor",
+                "The name of a file",
+                "An offline paper chart"
+              ],
+              "why": "The sensor observes a physical condition and communicates measurements."
+            }
+          ],
+          "cue": "How do IoT, large datasets and AI fit together?",
+          "answer": "Connected devices collect observations. Data systems store and organise them. A model can use the observations to make a prediction.",
+          "example": "Monitor a campus garden",
+          "steps": [
+            "Soil sensors send moisture readings every hour. A service stores them with time and location.",
+            "A model estimates which bed will dry out. A broken sensor sends zero every hour.",
+            "Compare it with its neighbours and flag it before letting that reading influence the decision."
+          ],
+          "intro": "The Internet of Things links physical devices to networks. A connected soil probe sends moisture readings. Volume describes how much data arrives, velocity how quickly, variety the different formats, veracity its trustworthiness and value its usefulness. A model trained on unreliable measurements can recommend watering at the wrong time.",
+          "glossary": [
+            {
+              "term": "veracity",
+              "meaning": "The extent to which data is accurate and trustworthy."
+            },
+            {
+              "term": "velocity",
+              "meaning": "How quickly new data is produced or arrives."
+            }
+          ],
+          "finale": {
+            "q": "A garden probe now sends a reading every second instead of once each hour. Which property describes the change in arrival rate?",
+            "choices": [
+              "Velocity",
+              "Veracity",
+              "Variety"
+            ],
+            "why": "The frequency of updates has increased. Their format and reliability could remain unchanged."
+          }
+        }
+      ]
+    }
+  ]
+}

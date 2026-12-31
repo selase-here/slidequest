@@ -1,0 +1,580 @@
+{
+  "id": "circuits",
+  "short": "Electronics",
+  "title": "Intro to Electronics",
+  "description": "Voltage, resistance, circuit laws and AC",
+  "art": 5,
+  "tint": "#fff1be",
+  "decks": [
+    {
+      "id": "circuits-11",
+      "course": "circuits",
+      "label": "Part 1",
+      "title": "Electrical quantities and materials",
+      "format": "pdf",
+      "count": 46,
+      "lessons": [
+        {
+          "id": "el-charge",
+          "title": "Charge, current, voltage and power",
+          "range": [
+            5,
+            22
+          ],
+          "body": [
+            "Sensors turn physical quantities into electrical signals. A circuit processes these signals and an output device can convert electrical energy into light, motion or sound.",
+            "For a steady current I, charge Q = It. Voltage is a potential difference. Multiply voltage by current to obtain power for a DC load. Power tells you how quickly energy transfers."
+          ],
+          "questions": [
+            {
+              "q": "Six coulombs pass a point in three seconds. What is the average current?",
+              "choices": [
+                "2 A",
+                "18 A",
+                "0.5 A"
+              ],
+              "why": "Divide charge by elapsed time."
+            },
+            {
+              "q": "A model DC load draws 0.5 A at 6 V. What is its power?",
+              "choices": [
+                "3 W",
+                "12 W",
+                "6.5 W"
+              ],
+              "why": "Power equals voltage times current."
+            }
+          ],
+          "cue": "What do amperes, volts and watts measure?",
+          "answer": "An ampere is a coulomb per second. A volt is a joule per coulomb. A watt is a joule per second.",
+          "example": "Analyse a model device at 5 V and 0.2 A",
+          "steps": [
+            "In 10 seconds, charge transferred is 0.2 × 10 = 2 C.",
+            "Power is 5 × 0.2 = 1 W.",
+            "Over 10 seconds at constant power the device receives 1 × 10 = 10 J."
+          ],
+          "intro": "Charge Q is measured in coulombs. Average current is charge divided by time, I = Q/t. Voltage describes energy per unit charge. Power describes energy per second. For a steady DC load, multiply voltage by current to get watts. For example, 4 V × 2 A = 8 W, meaning 8 joules each second.",
+          "glossary": [
+            {
+              "term": "ampere",
+              "meaning": "The unit of current equal to one coulomb per second."
+            },
+            {
+              "term": "watt",
+              "meaning": "The unit of power equal to one joule per second."
+            }
+          ],
+          "finale": {
+            "q": "A steady model load moves 12 C in 4 s at 5 V. What is its power?",
+            "choices": [
+              "15 W",
+              "60 W",
+              "3 W"
+            ],
+            "why": "The current is 12 ÷ 4 = 3 A. Multiply by 5 V to get 15 W. The 3 alone is the current."
+          }
+        },
+        {
+          "id": "el-ohm",
+          "title": "Ohm’s law and wire resistance",
+          "range": [
+            23,
+            36
+          ],
+          "body": [
+            "For an ohmic resistor under constant physical conditions, voltage V and current I satisfy V = IR. Resistance is measured in ohms. A device with a curved current–voltage graph need not obey a constant resistance model.",
+            "For a uniform conductor, R = ρL/A. The material property ρ is resistivity. Conductivity is its reciprocal. Both can depend on temperature."
+          ],
+          "questions": [
+            {
+              "q": "A 12 Ω resistor has 3 V across it. What is the current?",
+              "choices": [
+                "0.25 A",
+                "4 A",
+                "36 A"
+              ],
+              "why": "I = V/R = 3/12."
+            },
+            {
+              "q": "What happens to resistance if area doubles with all other factors fixed?",
+              "choices": [
+                "It halves",
+                "It doubles",
+                "It stays constant"
+              ],
+              "why": "Area is in the denominator of the wire resistance formula."
+            }
+          ],
+          "cue": "How does a uniform wire’s geometry affect its resistance?",
+          "answer": "At fixed material and temperature, resistance increases with length and decreases with cross-sectional area.",
+          "example": "Compare two pieces of the same wire",
+          "steps": [
+            "The first has resistance 6 Ω. The second has double the length and three times the cross-sectional area.",
+            "The length contributes a factor of 2. The area contributes a factor of 1/3.",
+            "Multiply 6 by 2/3 to get 4 Ω."
+          ],
+          "intro": "Ohm’s law for a resistor is V = IR. Divide both sides by resistance to find current, I = V/R. For example, 6 V across 3 Ω gives 2 A. For a uniform wire, R = ρL/A. With material and temperature held fixed, greater length raises resistance and a larger cross-sectional area lowers it.",
+          "glossary": [
+            {
+              "term": "resistance",
+              "meaning": "How strongly a component opposes current, measured in ohms."
+            },
+            {
+              "term": "length",
+              "meaning": "The wire dimension that increases resistance in direct proportion when other properties stay fixed."
+            }
+          ],
+          "finale": {
+            "q": "A wire is twice as long and has twice the original cross-sectional area. The material and temperature stay fixed. What happens to resistance?",
+            "choices": [
+              "It stays the same",
+              "It doubles",
+              "It becomes four times as large"
+            ],
+            "why": "The length doubles the numerator in ρL/A while the area doubles the denominator. The factors cancel."
+          }
+        },
+        {
+          "id": "el-heat",
+          "title": "Electrical power and heating",
+          "range": [
+            37,
+            43
+          ],
+          "body": [
+            "Substitute V = IR into the power formula to obtain I²R. Alternatively substitute I = V/R to obtain V²/R. Doubling current and doubling voltage under different assumptions should not be confused.",
+            "In a purely resistive model, electrical energy becomes heat. An unknown device might also produce motion, light or sound, so its total input power alone cannot tell you the heat output."
+          ],
+          "questions": [
+            {
+              "q": "Which power expression uses only voltage and resistance?",
+              "choices": [
+                "V²/R",
+                "V/R",
+                "VR²"
+              ],
+              "why": "Substitute current V/R into VI."
+            },
+            {
+              "q": "A 2 W ideal resistor dissipates power for 5 s. How much energy is transferred?",
+              "choices": [
+                "10 J",
+                "2.5 J",
+                "7 J"
+              ],
+              "why": "At constant power, energy equals power times time."
+            }
+          ],
+          "cue": "How do you calculate the power dissipated by a resistor?",
+          "answer": "For an ideal resistor, P = VI = I²R = V²/R. Use the form that fits the known quantities.",
+          "example": "Compare two currents through 5 Ω",
+          "steps": [
+            "At 0.2 A, heating power is 0.2² × 5 = 0.2 W.",
+            "At 0.4 A, it is 0.4² × 5 = 0.8 W.",
+            "Doubling the current quadrupled the heating power for this fixed resistance."
+          ],
+          "intro": "Use P = VI when voltage and current are given. Replacing V with IR gives I²R. Replacing I with V/R gives V²/R. Power tells you the rate of energy transfer. Multiply a constant power in watts by the duration in seconds to get energy in joules, E = Pt.",
+          "glossary": [
+            {
+              "term": "energy",
+              "meaning": "The quantity obtained by multiplying constant power by elapsed time."
+            },
+            {
+              "term": "joule",
+              "meaning": "The unit of energy transferred by one watt in one second."
+            }
+          ],
+          "finale": {
+            "q": "An ideal 4 Ω resistor has 4 V across it for 3 seconds. How much energy is transferred?",
+            "choices": [
+              "12 J",
+              "4 J",
+              "48 J"
+            ],
+            "why": "Compute power first. Squaring 4 V and dividing by 4 Ω gives 4 W. Multiplying by 3 seconds gives 12 J."
+          }
+        }
+      ]
+    },
+    {
+      "id": "circuits-12",
+      "course": "circuits",
+      "label": "Part 2",
+      "title": "Resistor networks and meters",
+      "format": "pptx",
+      "count": 46,
+      "lessons": [
+        {
+          "id": "el-parallel",
+          "title": "Parallel resistance and current division",
+          "range": [
+            2,
+            28
+          ],
+          "body": [
+            "The total current is the sum of branch currents. For positive resistors in parallel, add reciprocals to find 1/Rₑq. For exactly two, the equivalent resistance is R₁R₂/(R₁ + R₂).",
+            "The equivalent resistance is smaller than the smallest branch resistance. At a shared voltage, the lower resistance takes the larger current."
+          ],
+          "questions": [
+            {
+              "q": "What is the equivalent of two 10 Ω resistors in parallel?",
+              "choices": [
+                "5 Ω",
+                "20 Ω",
+                "10 Ω"
+              ],
+              "why": "Their equal conductances add to twice the conductance of either one."
+            },
+            {
+              "q": "Which of two parallel resistors draws more current at a fixed positive voltage?",
+              "choices": [
+                "The smaller resistance",
+                "The larger resistance",
+                "They must always be equal"
+              ],
+              "why": "I = V/R and both branches have the same voltage."
+            }
+          ],
+          "cue": "What electrical quantity is the same for parallel branches?",
+          "answer": "All branches connected between the same two nodes have the same voltage across them.",
+          "example": "Analyse 6 Ω and 3 Ω in parallel at 6 V",
+          "steps": [
+            "The 6 Ω branch carries 6/6 = 1 A and the 3 Ω branch carries 6/3 = 2 A.",
+            "Total current is 3 A. Equivalent resistance is 6/3 = 2 Ω.",
+            "Check by the product-over-sum formula, 18/9 = 2 Ω."
+          ],
+          "intro": "Parallel paths start and end at the same two points, so each has the full voltage across it. Current divides because each branch takes V/R. The smaller resistance takes more current. For two resistors, equivalent resistance is their product divided by their sum. Two equal resistors therefore give half of either value.",
+          "glossary": [
+            {
+              "term": "parallel",
+              "meaning": "Describes paths connected across the same pair of nodes."
+            },
+            {
+              "term": "branch",
+              "meaning": "A separate path between connection points in a circuit."
+            }
+          ],
+          "finale": {
+            "q": "A 6 Ω and a 3 Ω resistor are in parallel. What is their equivalent resistance?",
+            "choices": [
+              "2 Ω",
+              "9 Ω",
+              "4.5 Ω"
+            ],
+            "why": "Their product is 18 and their sum is 9. Divide 18 by 9 to obtain 2 Ω, which is below either branch resistance."
+          }
+        },
+        {
+          "id": "el-series",
+          "title": "Series resistance and voltage division",
+          "range": [
+            29,
+            38
+          ],
+          "body": [
+            "Add series resistances to get the equivalent. Use the total to find the loop current, then multiply by each individual resistance to obtain the voltage drop.",
+            "An unloaded divider with two resistors gives Vout = Vin × R₂/(R₁ + R₂) across R₂. A load connected across R₂ would change the effective resistance of that section."
+          ],
+          "questions": [
+            {
+              "q": "What is the equivalent of 4 Ω, 7 Ω and 9 Ω in series?",
+              "choices": [
+                "20 Ω",
+                "12 Ω",
+                "2 Ω"
+              ],
+              "why": "Add all three series resistances."
+            },
+            {
+              "q": "Two equal resistors form an unloaded divider across 8 V. What is the drop across one?",
+              "choices": [
+                "4 V",
+                "8 V",
+                "2 V"
+              ],
+              "why": "Equal series resistances divide the voltage equally."
+            }
+          ],
+          "cue": "What stays the same through components in a single series path?",
+          "answer": "The same current flows through each component because there is no branching point.",
+          "example": "Split 9 V across 1 kΩ and 2 kΩ",
+          "steps": [
+            "The series resistance is 3 kΩ. The current is 9/3000 = 0.003 A or 3 mA.",
+            "The drops are 3 mA × 1 kΩ = 3 V and 3 mA × 2 kΩ = 6 V.",
+            "The two drops total 9 V. The larger resistor receives the larger share."
+          ],
+          "intro": "In a single path, the same current crosses each resistor. Add the resistances to get the total. Voltage divides in proportion to resistance. To find a drop, multiply the supply by that resistor’s share of the total. Equal resistors each get an equal share in an unloaded chain.",
+          "glossary": [
+            {
+              "term": "series",
+              "meaning": "A connection in which components follow one another along the same unbranched path."
+            },
+            {
+              "term": "divider",
+              "meaning": "A circuit that uses the ratio of resistances to obtain a fraction of the supply voltage."
+            }
+          ],
+          "finale": {
+            "q": "Across 12 V, two unloaded series resistors are 2 Ω and 4 Ω. How much voltage is across the 4 Ω resistor?",
+            "choices": [
+              "8 V",
+              "4 V",
+              "6 V"
+            ],
+            "why": "The total is 6 Ω. The 4 Ω component accounts for 4/6 of the resistance, so its drop is 12 × 4/6 = 8 V."
+          }
+        },
+        {
+          "id": "el-meter",
+          "title": "Why meters affect a model",
+          "range": [
+            39,
+            46
+          ],
+          "body": [
+            "Voltage is a difference between two nodes. A voltmeter in a circuit model spans those nodes. Current describes flow along a path, so the ammeter model lies in that path.",
+            "Real meters have finite electrical properties. A finite voltmeter resistance forms a parallel branch and can change the very voltage being measured. This is the loading effect."
+          ],
+          "questions": [
+            {
+              "q": "Why does an ideal voltmeter draw zero current?",
+              "choices": [
+                "It has infinite input resistance",
+                "It has zero resistance",
+                "It adds a second source"
+              ],
+              "why": "At finite voltage, current tends to zero as resistance grows."
+            },
+            {
+              "q": "What does meter loading mean?",
+              "choices": [
+                "The meter changes circuit behaviour",
+                "The display has more digits",
+                "The battery label has faded"
+              ],
+              "why": "Real internal resistance affects the circuit model."
+            }
+          ],
+          "cue": "What resistance would ideal voltmeters and ammeters have?",
+          "answer": "An ideal voltmeter has infinite resistance. An ideal ammeter has zero resistance.",
+          "example": "Model a 10 kΩ meter across a 10 kΩ resistor",
+          "steps": [
+            "The meter and the resistor form parallel branches in the model.",
+            "Two equal 10 kΩ branches give an effective 5 kΩ.",
+            "If this is the lower part of a divider, the reading will be smaller than the ideal unloaded value."
+          ],
+          "intro": "A voltmeter measures the potential difference between two points and is modelled in parallel. Infinite input resistance means it takes zero current at finite voltage. An ammeter measures current along a path and is modelled in series. Zero resistance avoids an extra voltage drop. A real meter can affect the reading by changing the circuit.",
+          "glossary": [
+            {
+              "term": "voltmeter",
+              "meaning": "An instrument used to measure potential difference between two points."
+            },
+            {
+              "term": "loading",
+              "meaning": "The change in circuit behaviour caused by the measuring instrument itself."
+            }
+          ],
+          "finale": {
+            "q": "A model ammeter adds a small positive resistance in series with a load at fixed voltage. How does the current compare with the original value?",
+            "choices": [
+              "It decreases",
+              "It increases",
+              "It must stay identical"
+            ],
+            "why": "The total series resistance increases, so V divided by that resistance becomes smaller. This is a measurement effect."
+          }
+        }
+      ]
+    },
+    {
+      "id": "circuits-13",
+      "course": "circuits",
+      "label": "Part 3",
+      "title": "Kirchhoff’s laws and AC circuits",
+      "format": "pdf",
+      "count": 67,
+      "lessons": [
+        {
+          "id": "el-kirchhoff",
+          "title": "Balance currents and voltage drops",
+          "range": [
+            2,
+            19
+          ],
+          "body": [
+            "In an ideal circuit model an open path carries no current. A short has zero voltage difference across it. Identify the actual nodes before writing equations.",
+            "Choose reference directions for currents. For KCL add incoming and outgoing currents separately and equate the totals. For KVL, walk the loop once and keep a consistent sign for rises and drops. A negative current solution reverses the assumed arrow."
+          ],
+          "questions": [
+            {
+              "q": "Current of 12 mA enters a junction. Two outgoing currents are 4 mA and 3 mA. What leaves along the third branch?",
+              "choices": [
+                "5 mA",
+                "19 mA",
+                "9 mA"
+              ],
+              "why": "KCL gives 12 − 4 − 3 = 5 mA."
+            },
+            {
+              "q": "A loop calculation gives I = −2 mA. How should the result be interpreted?",
+              "choices": [
+                "2 mA opposite to the reference direction",
+                "The current is zero",
+                "The solution must be discarded"
+              ],
+              "why": "The sign indicates the direction relative to the chosen arrow."
+            }
+          ],
+          "cue": "How do Kirchhoff’s current and voltage laws differ?",
+          "answer": "KCL balances currents at a junction. KVL says the signed voltage changes around a closed loop sum to zero.",
+          "example": "Find two unknowns in a model circuit",
+          "steps": [
+            "At a node, 8 mA enters. One branch takes 3 mA, so 8 = 3 + I gives I = 5 mA.",
+            "A loop has a 12 V rise, a 5 V drop and an unknown drop V. Write 12 − 5 − V = 0.",
+            "The missing drop is 7 V. Check 12 − 5 − 7 = 0."
+          ],
+          "intro": "At a junction, add the incoming currents and set that sum equal to the outgoing currents. This is Kirchhoff’s current law, KCL. Around a closed path, rises and drops balance by the voltage law, KVL. Pick reference directions before calculating. A negative result means the actual direction is opposite the arrow you chose.",
+          "glossary": [
+            {
+              "term": "junction",
+              "meaning": "A connection point where current paths meet."
+            },
+            {
+              "term": "loop",
+              "meaning": "A closed path along which signed voltage changes must add to zero."
+            }
+          ],
+          "finale": {
+            "q": "A model loop has a 12 V rise and two drops. One drop is 7 V. What is the other drop?",
+            "choices": [
+              "5 V",
+              "19 V",
+              "−12 V"
+            ],
+            "why": "The signed sum must be zero. Starting with +12 and subtracting 7 leaves 5, so a further 5 V drop closes the balance."
+          }
+        },
+        {
+          "id": "el-ac",
+          "title": "Frequency, phase and alternating current",
+          "range": [
+            20,
+            46
+          ],
+          "body": [
+            "Alternating current reverses direction. Pulsating direct current varies in magnitude while keeping one direction. A sinusoid can be described by its peak amplitude, frequency and phase.",
+            "Frequency is the number of complete cycles per second. Two waves with equal frequency may reach their peaks at different times. The one peaking later lags the other."
+          ],
+          "questions": [
+            {
+              "q": "A waveform repeats every 10 ms. What is its frequency?",
+              "choices": [
+                "100 Hz",
+                "10 Hz",
+                "0.1 Hz"
+              ],
+              "why": "Ten milliseconds is 0.01 seconds. Take the reciprocal."
+            },
+            {
+              "q": "Half a cycle corresponds to what phase shift?",
+              "choices": [
+                "180°",
+                "90°",
+                "45°"
+              ],
+              "why": "Multiply the fraction one half by 360°."
+            }
+          ],
+          "cue": "How are period and phase connected?",
+          "answer": "One complete period represents 360°. A time shift divided by the period gives the corresponding fraction of a cycle.",
+          "example": "Compare two 50 Hz signals",
+          "steps": [
+            "The period is 1/50 s, or 20 ms.",
+            "The second signal peaks 5 ms after the first. The delay is 5/20 of a period.",
+            "Multiply by 360° to obtain a phase lag of 90°."
+          ],
+          "intro": "Alternating current reverses direction periodically. The time for one complete repeat is T. Convert milliseconds to seconds before using f = 1/T. A 20 ms cycle lasts 0.020 s and repeats 50 times per second. For a phase shift, divide the time shift by the period and multiply by 360 degrees.",
+          "glossary": [
+            {
+              "term": "frequency",
+              "meaning": "The number of full cycles per second, measured in hertz."
+            },
+            {
+              "term": "phase",
+              "meaning": "A position or offset within a repeating cycle, often expressed in degrees."
+            }
+          ],
+          "finale": {
+            "q": "Two waves have period 20 ms. One reaches its peak 5 ms after the other. What is the magnitude of their phase difference?",
+            "choices": [
+              "90°",
+              "180°",
+              "72°"
+            ],
+            "why": "The shift is 5/20, or one quarter of a full cycle. One quarter of 360 degrees is 90 degrees."
+          }
+        },
+        {
+          "id": "el-rms",
+          "title": "RMS values and average power",
+          "range": [
+            47,
+            65
+          ],
+          "body": [
+            "A symmetric sine wave has zero average voltage over one full cycle, but the square of its voltage is positive for most of that cycle. RMS means square the values, average the squares and take the square root.",
+            "For a pure sine wave with no offset, Vrms = Vpeak/√2. The factor depends on waveform shape. For a purely resistive load, average power is Vrms²/R."
+          ],
+          "questions": [
+            {
+              "q": "What is the RMS voltage of a zero-offset sine with peak 4√2 V?",
+              "choices": [
+                "4 V",
+                "8 V",
+                "0 V"
+              ],
+              "why": "The √2 in the numerator cancels the divisor."
+            },
+            {
+              "q": "A purely resistive 8 Ω load has 4 V RMS across it. What average power does it receive?",
+              "choices": [
+                "2 W",
+                "0.5 W",
+                "32 W"
+              ],
+              "why": "Use 4²/8 = 2."
+            }
+          ],
+          "cue": "Why use RMS voltage for a resistor?",
+          "answer": "It is the steady DC voltage that would deliver the same average heating power to the same resistor.",
+          "example": "Analyse a sine wave with a 10 V peak",
+          "steps": [
+            "Divide 10 by √2 to get approximately 7.07 V RMS.",
+            "For a 25 Ω resistor, use the exact squared RMS value 100/2 = 50.",
+            "Average power is 50/25 = 2 W."
+          ],
+          "intro": "An alternating voltage can average zero over a full cycle and still transfer energy to a resistor. Root mean square (RMS) gives the equivalent steady value for heating. For a sine wave with no offset, divide the peak by √2. For a pure resistor use average power = RMS voltage squared divided by resistance.",
+          "glossary": [
+            {
+              "term": "peak",
+              "meaning": "The maximum magnitude reached by a zero-centred sine wave."
+            },
+            {
+              "term": "RMS",
+              "meaning": "The effective value that produces the same average heating as a steady voltage or current."
+            }
+          ],
+          "finale": {
+            "q": "An ideal resistor of 12 Ω has a zero-offset sine voltage with peak 6√2 V. What is the average power?",
+            "choices": [
+              "3 W",
+              "6 W",
+              "0.5 W"
+            ],
+            "why": "Divide the peak by √2 to get 6 V RMS. Squaring 6 and dividing by 12 gives 3 W."
+          }
+        }
+      ]
+    }
+  ]
+}

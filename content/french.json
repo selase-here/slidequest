@@ -1,0 +1,440 @@
+{
+  "id": "french",
+  "short": "French",
+  "title": "French I",
+  "description": "Everyday vocabulary, grammar and campus life",
+  "art": 7,
+  "tint": "#e0ebff",
+  "decks": [
+    {
+      "id": "french-15",
+      "course": "french",
+      "label": "French I",
+      "title": "Everyday French for students",
+      "format": "pptx",
+      "count": 17,
+      "lessons": [
+        {
+          "id": "fr-numbers",
+          "title": "Read and form numbers",
+          "range": [
+            4,
+            4
+          ],
+          "body": [
+            "The basic digits are zéro, un, deux, trois, quatre, cinq, six, sept, huit and neuf. Learn dix through seize as a group. Seventeen to nineteen combine dix with a digit.",
+            "For 21 write vingt et un. For 71 use soixante et onze. Quatre-vingts loses the final s before another number in 81, quatre-vingt-un. Other French-speaking regions may use different forms."
+          ],
+          "questions": [
+            {
+              "q": "What number is soixante-douze?",
+              "choices": [
+                "72",
+                "62",
+                "82"
+              ],
+              "why": "Combine sixty and twelve."
+            },
+            {
+              "q": "How do you write 21 in French?",
+              "choices": [
+                "Vingt et un",
+                "Douze",
+                "Trente et un"
+              ],
+              "why": "Vingt is twenty. Add et un for one more."
+            }
+          ],
+          "cue": "How do you form 70, 80 and 90 in the French used in France?",
+          "answer": "Use soixante-dix for 70, quatre-vingts for 80 and quatre-vingt-dix for 90.",
+          "example": "Decode a classroom number",
+          "steps": [
+            "Soixante means 60 and quinze means 15. Soixante-quinze is 75.",
+            "Quatre-vingts means four twenties, or 80.",
+            "Add twelve to get 92, written quatre-vingt-douze."
+          ],
+          "intro": "Start with dix = 10, douze = 12, vingt = 20 and soixante = 60. The number 21 joins twenty and one with et, giving vingt et un. In the standard France pattern, 70 builds on 60 + 10. Soixante-douze combines 60 + 12. Quatre-vingts literally groups four twenties to reach 80.",
+          "glossary": [
+            {
+              "term": "vingt",
+              "meaning": "The French word for twenty."
+            },
+            {
+              "term": "douze",
+              "meaning": "The French word for twelve."
+            }
+          ],
+          "finale": {
+            "q": "A room number is soixante-treize. Given that treize means thirteen, which room is it?",
+            "choices": [
+              "73",
+              "63",
+              "83"
+            ],
+            "why": "Soixante is 60. Adding treize, or 13, gives 73."
+          }
+        },
+        {
+          "id": "fr-articles",
+          "title": "Articles and introductions",
+          "range": [
+            5,
+            6
+          ],
+          "body": [
+            "French nouns have grammatical gender. Le, la, l’ and les refer to particular things. Un, une and des introduce unspecified things. Du, de la and de l’ can express an unspecified amount.",
+            "An article may contract before a vowel sound, as in l’école. Learn a new noun with its article because the English translation rarely tells you its gender."
+          ],
+          "questions": [
+            {
+              "q": "Which phrase correctly gives age 20?",
+              "choices": [
+                "J’ai vingt ans.",
+                "Je suis vingt ans.",
+                "Je vais vingt ans."
+              ],
+              "why": "French expresses age with avoir."
+            },
+            {
+              "q": "Choose the definite article for école in the singular.",
+              "choices": [
+                "L’école",
+                "Le école",
+                "Les école"
+              ],
+              "why": "The vowel sound causes elision before école."
+            }
+          ],
+          "cue": "How would you introduce yourself by name and age?",
+          "answer": "Je m’appelle … means “My name is …”. J’ai … ans gives your age using the verb avoir.",
+          "example": "Introduce a student",
+          "steps": [
+            "“Je m’appelle Esi. J’ai dix-neuf ans.” Esi gives her name and says she is nineteen.",
+            "“Je suis étudiante. J’habite à Accra.” She is a student living in Accra.",
+            "“J’étudie l’informatique.” She studies computer science."
+          ],
+          "intro": "Use je m’appelle to introduce your name. French describes age using avoir, meaning to have. J’ai dix-neuf ans literally expresses having nineteen years. Le and la mean the for singular nouns. Before a vowel sound in école the article shortens to l’, written l’école. The plural definite article is les.",
+          "glossary": [
+            {
+              "term": "avoir",
+              "meaning": "The French verb meaning “to have”, also used when giving an age."
+            },
+            {
+              "term": "école",
+              "meaning": "The French noun for school that takes l’ in its singular definite form."
+            }
+          ],
+          "finale": {
+            "q": "Which sentence introduces someone aged 21?",
+            "choices": [
+              "J’ai vingt et un ans.",
+              "Je suis vingt et un ans.",
+              "Je m’appelle vingt et un ans."
+            ],
+            "why": "Use j’ai followed by the number and ans. Je m’appelle introduces a name."
+          }
+        },
+        {
+          "id": "fr-weather",
+          "title": "Days, weather and time",
+          "range": [
+            7,
+            7
+          ],
+          "body": [
+            "Use lundi, mardi, mercredi, jeudi, vendredi, samedi and dimanche for the days. French normally writes days and months in lowercase. A date can read “le 3 avril”.",
+            "For the weather, learn whole phrases. Il fait chaud means it is hot. Il pleut means it is raining. Il y a du vent means it is windy."
+          ],
+          "questions": [
+            {
+              "q": "What does “Il est neuf heures et quart” mean?",
+              "choices": [
+                "It is 9:15.",
+                "It is 9:45.",
+                "It is 8:15."
+              ],
+              "why": "Et quart adds a quarter of an hour."
+            },
+            {
+              "q": "Which expression means “It is hot”?",
+              "choices": [
+                "Il fait chaud.",
+                "Il fait froid.",
+                "Il pleut."
+              ],
+              "why": "Chaud means hot, froid means cold, and il pleut describes rain."
+            }
+          ],
+          "cue": "How do you ask for and give the time?",
+          "answer": "Ask “Quelle heure est-il ?” Answer with “Il est …”, followed by the time.",
+          "example": "Describe a morning class",
+          "steps": [
+            "“Nous sommes lundi.” Today is Monday.",
+            "“Il est huit heures et demie.” It is half past eight.",
+            "“Il pleut.” It is raining. Together the sentences give a day, time and weather."
+          ],
+          "intro": "For weather, il fait chaud means it is hot and il fait froid means it is cold. For clock time, il est is followed by the hour. Neuf means nine. A quarter of 60 minutes is 15, so et quart adds 15 minutes. Et demie adds half an hour when used with heures.",
+          "glossary": [
+            {
+              "term": "chaud",
+              "meaning": "The French adjective for hot in the weather expression il fait …"
+            },
+            {
+              "term": "quart",
+              "meaning": "The French word for a quarter, equal to fifteen minutes on a clock."
+            }
+          ],
+          "finale": {
+            "q": "What does “Il est neuf heures et demie” mean?",
+            "choices": [
+              "It is 9:30.",
+              "It is 9:15.",
+              "It is 8:30."
+            ],
+            "why": "Neuf gives the hour nine. Et demie adds half an hour, which is thirty minutes."
+          }
+        },
+        {
+          "id": "fr-verb",
+          "title": "Present tense and near future",
+          "range": [
+            8,
+            9
+          ],
+          "body": [
+            "A regular -er verb such as parler gives je parle, tu parles, il parle, nous parlons, vous parlez and ils parlent. A regular -ir verb like finir gives nous finissons. A regular -re verb like vendre gives nous vendons.",
+            "Learn common irregular forms directly. Nous sommes uses être. Nous avons uses avoir. Nous allons uses aller. In the near future, only aller changes for the subject."
+          ],
+          "questions": [
+            {
+              "q": "Which is the correct form of parler for vous?",
+              "choices": [
+                "Vous parlez",
+                "Vous parlons",
+                "Vous parlent"
+              ],
+              "why": "Regular -er verbs use -ez with vous."
+            },
+            {
+              "q": "Which sentence is in the near future?",
+              "choices": [
+                "Elle va travailler.",
+                "Elle travaille.",
+                "Elle a travaillé."
+              ],
+              "why": "Va is a form of aller followed by the infinitive travailler."
+            }
+          ],
+          "cue": "How do you form the near future in French?",
+          "answer": "Use the present tense of aller followed by an infinitive. Je vais lire means “I am going to read”.",
+          "example": "Move a plan into the near future",
+          "steps": [
+            "“Nous étudions le français.” We study French.",
+            "Choose nous allons for the first-person plural of aller.",
+            "Add the infinitive étudier. “Nous allons étudier le français” means we are going to study French."
+          ],
+          "intro": "A regular verb ending in -er, such as parler, forms the vous present by dropping -er and adding -ez. This gives vous parlez. For the near future, change aller to match the subject, then keep the next verb in the infinitive. Je vais and elle va can be followed by lire or travailler.",
+          "glossary": [
+            {
+              "term": "aller",
+              "meaning": "The verb meaning “to go” that helps form the French near future."
+            },
+            {
+              "term": "parlez",
+              "meaning": "The present-tense form of parler used with vous."
+            }
+          ],
+          "finale": {
+            "q": "How would you say “She is going to speak” using the near future?",
+            "choices": [
+              "Elle va parler.",
+              "Elle parle.",
+              "Elle va parlez."
+            ],
+            "why": "Use va with elle. The verb after va stays in its infinitive form, parler."
+          }
+        },
+        {
+          "id": "fr-plural",
+          "title": "Plural nouns and reflexive verbs",
+          "range": [
+            10,
+            11
+          ],
+          "body": [
+            "Many nouns add s for the plural. The article changes too, as in le livre and les livres. Some endings have special patterns, such as un bureau and des bureaux.",
+            "The reflexive pronoun usually matches the subject. Compare je me lève, tu te lèves and elle se lève. Before a vowel, me and te may shorten to m’ and t’."
+          ],
+          "questions": [
+            {
+              "q": "What is the plural of un bureau?",
+              "choices": [
+                "Des bureaux",
+                "Des bureaus",
+                "Un bureaux"
+              ],
+              "why": "Bureau normally takes x in the plural and un becomes des."
+            },
+            {
+              "q": "Which form completes “Elle ___ prépare”?",
+              "choices": [
+                "se",
+                "me",
+                "te"
+              ],
+              "why": "The third-person reflexive pronoun is se."
+            }
+          ],
+          "cue": "What is the reflexive pronoun for nous in “we get up”?",
+          "answer": "It is nous. The full phrase is nous nous levons.",
+          "example": "Describe a routine",
+          "steps": [
+            "“Je me prépare.” I get ready.",
+            "Use the plural subject and matching reflexive form to get “Nous nous préparons.”",
+            "“Nous préparons les livres” means we prepare the books. The object is now different."
+          ],
+          "intro": "Un marks one masculine noun. Des introduces an indefinite plural. Many nouns ending in -eau take x, so un bureau becomes des bureaux. A reflexive verb repeats the person through a small pronoun before the verb. Elle takes se in elle se prépare. With nous, the subject and reflexive pronoun can both look like nous.",
+          "glossary": [
+            {
+              "term": "bureaux",
+              "meaning": "The plural of bureau, formed by adding x."
+            },
+            {
+              "term": "prépare",
+              "meaning": "The verb form that follows elle se when saying that she gets ready."
+            }
+          ],
+          "finale": {
+            "q": "What is the plural of un tableau using the same pattern as bureau?",
+            "choices": [
+              "Des tableaux",
+              "Des tableaus",
+              "Un tableaux"
+            ],
+            "why": "Use des for the indefinite plural and add x to tableau, another noun ending in -eau."
+          }
+        },
+        {
+          "id": "fr-tech",
+          "title": "Computing and places",
+          "range": [
+            12,
+            13
+          ],
+          "body": [
+            "Un clavier is a keyboard, un écran a screen, une souris a mouse, un fichier a file and un logiciel a program or software package. Learn useful actions with these nouns. Enregistrer un fichier means to save a file.",
+            "Use à with most city names. Many feminine countries take en and many masculine countries beginning with a consonant take au. Plural countries generally take aux."
+          ],
+          "questions": [
+            {
+              "q": "What is un clavier?",
+              "choices": [
+                "A keyboard",
+                "A mouse",
+                "A screen"
+              ],
+              "why": "Clavier names the device used to type."
+            },
+            {
+              "q": "Which phrase means “in France”?",
+              "choices": [
+                "En France",
+                "Au France",
+                "À France"
+              ],
+              "why": "France is feminine and takes en in this expression."
+            }
+          ],
+          "cue": "How do you say “I use a computer in Ghana”?",
+          "answer": "J’utilise un ordinateur au Ghana.",
+          "example": "Describe where you study",
+          "steps": [
+            "“J’habite à Accra, au Ghana.” The city takes à while Ghana takes au.",
+            "“J’utilise un ordinateur à l’université.” I use a computer at university.",
+            "“J’enregistre mon fichier.” I save my file."
+          ],
+          "intro": "Un ordinateur is a computer, un clavier a keyboard and une souris a mouse. J’utilise means “I use”. To say where, use en with a feminine country name such as la France. For a masculine country beginning with a consonant, such as le Ghana, use au. J’utilise un clavier au Ghana means “I use a keyboard in Ghana”.",
+          "glossary": [
+            {
+              "term": "clavier",
+              "meaning": "The French computing word for keyboard."
+            },
+            {
+              "term": "ordinateur",
+              "meaning": "The French word for a computer."
+            }
+          ],
+          "finale": {
+            "q": "Which French phrase says “I use a computer in France”?",
+            "choices": [
+              "J’utilise un ordinateur en France.",
+              "J’utilise un clavier en France.",
+              "J’utilise un ordinateur au Ghana."
+            ],
+            "why": "Ordinateur gives the correct device and en France gives the correct country."
+          }
+        },
+        {
+          "id": "fr-reading",
+          "title": "Write and read a campus paragraph",
+          "range": [
+            14,
+            15
+          ],
+          "body": [
+            "For a short description of your school, name it, give its location and describe a place or activity. Use a clear subject and verb in each sentence.",
+            "Read “Kofi étudie à Accra. Le mardi, il travaille à la bibliothèque avec sa sœur.” Il refers back to Kofi. Look for the day, place and companion before translating the whole passage."
+          ],
+          "questions": [
+            {
+              "q": "In “Awa lit dans la salle de classe”, where is Awa reading?",
+              "choices": [
+                "In the classroom",
+                "In the garden",
+                "At the market"
+              ],
+              "why": "La salle de classe means classroom."
+            },
+            {
+              "q": "Which question word asks when something happens?",
+              "choices": [
+                "Quand",
+                "Qui",
+                "Où"
+              ],
+              "why": "Quand asks about time, qui about a person and où about a place."
+            }
+          ],
+          "cue": "How should you approach a short comprehension passage?",
+          "answer": "Identify the speaker, place, time and main actions, then locate the words supporting each answer.",
+          "example": "Answer questions using the passage",
+          "steps": [
+            "“Où étudie Kofi ?” asks where. Answer “Il étudie à Accra.”",
+            "“Quand travaille-t-il à la bibliothèque ?” asks when. The text says “Le mardi.”",
+            "“Avec qui ?” asks with whom. The answer is “Avec sa sœur.”"
+          ],
+          "intro": "Look first for the question word. Qui asks who, où asks where and quand asks when. Then find the matching part of the sentence. In “Awa lit dans la salle de classe le lundi”, Awa is the reader, lit means reads, dans la salle de classe means in the classroom and le lundi gives the day, Monday.",
+          "glossary": [
+            {
+              "term": "quand",
+              "meaning": "The French question word asking at what time or on what day."
+            },
+            {
+              "term": "classe",
+              "meaning": "The final noun in salle de …, the French expression for a classroom."
+            }
+          ],
+          "finale": {
+            "q": "“Awa lit dans la salle de classe le lundi.” Which words answer “Quand est-ce qu’Awa lit ?”",
+            "choices": [
+              "Le lundi",
+              "Awa",
+              "Dans la salle de classe"
+            ],
+            "why": "Quand asks for a time. Le lundi gives the day. The classroom phrase would answer où."
+          }
+        }
+      ]
+    }
+  ]
+}
